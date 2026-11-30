@@ -1,7 +1,72 @@
 {
-  "generatedAt": "2026-11-29T19:25:19.443497+00:00",
-  "count": 5290,
+  "generatedAt": "2026-11-30T02:01:17.983033+00:00",
+  "count": 5294,
   "errors": [
+    {
+      "groupId": "fda",
+      "siteId": "fda-whats-new-drugs",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-press-releases",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-qa-with-fda",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-recalls",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-consumer-health-information-updates",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-criminal-investigations-press-releases",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-outbreaks",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-food-allergies",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-food-safety-recalls",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-health-fraud",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-medwatch",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "fda",
+      "siteId": "fda-tainted-products-dietary-supplements",
+      "error": "RSS fetch failed - keeping archived data"
+    },
     {
       "groupId": "ema",
       "siteId": "ema-eurd-list",
@@ -16,19 +81,69 @@
       "groupId": "pmda",
       "siteId": "rs-standard-development-jp",
       "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "international-activities",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 安全対策",
-      "error": "RSS fetch failed - keeping archived data"
     }
   ],
   "items": [
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[国際]PMDA-ATC GMP Inspection Seminar 2026のSummary of Discussionが公開されました。",
+      "url": "https://www.pmda.go.jp/int-activities/training-center/seminar/0001.html",
+      "publishedAt": "2026-11-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[国際]ICH M13A「即放性経口固形製剤の生物学的同等性ガイドライン」が発出されました",
+      "url": "https://www.pmda.go.jp/int-activities/int-harmony/ich/0107.html",
+      "publishedAt": "2026-11-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]申請電子データシステム機能追加／改修の概要を更新しました",
+      "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0030.html",
+      "publishedAt": "2026-11-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬][医療][再生]人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました",
+      "url": "https://www.pmda.go.jp/review-services/trials/0016.html",
+      "publishedAt": "2026-11-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
+      "region": "JP",
+      "title": "[健康]副作用救済給付の決定に関する情報（2026年度9月分）を掲載しました",
+      "url": "https://www.pmda.go.jp/relief-services/adr-sufferers/0043.html",
+      "publishedAt": "2026-11-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "international-activities",
+      "siteName": "International Activities (EN)",
+      "region": "JP",
+      "title": "\"Summary of Discussion\" for PMDA-ATC GMP Inspection Seminar 2026 has been posted",
+      "url": "https://www.pmda.go.jp/english/int-activities/training-center/0004.html",
+      "publishedAt": "2026-11-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
     {
       "siteId": "notice-from-tfda",
       "siteName": "公告",
@@ -11915,26 +12030,6 @@
       "region": "JP",
       "title": "[医薬]「PMDAからの医薬品適正使用のお願い」に「GLP-1受容体作動薬及びGIP/GLP-1受容体作動薬の適正使用のお願い」を掲載しました",
       "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0002.html",
-      "publishedAt": "2026-10-30",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医薬][医療][再生]人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました",
-      "url": "https://www.pmda.go.jp/review-services/trials/0016.html",
-      "publishedAt": "2026-10-30",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Adverse Health Effects Relief (JP)",
-      "region": "JP",
-      "title": "[健康]副作用救済給付の決定に関する情報（2026年度8月分）を掲載しました",
-      "url": "https://www.pmda.go.jp/relief-services/adr-sufferers/0043.html",
       "publishedAt": "2026-10-30",
       "excerpt": "",
       "sourceType": "rss"
