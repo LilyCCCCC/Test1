@@ -1,12 +1,7 @@
 {
-  "generatedAt": "2026-12-01T02:39:05.992789+00:00",
-  "count": 5327,
+  "generatedAt": "2026-12-01T21:34:23.391769+00:00",
+  "count": 5369,
   "errors": [
-    {
-      "groupId": "ema",
-      "siteId": "ema-whats-new",
-      "error": "RSS fetch failed - keeping archived data"
-    },
     {
       "groupId": "ema",
       "siteId": "ema-eurd-list",
@@ -20,16 +15,6 @@
     {
       "groupId": "pmda",
       "siteId": "rs-standard-development-jp",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 安全対策",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 安全対策",
       "error": "RSS fetch failed - keeping archived data"
     },
     {
@@ -93,9 +78,499 @@
       "siteId": "PMDAの新着情報",
       "siteName": "What's New (JP)",
       "region": "JP",
-      "title": "[安全]添付文書改訂相談に基づく添付文書改訂（医薬品）を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-based-on-the-consultation/0001.html",
-      "publishedAt": "2026-11-30",
+      "title": "[薬局方][パブコメ]日本薬局方収載原案に関する改正案の報告について（2026年12月）",
+      "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
+      "publishedAt": "2026-12-01",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）",
+      "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
+      "publishedAt": "2026-12-01",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）",
+      "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
+      "publishedAt": "2026-12-01",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[国際]PMDA-ATC オンラインコンテンツを更新しました",
+      "url": "https://www.pmda.go.jp/int-activities/training-center/0005.html",
+      "publishedAt": "2026-12-01",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Xttrium Laboratories, Inc.",
+      "url": "http://www.fda.gov/about-fda/xttrium-laboratories-inc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Xttrium Laboratories, Inc., Mount Prospect, Il, 6/16/2026, 3008436464",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Van Beek Dairy",
+      "url": "http://www.fda.gov/about-fda/van-beek-dairy",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Van Beek Dairy, Jerome, ID, 4/21/2026, 1000187936",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Transamerican Technologies International",
+      "url": "http://www.fda.gov/about-fda/transamerican-technologies-international",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Transamerican Technologies International, San Ramon, CA, 7/22/2026, 2938071",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "TRS Labs, Inc.",
+      "url": "http://www.fda.gov/about-fda/trs-labs-inc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "TRS Labs, Inc., Athens, GA, 5/12/2026, 3002746446",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "TCI Co., Ltd - BioCosme PABP BRANCH",
+      "url": "http://www.fda.gov/about-fda/tci-co-ltd-biocosme-pabp-branch",
+      "publishedAt": "2026-12-01",
+      "excerpt": "TCI Co., Ltd - BioCosme PABP BRANCH, Taiwan, 3/13/2026, 3014217121",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Sure-Tech Diaagnostic Associates, Inc.",
+      "url": "http://www.fda.gov/about-fda/sure-tech-diaagnostic-associates-inc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Sure-Tech Diaagnostic Associates, Inc., Saint Louis, MO, 7/29/2026, 1938095",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "SOFIE Co dba Sofie",
+      "url": "http://www.fda.gov/about-fda/sofie-co-dba-sofie-0",
+      "publishedAt": "2026-12-01",
+      "excerpt": "SOFIE Co dba Sofie,  Miami Lakes, FL, 6/12/2026, 3032541011",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Registered Outsourcing Facilities",
+      "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified facility details.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Recently Issued Biologics Guidance Documents",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+      "publishedAt": "2026-12-01",
+      "excerpt": "This page lists Recently Issued CBER and Cross-Center Guidance Documents.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Patient-Focused Drug Development",
+      "url": "http://www.fda.gov/about-fda/oncology-center-excellence/patient-focused-drug-development",
+      "publishedAt": "2026-12-01",
+      "excerpt": "The OCE PFDD program fosters collaboration between FDA centers and external stakeholders involved in patient outcomes research in cancer populations.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Paragon Swiss",
+      "url": "http://www.fda.gov/about-fda/paragon-swiss",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Paragon Swiss, Santa Clara, CA, 6/12/2026, 3026501935",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "PSUSA/00000973/202601",
+      "url": "https://www.ema.europa.eu/en/medicines/psusa/psusa-00000973-202601",
+      "publishedAt": "2026-12-01",
+      "excerpt": "PSUSA/00000973/202601",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "international-activities",
+      "siteName": "International Activities (EN)",
+      "region": "JP",
+      "title": "PMDA-ATC Training Materials have been updated",
+      "url": "https://www.pmda.go.jp/english/int-activities/training-center/0003.html",
+      "publishedAt": "2026-12-01",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "P.C. Marketing, Inc.",
+      "url": "http://www.fda.gov/about-fda/pc-marketing-inc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "P.C. Marketing, Inc., Ridgefield, NJ, 1/19/2017, 1000122259",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Nipro Renal Solutions USA, Corporation",
+      "url": "http://www.fda.gov/about-fda/nipro-renal-solutions-usa-corporation",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Nipro Renal Solutions USA, Corporation, Lewisberry, PA, 3/27/2026, 1000142899",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Neutraderm, Inc.",
+      "url": "http://www.fda.gov/about-fda/neutraderm-inc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Neutraderm, Inc., Chatsworth, CA, 6/15/2026, 3006402197",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Morasch Meats Inc.",
+      "url": "http://www.fda.gov/about-fda/morasch-meats-inc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Morasch Meats Inc., Portland, OR, 5/19/2026, 3080723",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Minutes of the Management Board meeting: 30 September 2026",
+      "url": "https://www.ema.europa.eu/system/files/documents/minutes/minutes-133rd-meeting-management-board-en.pdf",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Minutes of the Management Board meeting: 30 September 2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Minutes of the COMP meeting 6-8 October 2026",
+      "url": "https://www.ema.europa.eu/system/files/documents/minutes/comp-minutes-06-08-october-2026-en.xlsx",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Minutes of the COMP meeting 6-8 October 2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Miedema Dairy Farm LLC",
+      "url": "http://www.fda.gov/about-fda/miedema-dairy-farm-llc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Miedema Dairy Farm LLC, Pulaski, WI, 5/7/2026, 3011307479",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Marine Polymer Technologies",
+      "url": "http://www.fda.gov/about-fda/marine-polymer-technologies",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Marine Polymer Technologies, Topsfield, MA, 7/6/2026, 3001237365",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Illuminate Labs, Inc. - 692688 - 03/18/0026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/illuminate-labs-inc-692688-03180026",
+      "publishedAt": "2026-12-01",
+      "excerpt": "New Drug/Misbranded",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Hunan Bio-Essential Tech Co., LTD - 737356 - 11/19/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hunan-bio-essential-tech-co-ltd-737356-11192026",
+      "publishedAt": "2026-12-01",
+      "excerpt": "CGMP/Active Pharmaceutical Ingredient (API)/Adulterated",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Veklury, remdesivir, Date of authorisation: 03/07/2020, Revision: 32, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veklury",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Human medicines European public assessment report (EPAR): Veklury, remdesivir, Date of authorisation: 03/07/2020, Revision: 32, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): ReFacto AF, moroctocog alfa, Date of authorisation: 13/04/1999, Revision: 42, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/refacto-af",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Human medicines European public assessment report (EPAR): ReFacto AF, moroctocog alfa, Date of authorisation: 13/04/1999, Revision: 42, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): NeoRecormon, epoetin beta, Date of authorisation: 16/07/1997, Revision: 36, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/neorecormon",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Human medicines European public assessment report (EPAR): NeoRecormon, epoetin beta, Date of authorisation: 16/07/1997, Revision: 36, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Ivemend, fosaprepitant, Date of authorisation: 11/01/2008, Revision: 28, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ivemend",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Human medicines European public assessment report (EPAR): Ivemend, fosaprepitant, Date of authorisation: 11/01/2008, Revision: 28, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Aqneursa, L-acetylleucine, Date of authorisation: 19/01/2026, Revision: 2, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Human medicines European public assessment report (EPAR): Aqneursa, L-acetylleucine, Date of authorisation: 19/01/2026, Revision: 2, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Afinitor, everolimus, Date of authorisation: 02/08/2009, Revision: 34, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/afinitor",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Human medicines European public assessment report (EPAR): Afinitor, everolimus, Date of authorisation: 02/08/2009, Revision: 34, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-medwatch",
+      "siteName": "MedWatch Safety Alerts",
+      "region": "US",
+      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+      "publishedAt": "2026-12-01",
+      "excerpt": "The dialyzer connector may not be attached appropriately, resulting in leaking and potential blood loss.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Granules India Limited",
+      "url": "http://www.fda.gov/about-fda/granules-india-limited",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Granules India Limited, India, 9/6/2024, 3004097901",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-medwatch",
+      "siteName": "MedWatch Safety Alerts",
+      "region": "US",
+      "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Medline removes or corrects all brand beds & accessories due to fire, electrical overheating, entrapment & asphyxiation risks. Risk of serious injury or death.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Conopco Inc. d/b/a Unilever - 738945 - 11/24/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/conopco-inc-dba-unilever-738945-11242026",
+      "publishedAt": "2026-12-01",
+      "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated/OTC",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Competitive Generic Therapy Approvals",
+      "url": "http://www.fda.gov/drugs/generic-drugs/competitive-generic-therapy-approvals",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Explore the FDA’s Competitive Generic Therapy Approvals page, offering insights into the program designed to encourage generic drug competition. Access information about approved CGT products and find resources, including a downloadable CGT approvals spreadsheet.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Cohesion Biotec Private Limited - 738033 - 11/23/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cohesion-biotec-private-limited-738033-11232026",
+      "publishedAt": "2026-12-01",
+      "excerpt": "CGMP/Active Pharmaceutical Ingredient (API)/Adulterated",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Clinical Trial Information System (CTIS) - Sponsor handbook",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/sponsor-handbook-v-65-en_0.pdf",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Clinical Trial Information System (CTIS) - Sponsor handbook",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Clinical Trial Information System (CTIS) - Sponsor Frequently Asked Questions (FAQ)",
+      "url": "https://www.ema.europa.eu/system/files/documents/presentation/sponsor-faqs_-v11-en_0.pdf",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Clinical Trial Information System (CTIS) - Sponsor Frequently Asked Questions (FAQ)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Cherry Ridge Enterprises LLC",
+      "url": "http://www.fda.gov/about-fda/cherry-ridge-enterprises-llc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Cherry Ridge Enterprises LLC, Wilmington, DE, 5/26/2026, 3018762708",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Cambrex High Point, Inc.",
+      "url": "http://www.fda.gov/about-fda/cambrex-high-point-inc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Cambrex High Point, Inc., High Point, NC, 6/12/2026, 3003568775",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "British Feed and Supplies, LLC",
+      "url": "http://www.fda.gov/about-fda/british-feed-and-supplies-llc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "British Feed and Supplies, LLC, Royal Palm Beach, FL, 4/16/2026, 3013446589",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Bora Pharmaceuticals Laboratories, Inc.",
+      "url": "http://www.fda.gov/about-fda/bora-pharmaceuticals-laboratories-inc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Bora Pharmaceuticals Laboratories, Inc., Taiwan, 7/21/2025, 3007184570",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Blendco LLC",
+      "url": "http://www.fda.gov/about-fda/blendco-llc",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Blendco LLC, Stevensville, MI, 4/2/2026, 3003512805",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Annual activity report 2025",
+      "url": "https://www.ema.europa.eu/system/files/documents/annual-report/annual-activity-report-2025-mb-assessment-en.pdf",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Annual activity report 2025",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Agenda of the COMP Meeting 1-3 December 2026",
+      "url": "https://www.ema.europa.eu/system/files/documents/agenda/draft-comp-agenda-01-03-december-2026-publication_en.xlsx",
+      "publishedAt": "2026-12-01",
+      "excerpt": "Agenda of the COMP Meeting 1-3 December 2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "notice-from-tfda",
+      "siteName": "公告",
+      "region": "TW",
+      "title": "116年度「強化藥品韌性之學名藥療效分析暨普及化」公開徵求說明書",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31801&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-01",
       "excerpt": "",
       "sourceType": "rss"
     },
@@ -130,6 +605,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[医薬]添付文書改訂相談に基づく添付文書改訂（医薬品）を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-based-on-the-consultation/0001.html",
+      "publishedAt": "2026-11-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "PMDA：トップ 承認審査",
       "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
@@ -140,8 +625,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
       "region": "JP",
       "title": "[健康]副作用救済給付の決定に関する情報（2026年度9月分）を掲載しました",
       "url": "https://www.pmda.go.jp/relief-services/adr-sufferers/0043.html",
@@ -300,8 +785,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-food-allergies",
-      "siteName": "Food Allergies",
+      "siteId": "fda-food-safety-recalls",
+      "siteName": "Food Safety Recalls",
       "region": "US",
       "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
@@ -533,16 +1018,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "Drugs@FDA Data Files",
-      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-      "publishedAt": "2026-11-30",
-      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "Counterfeit Versions of Eye Drops Found in Several States",
       "url": "http://www.fda.gov/drugs/counterfeit-medicine/counterfeit-versions-eye-drops-found-several-states",
       "publishedAt": "2026-11-30",
@@ -593,7 +1068,7 @@
       "siteId": "notice-from-tfda",
       "siteName": "公告",
       "region": "TW",
-      "title": "公布有關本署管制藥品製藥工廠規畫引進管制藥品專案輸入藥品「MORFiA 15 mg tablet」及「MORFiA 30mg CR film coated tablet」事宜。",
+      "title": "公布有關本署管制藥品製藥工廠規劃引進管制藥品專案輸入藥品「MORFiA 15 mg tablet」及「MORFiA 30mg CR film coated tablet」事宜。",
       "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31796&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "publishedAt": "2026-11-27",
       "excerpt": "",
@@ -630,10 +1105,10 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]クラスI回収 該当回収品目　照射赤血球液-LR「日赤」",
+      "title": "[医薬]クラスI回収 該当回収品目　照射赤血球液-LR「日赤」",
       "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/recall-info/0002.html",
       "publishedAt": "2026-11-27",
       "excerpt": "",
@@ -1640,31 +2115,31 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]「不具合が疑われる症例報告に関する情報（医療機器）」に2026年7月分の情報を追加しました",
+      "title": "[医薬]「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html",
+      "publishedAt": "2026-11-25",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[医療]「不具合が疑われる症例報告に関する情報（医療機器）」に2026年7月分の情報を追加しました",
       "url": "https://www.pmda.go.jp/safety/info-services/devices/0090.html",
       "publishedAt": "2026-11-25",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年7月分の情報を追加しました",
+      "title": "[再生]「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年7月分の情報を追加しました",
       "url": "https://www.pmda.go.jp/safety/info-services/ctp/0006.html",
-      "publishedAt": "2026-11-25",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[安全]「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html",
       "publishedAt": "2026-11-25",
       "excerpt": "",
       "sourceType": "rss"
@@ -2130,8 +2605,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
       "title": "[審査][安全][イベント]2026年度 医療機器規制と審査の最適化のための協働計画における承認審査等に関する講習会のご案内",
       "url": "https://www.pmda.go.jp/review-services/symposia/0213.html",
@@ -2140,20 +2615,10 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]医薬品・医療機器等安全性情報 No.434（厚生労働省発行）を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0166.html",
-      "publishedAt": "2026-11-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[安全]「副作用が疑われる症例報告に関する情報」に2026年7月分の情報を追加しました",
+      "title": "[医薬]「副作用が疑われる症例報告に関する情報」に2026年7月分の情報を追加しました",
       "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html",
       "publishedAt": "2026-11-24",
       "excerpt": "",
@@ -2175,6 +2640,16 @@
       "region": "JP",
       "title": "[医療][体外]1月の簡易相談実施予定を掲載しました（医療機器等）",
       "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0015.html",
+      "publishedAt": "2026-11-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[全製品]医薬品・医療機器等安全性情報 No.434（厚生労働省発行）を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0166.html",
       "publishedAt": "2026-11-24",
       "excerpt": "",
       "sourceType": "rss"
@@ -2327,16 +2802,6 @@
       "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/regulatory-pharmaceutical-fellowship-program",
       "publishedAt": "2026-11-24",
       "excerpt": "Explore the FDA’s Regulatory Pharmaceutical Fellowship Program, a partnership with academia and industry, offering specialized training in regulatory science, policy, and drug development. Learn how to advance your career in the pharmaceutical field through this unique fellowship opportunity.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Registered Outsourcing Facilities",
-      "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-      "publishedAt": "2026-11-24",
-      "excerpt": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified facility details.",
       "sourceType": "rss"
     },
     {
@@ -3570,10 +4035,10 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]薬・ワクチンのガイド（必須版）のWebアンケート調査を開始しました",
+      "title": "[医薬]薬・ワクチンのガイド（必須版）のWebアンケート調査を開始しました",
       "url": "https://www.pmda.go.jp/safety/info-services/drugs/items-information/guide-for-patients/0001.html",
       "publishedAt": "2026-11-20",
       "excerpt": "",
@@ -6110,16 +6575,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Competitive Generic Therapy Approvals",
-      "url": "http://www.fda.gov/drugs/generic-drugs/competitive-generic-therapy-approvals",
-      "publishedAt": "2026-11-17",
-      "excerpt": "Explore the FDA’s Competitive Generic Therapy Approvals page, offering insights into the program designed to encourage generic drug competition. Access information about approved CGT products and find resources, including a downloadable CGT approvals spreadsheet.",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-ora-foia-electronic-reading-room",
       "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
       "region": "US",
@@ -6360,30 +6815,30 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]［MID-NET］MID-NETの利活用状況を更新しました",
+      "title": "[医薬]［MID-NET］MID-NETの利活用状況を更新しました",
       "url": "https://www.pmda.go.jp/safety/mid-net/0010.html",
       "publishedAt": "2026-11-16",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]患者副作用報告（2026年4月1日から2026年7月31日受付分）を追加しました",
+      "title": "[医薬]患者副作用報告（2026年4月1日から2026年7月31日受付分）を追加しました",
       "url": "https://www.pmda.go.jp/safety/reports/patients/0005.html",
       "publishedAt": "2026-11-16",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]「定期の予防接種等による副反応疑いの報告等の取扱いについて」の一部改正について」を掲載しました",
+      "title": "[医薬]「定期の予防接種等による副反応疑いの報告等の取扱いについて」の一部改正について」を掲載しました",
       "url": "https://www.pmda.go.jp/safety/reports/hcp/prev-vacc-act/0003.html",
       "publishedAt": "2026-11-16",
       "excerpt": "",
@@ -11813,16 +12268,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "Recently Issued Biologics Guidance Documents",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
-      "publishedAt": "2026-11-03",
-      "excerpt": "This page lists Recently Issued CBER and Cross-Center Guidance Documents.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "Questions and Answers on Current Good Manufacturing Practice Regulations | Production and Process Controls",
       "url": "http://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-regulations-production-and-process",
       "publishedAt": "2026-11-03",
@@ -12145,16 +12590,6 @@
       "region": "TW",
       "title": "預告修正「管制藥品分級及品項」(增列1-溴苯基-1-丙酮[包含其異構物1-(4-Bromophenyl)-1-propanone、2-Bromo、3-Bromo])",
       "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=5072&id=31781&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
-      "publishedAt": "2026-11-02",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[国際]PMDA-ATC ラーニングビデオを更新しました",
-      "url": "https://www.pmda.go.jp/int-activities/training-center/0005.html",
       "publishedAt": "2026-11-02",
       "excerpt": "",
       "sourceType": "rss"
@@ -16230,8 +16665,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-food-safety-recalls",
-      "siteName": "Food Safety Recalls",
+      "siteId": "fda-food-allergies",
+      "siteName": "Food Allergies",
       "region": "US",
       "title": "WinCo Foods LLC Issues Allergy Alert on Undeclared Sesame in Hoagie Rolls",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/winco-foods-llc-issues-allergy-alert-undeclared-sesame-hoagie-rolls",
@@ -17787,16 +18222,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/afqlir",
       "publishedAt": "2026-10-20",
       "excerpt": "Human medicines European public assessment report (EPAR): Afqlir, aflibercept, Date of authorisation: 13/11/2024, Revision: 7, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Afinitor, everolimus, Date of authorisation: 02/08/2009, Revision: 33, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/afinitor",
-      "publishedAt": "2026-10-20",
-      "excerpt": "Human medicines European public assessment report (EPAR): Afinitor, everolimus, Date of authorisation: 02/08/2009, Revision: 33, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -23177,16 +23602,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/other/proceedings-nomination-executive-director_en.pdf",
       "publishedAt": "2026-10-01",
       "excerpt": "Proceedings for the nomination and appointment of the next EMA Executive Director",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "international-activities",
-      "siteName": "International Activities (EN)",
-      "region": "JP",
-      "title": "PMDA-ATC Training Materials have been updated",
-      "url": "https://www.pmda.go.jp/english/int-activities/training-center/0003.html",
-      "publishedAt": "2026-10-01",
-      "excerpt": "",
       "sourceType": "rss"
     },
     {
@@ -44627,16 +45042,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/redemplo",
       "publishedAt": "2026-07-03",
       "excerpt": "Human medicines European public assessment report (EPAR): Redemplo, plozasiran, Date of authorisation: 19/06/2026, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): NeoRecormon, epoetin beta, Date of authorisation: 16/07/1997, Revision: 35, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/neorecormon",
-      "publishedAt": "2026-07-03",
-      "excerpt": "Human medicines European public assessment report (EPAR): NeoRecormon, epoetin beta, Date of authorisation: 16/07/1997, Revision: 35, Status: Authorised",
       "sourceType": "rss"
     },
     {
