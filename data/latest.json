@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T23:55:04.841548+00:00",
-  "count": 5482,
+  "generatedAt": "2026-12-08T11:02:04.988815+00:00",
+  "count": 5495,
   "errors": [
     {
       "groupId": "ema",
@@ -10,21 +10,6 @@
     {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "rs-standard-development-jp",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 安全対策",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
       "error": "RSS fetch failed - keeping archived data"
     },
     {
@@ -39,6 +24,166 @@
     }
   ],
   "items": [
+    {
+      "siteId": "notice-from-tfda",
+      "siteName": "公告",
+      "region": "TW",
+      "title": "本署116年度研發替代役第1次徵才公告",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31804&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-08",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "tfda-news-and-press-releases",
+      "siteName": "新聞",
+      "region": "TW",
+      "title": "年節食安不打烊 食藥署啟動「116年度春節複合式專案」 從邊境到餐桌全面把關",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634803&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-08",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[調達]人事情報管理システム「カオナビ」運用支援業務",
+      "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1716.html",
+      "publishedAt": "2026-12-08",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[全製品]外国製造業者認定・登録番号を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/drug-reviews/foreign-mfr/0003.html",
+      "publishedAt": "2026-12-08",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "rs-standard-development-jp",
+      "siteName": "RS / Standard Development / JP (EN)",
+      "region": "JP",
+      "title": "[YAKKYOKUKATA]JP Drafts (December 2026) posted",
+      "url": "https://www.pmda.go.jp/english/rs-sb-std/standards-development/jp/pub-comments/jp/0055.html",
+      "publishedAt": "2026-12-08",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[PMDA]医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年12月8日）",
+      "url": "https://www.pmda.go.jp/about-pmda/news-release/0107.pdf",
+      "publishedAt": "2026-12-08",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "User guide - How to populate the harmonised Individual Case Safety Reports (ICSRs) Line Listing",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/user-guide-icsrs-line-listing-template-en.pdf",
+      "publishedAt": "2026-12-08",
+      "excerpt": "User guide - How to populate the harmonised Individual Case Safety Reports (ICSRs) Line Listing",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "QRD checklist for the review of user testing results",
+      "url": "https://www.ema.europa.eu/system/files/documents/template-form/qrd-checklist-review-user-testing-results_en.docx",
+      "publishedAt": "2026-12-08",
+      "excerpt": "QRD checklist for the review of user testing results",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Individual Case Safety Reports (ICSRs) Line Listing template",
+      "url": "https://www.ema.europa.eu/system/files/documents/template-form/icsrs-line-listing-template-en.xlsx",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Individual Case Safety Reports (ICSRs) Line Listing template",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Day 80 assessment report - Non-clinical template with guidance - Rev 11.26 Revamp",
+      "url": "https://www.ema.europa.eu/system/files/documents/template-form/day-80-assessment-report-non-clinical-template-guidance-rev-1126-revamp_en.docx",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Day 80 assessment report - Non-clinical template with guidance - Rev 11.26 Revamp",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Day 80 assessment report - New active substance status template - Rev. 11.26",
+      "url": "https://www.ema.europa.eu/system/files/documents/template-form/day-80-assessment-report-new-active-substance-status-template-rev-1126_en.docx",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Day 80 assessment report - New active substance status template - Rev. 11.26",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Day 80 assessment report - Clinical template with guidance - Rev. 11.26 Revamp",
+      "url": "https://www.ema.europa.eu/system/files/documents/template-form/day-80-assessment-report-clinical-template-guidance-rev-1126-revamp_en.docx",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Day 80 assessment report - Clinical template with guidance - Rev. 11.26 Revamp",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "CHMP and Rapporteurs' assessment report template on similarity - Rev.11.26",
+      "url": "https://www.ema.europa.eu/system/files/documents/template-form/chmp-rapporteurs-assessment-report-template-similarity-rev1126_en.docx",
+      "publishedAt": "2026-12-08",
+      "excerpt": "CHMP and Rapporteurs' assessment report template on similarity - Rev.11.26",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Agenda - PDCO agenda of the 8-11 December 2026 meeting",
+      "url": "https://www.ema.europa.eu/system/files/documents/agenda/draft-pdco-agenda-8-11-december-2026-en.xlsx",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Agenda - PDCO agenda of the 8-11 December 2026 meeting",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Abbreviations used in EMA scientific committees and Coordination Group for Mutual Recognition and Decentralised Procedures (CMD) documents, and in relation to EMA’s regulatory activities",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/abbreviations-committee-cmd-documents-relation-ema-regulatory-activities-en.pdf",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Abbreviations used in EMA scientific committees and Coordination Group for Mutual Recognition and Decentralised Procedures (CMD) documents, and in relation to EMA’s regulatory activities",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "2026 annual open meeting of the European Network of Paediatric Research at EMA (EnprEMA), Online, European Medicines Agency, Amsterdam, the Netherlands, from 5 November 2026, 09:00 (CET) to 5 November 2026, 16:30 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/2026-annual-open-meeting-european-network-paediatric-research-ema-enprema",
+      "publishedAt": "2026-12-08",
+      "excerpt": "2026 annual open meeting of the European Network of Paediatric Research at EMA (EnprEMA), Online, European Medicines Agency, Amsterdam, the Netherlands, from 5 November 2026, 09:00 (CET) to 5 November 2026, 16:30 (CET)",
+      "sourceType": "rss"
+    },
     {
       "siteId": "PMDA：トップ 安全対策",
       "siteName": "Safety Measures (JP)",
@@ -600,8 +745,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[基準]治療抵抗性高血圧症に対する治療薬の開発にあたっての留意事項（Early Consideration）（日本語・英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0003.html",
@@ -630,8 +775,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
       "region": "JP",
       "title": "[健康]生物由来製品等の一覧を更新しました",
       "url": "https://www.pmda.go.jp/relief-services/infections/0032.html",
@@ -1830,8 +1975,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関する改正案の報告について（2026年12月）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
@@ -1840,8 +1985,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
@@ -1850,8 +1995,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
@@ -2360,8 +2505,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
       "region": "JP",
       "title": "[健康]副作用救済給付の決定に関する情報（2026年度9月分）を掲載しました",
       "url": "https://www.pmda.go.jp/relief-services/adr-sufferers/0043.html",
@@ -2825,16 +2970,6 @@
       "region": "JP",
       "title": "[医薬]GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/gmp-qms-gctp/gmp/0023.html",
-      "publishedAt": "2026-11-27",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[PMDA]医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年11月27日）",
-      "url": "https://www.pmda.go.jp/about-pmda/news-release/0107.pdf",
       "publishedAt": "2026-11-27",
       "excerpt": "",
       "sourceType": "rss"
@@ -3835,16 +3970,6 @@
       "region": "JP",
       "title": "[再生]「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年7月分の情報を追加しました",
       "url": "https://www.pmda.go.jp/safety/info-services/ctp/0006.html",
-      "publishedAt": "2026-11-25",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[全製品]外国製造業者認定・登録番号を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/drug-reviews/foreign-mfr/0003.html",
       "publishedAt": "2026-11-25",
       "excerpt": "",
       "sourceType": "rss"
@@ -6340,8 +6465,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[基準]小児用医薬品開発に関する治験相談についてのQ&A（英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0006.html",
@@ -29547,16 +29672,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/other/advice-manufacturers-2027-timetable-en.pdf",
       "publishedAt": "2026-09-09",
       "excerpt": "Advice to medical device manufacturers - 2027 Timetable",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "2026 annual open meeting of the European Network of Paediatric Research at EMA (EnprEMA), Online, European Medicines Agency, Amsterdam, the Netherlands, from 5 November 2026, 09:00 (CET) to 5 November 2026, 16:30 (CET)",
-      "url": "https://www.ema.europa.eu/en/events/2026-annual-open-meeting-european-network-paediatric-research-ema-enprema",
-      "publishedAt": "2026-09-09",
-      "excerpt": "2026 annual open meeting of the European Network of Paediatric Research at EMA (EnprEMA), Online, European Medicines Agency, Amsterdam, the Netherlands, from 5 November 2026, 09:00 (CET) to 5 November 2026, 16:30 (CET)",
       "sourceType": "rss"
     },
     {
