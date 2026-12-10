@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T23:31:33.850919+00:00",
-  "count": 5548,
+  "generatedAt": "2026-12-10T14:36:41.044674+00:00",
+  "count": 5573,
   "errors": [
     {
       "groupId": "ema",
@@ -8,15 +8,225 @@
       "error": "RSS fetch failed - keeping archived data"
     },
     {
+      "groupId": "ema",
+      "siteId": "ema-withdrawn-applications",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "ema",
+      "siteId": "ema-public-consultations",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "pmda",
+      "siteId": "PMDA：トップ 国際活動",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "pmda",
+      "siteId": "PMDA：トップ その他",
       "error": "RSS fetch failed - keeping archived data"
     }
   ],
   "items": [
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[医薬]クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他1件",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/recall-info/0002.html",
+      "publishedAt": "2026-12-10",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[医薬]「ニトロソアミン化合物検出のお知らせ（ゾーミッグ錠2.5mg、ゾーミッグRM錠2.5mg、リザトリプタンOD錠10mg「VTRS」）」を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/0371.html",
+      "publishedAt": "2026-12-10",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[全製品]IRB登録情報を更新しました",
+      "url": "https://www.pmda.go.jp/review-services/trials/0008.html",
+      "publishedAt": "2026-12-10",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Seventeenth industry stakeholder platform on research and development support, Online, European Medicines Agency, Amsterdam, the Netherlands, 26 November 2026",
+      "url": "https://www.ema.europa.eu/en/events/seventeenth-industry-stakeholder-platform-research-development-support",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Seventeenth industry stakeholder platform on research and development support, Online, European Medicines Agency, Amsterdam, the Netherlands, 26 November 2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "SPOR and XEVMPD status update webinar - Q1 2027, Broadcast, from 20 January 2027, 10:00 (CET) to 20 January 2027, 12:30 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/spor-xevmpd-status-update-webinar-q1-2027",
+      "publishedAt": "2026-12-10",
+      "excerpt": "SPOR and XEVMPD status update webinar - Q1 2027, Broadcast, from 20 January 2027, 10:00 (CET) to 20 January 2027, 12:30 (CET)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Report from the 2026 annual meeting of the European Network of Paediatric Research at the EMA (EnprEMA)",
+      "url": "https://www.ema.europa.eu/system/files/documents/report/report_2enprema_5_november_2026-en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Report from the 2026 annual meeting of the European Network of Paediatric Research at the EMA (EnprEMA)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Product Management Service (PMS) public API - Frequently asked questions (FAQs)",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/pms-public-api-faq-en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Product Management Service (PMS) public API - Frequently asked questions (FAQs)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "PSUSA/00010649/202602",
+      "url": "https://www.ema.europa.eu/en/medicines/psusa/psusa-00010649-202602",
+      "publishedAt": "2026-12-10",
+      "excerpt": "PSUSA/00010649/202602",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Minutes of the CHMP meeting 14-17 September 2026",
+      "url": "https://www.ema.europa.eu/system/files/documents/minutes/chmp-minutes-14-17-september-2026-en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Minutes of the CHMP meeting 14-17 September 2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-regulatory-and-procedural-guidelines",
+      "siteName": "Regulatory and procedural guidelines (human and veterinary)",
+      "region": "EU",
+      "title": "Member states contact points for translations review",
+      "url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/member-states-contact-points-translations-review_en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Member states contact points for translations review",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Member states contact points for translations review",
+      "url": "https://www.ema.europa.eu/system/files/documents/regulatory-procedural-guideline/member-states-contact-points-translations-review-v-73-en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Member states contact points for translations review",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Medicinal products for human use: monthly figures - November 2026",
+      "url": "https://www.ema.europa.eu/system/files/documents/report/monthly-statistic-report-november-2026-en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Medicinal products for human use: monthly figures - November 2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Evlarco, obicetrapib,ezetimibe, Date of authorisation: 18/09/2026, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evlarco",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Human medicines European public assessment report (EPAR): Evlarco, obicetrapib,ezetimibe, Date of authorisation: 18/09/2026, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Ethical use of animals in medicine testing",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/ethical-use-animals-medicine-testing",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Ethical use of animals in medicine testing",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Draft guideline on the principles of regulatory acceptance of New Approach Methodologies (NAMs) and 3Rs (Replacement, Reduction, Refinement) testing approaches - Revision 1",
+      "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/guideline-principles-regulatory-acceptance-nams-3rs-testing-approaches_en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Draft guideline on the principles of regulatory acceptance of New Approach Methodologies (NAMs) and 3Rs (Replacement, Reduction, Refinement) testing approaches - Revision 1",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-scientific-guidelines",
+      "siteName": "Scientific guidelines (human and veterinary)",
+      "region": "EU",
+      "title": "Draft guideline on the principles of regulatory acceptance of New Approach Methodologies (NAMs) and 3Rs (Replacement, Reduction, Refinement) testing approaches - Revision 1",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-principles-regulatory-acceptance-new-approach-methodologies-nams-3rs-replacement-reduction-refinement-testing-approaches-revision-1_en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Draft guideline on the principles of regulatory acceptance of New Approach Methodologies (NAMs) and 3Rs (Replacement, Reduction, Refinement) testing approaches - Revision 1",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Concept paper on the development of a guideline on non clinical and clinical evaluation of vaccines against Orthopoxviruses",
+      "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/concept-paper-orthopox-vaccines-guideline-en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Concept paper on the development of a guideline on non clinical and clinical evaluation of vaccines against Orthopoxviruses",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-scientific-guidelines",
+      "siteName": "Scientific guidelines (human and veterinary)",
+      "region": "EU",
+      "title": "Concept paper on the development of a guideline on non clinical and clinical evaluation of vaccines against Orthopoxviruses",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/concept-paper-development-guideline-non-clinical-clinical-evaluation-vaccines-against-orthopoxviruses_en.pdf",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Concept paper on the development of a guideline on non clinical and clinical evaluation of vaccines against Orthopoxviruses",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Annex to 14-17 September 2026 CHMP minutes",
+      "url": "https://www.ema.europa.eu/system/files/documents/minutes/chmp-annex-minutes-iris-procedures-14-17-september-2026-en.xlsx",
+      "publishedAt": "2026-12-10",
+      "excerpt": "Annex to 14-17 September 2026 CHMP minutes",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[調達]QuickSolution文書ファイル検索システム継続利用及び運用保守業務等一式",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1715.html",
@@ -40,16 +250,6 @@
       "region": "JP",
       "title": "[医薬]新医薬品の承認品目一覧（2026年12月4日承認分まで）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0040.html",
-      "publishedAt": "2026-12-09",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[医薬]クラスI回収 該当回収品目　新鮮凍結血漿-LR「日赤」480",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/recall-info/0002.html",
       "publishedAt": "2026-12-09",
       "excerpt": "",
       "sourceType": "rss"
@@ -92,6 +292,16 @@
       "url": "https://www.ema.europa.eu/en/events/second-european-medicines-agency-ema-association-clinical-research-organizations-acro-bilateral-meeting",
       "publishedAt": "2026-12-09",
       "excerpt": "Second European Medicines Agency (EMA) and Association of Clinical Research Organizations (ACRO) bilateral meeting, Online, European Medicines Agency, Amsterdam, the Netherlands, 19 April 2027",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Reviews of Pediatric Studies Conducted under BPCA and Pediatric Assessments Conducted Under PREA from 2012 – Present",
+      "url": "http://www.fda.gov/drugs/development-resources/reviews-pediatric-studies-conducted-under-bpca-and-pediatric-assessments-conducted-under-prea-2012",
+      "publishedAt": "2026-12-09",
+      "excerpt": "The following are the medical, statistical, and clinical pharmacology reviews of pediatric studies conducted in response to a Written Request issued under the BPCA and pediatric assessments conducted under PREA.",
       "sourceType": "rss"
     },
     {
@@ -162,6 +372,16 @@
       "url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/procedural-guidance-scientific-committees-members-experts-completing-european-medicines-agencys-declaration-interests-experts-management-tool_en.pdf",
       "publishedAt": "2026-12-09",
       "excerpt": "Procedural guidance to scientific committeesꞌ members and experts on completing the European Medicines Agencyꞌs declaration of interests in the Experts Management Tool",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Opioid Analgesic Risk Evaluation and Mitigation Strategy (REMS)",
+      "url": "http://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/opioid-analgesic-risk-evaluation-and-mitigation-strategy-rems",
+      "publishedAt": "2026-12-09",
+      "excerpt": "Learn about the FDA's Opioid Analgesic Risk Evaluation and Mitigation Strategy (REMS) designed to curb opioid misuse by ensuring safe prescribing, dispensing, and patient monitoring practices. This initiative targets healthcare professionals and aims to improve patient safety and opioid education.",
       "sourceType": "rss"
     },
     {
@@ -305,6 +525,36 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Generic Drug Facilities, Sites and Organization Lists",
+      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+      "publishedAt": "2026-12-09",
+      "excerpt": "Generic Drug Facilities, Sites and Organization Lists",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "GDUFA Type II API DMF Payment Receipts Report",
+      "url": "http://www.fda.gov/industry/fda-user-fee-programs/gdufa-type-ii-api-dmf-payment-receipts-report",
+      "publishedAt": "2026-12-09",
+      "excerpt": "GDUFA Type II API DMF Payment Receipts Report",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA Drug Competition Action Plan | Closing loopholes that allow brand-name drug companies to “game” FDA rules in ways that delay the generic competition Congress intended",
+      "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules",
+      "publishedAt": "2026-12-09",
+      "excerpt": "FDA aims to reduce the so-called “gaming” that frustrates and delays generic drug approvals and extends brand monopolies beyond what Congress intended with the Hatch-Waxman Amendments of 1984.",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -312,6 +562,16 @@
       "url": "https://www.ema.europa.eu/en/human-regulatory-overview/medical-devices/expert-panel-support-breakthrough-medical-devices-pilot-programme",
       "publishedAt": "2026-12-09",
       "excerpt": "Expert panel support for breakthrough medical devices: pilot programme",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "publishedAt": "2026-12-09",
+      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
       "sourceType": "rss"
     },
     {
@@ -338,10 +598,40 @@
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
+      "title": "Draft qualification opinion for Plasmodium 18S rRNA-based malaria diagnostics",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/draft-qualification-opinion-plasmodium-18s-rrna-based-malaria-diagnostics-en_1.pdf",
+      "publishedAt": "2026-12-09",
+      "excerpt": "Draft qualification opinion for Plasmodium 18S rRNA-based malaria diagnostics",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Compounding Quality Center of Excellence | Annual Conference",
+      "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
+      "publishedAt": "2026-12-09",
+      "excerpt": "Compounding Quality Center of Excellence Virtual Conference",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
       "title": "Cancer Medicines Forum",
       "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/cancer-medicines/cancer-medicines-forum",
       "publishedAt": "2026-12-09",
       "excerpt": "Cancer Medicines Forum",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "CDER Quantitative Medicine Center of Excellence (QM CoE)",
+      "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-quantitative-medicine-center-excellence-qm-coe",
+      "publishedAt": "2026-12-09",
+      "excerpt": "The Center for Drug Evaluation and Research Quantitative Medicine Center of Excellence is established to facilitate and coordinate the continuous evolution and consistent application of quantitative medicine for drug development and regulatory decision-making across CDER.",
       "sourceType": "rss"
     },
     {
@@ -352,6 +642,26 @@
       "url": "https://www.ema.europa.eu/system/files/documents/other/breakthrough-status-request-template-applicants-breakthrough-medical-devices-pilot_en.docx",
       "publishedAt": "2026-12-09",
       "excerpt": "Breakthrough status request: Template for applicants for breakthrough medical devices pilot",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "About the Quantitative Medicine Center of Excellence (QM CoE)",
+      "url": "http://www.fda.gov/about-fda/cder-quantitative-medicine-center-excellence-qm-coe/about-quantitative-medicine-center-excellence-qm-coe",
+      "publishedAt": "2026-12-09",
+      "excerpt": "To ensure the CoE is equipped to carry out its mission, the CoE will be governed by leadership from the Office of Generic Drugs, Office of New Drugs, Office of Pharmaceutical Quality, and Office of Translational Sciences.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "2027 Compounding Quality Center of Excellence Annual Conference - 03/11/2027",
+      "url": "http://www.fda.gov/drugs/news-events-human-drugs/2027-compounding-quality-center-excellence-annual-conference-03112027",
+      "publishedAt": "2026-12-09",
+      "excerpt": "The 2027 Compounding Quality Center of Excellence Conference will bring together outsourcing facilities, pharmacy compounders, regulators, health care providers, suppliers and other industry stakeholders to advance quality across the compounding industry. The conference is co-sponsored by the FDA and the International Society for Pharmaceutical Eng",
       "sourceType": "rss"
     },
     {
@@ -375,8 +685,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[調達]人事情報管理システム「カオナビ」運用支援業務",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1716.html",
@@ -405,8 +715,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年12月8日）",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0107.pdf",
@@ -428,6 +738,16 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
+      "title": "Zydus Lifesciences Limited - 685224 - 12/09/2025",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-685224-12092025-0",
+      "publishedAt": "2026-12-08",
+      "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
       "title": "What's New Related to Drugs",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
       "publishedAt": "2026-12-08",
@@ -442,6 +762,16 @@
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wellmedr-llc-dba-wellmedr-736523-11242026",
       "publishedAt": "2026-12-08",
       "excerpt": "False & Misleading Claims/Misbranded (Telehealth)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Walgreen Company - 662158 - 12/19/2025",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/walgreen-company-662158-12192025",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Failure to Register and List",
       "sourceType": "rss"
     },
     {
@@ -472,6 +802,16 @@
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tablet-llc-dba-tablet-736515-11242026",
       "publishedAt": "2026-12-08",
       "excerpt": "False & Misleading Claims/Misbranded (Telehealth)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Study Data Standards Resources",
+      "url": "http://www.fda.gov/industry/fda-data-standards-advisory-board/study-data-standards-resources",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Study Data Standards Resources",
       "sourceType": "rss"
     },
     {
@@ -525,6 +865,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "PDUFA VI Information Technology Goals and Progress",
+      "url": "http://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-vi-information-technology-goals-and-progress",
+      "publishedAt": "2026-12-08",
+      "excerpt": "FDA is committed to achieve the long-term goal of improving the predictability and consistency of the electronic submission process (Section IV. B), and enhancing transparency and accountability of FDA information technology related activities (Section IV. C).",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -562,6 +912,16 @@
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lan-luo-md-facc-742529-11242026",
       "publishedAt": "2026-12-08",
       "excerpt": "Clinical Investigator",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Konrad Rejdak, MD, PhD - 671405 - 05/01/2025",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/konrad-rejdak-md-phd-671405-05012025",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Bioresearch Monitoring Program/IRB",
       "sourceType": "rss"
     },
     {
@@ -715,16 +1075,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Generic Drug Facilities, Sites and Organization Lists",
-      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-      "publishedAt": "2026-12-08",
-      "excerpt": "Generic Drug Facilities, Sites and Organization Lists",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -782,6 +1132,26 @@
       "url": "http://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/fda-rare-disease-innovation-hub",
       "publishedAt": "2026-12-08",
       "excerpt": "FDA created the Rare Disease Innovation Hub (the Hub) to serve as a point of collaboration and connectivity between CBER and CDER with the goal of ultimately improving outcomes for patients.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA Drug Competition Action Plan",
+      "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan",
+      "publishedAt": "2026-12-08",
+      "excerpt": "FDA's Drug Competition Action Plan (DCAP) encourages robust and timely market competition for generic drugs and helps bring greater efficiency and transparency to the generic drug review process, without sacrificing the scientific rigor underlying our generic drug program.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Eurosirel S.P.A - 690733 - 01/26/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eurosirel-spa-690733-01262026",
+      "publishedAt": "2026-12-08",
+      "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
       "sourceType": "rss"
     },
     {
@@ -868,6 +1238,16 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
+      "title": "Data Standards Catalog",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-standards-catalog",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Data Standards Catalog",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
       "title": "Concierge Services PC dba The Remedy Realm - 736516 - 11/24/2026",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/concierge-services-pc-dba-remedy-realm-736516-11242026",
       "publishedAt": "2026-12-08",
@@ -902,6 +1282,16 @@
       "url": "https://www.ema.europa.eu/system/files/documents/presentation/sponsor-faqs_-v1-1-en.pdf",
       "publishedAt": "2026-12-08",
       "excerpt": "Clinical Trial Information System (CTIS) - Sponsor Frequently Asked Questions (FAQ)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "CelestaPro - 718613 - 11/03/2025",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/celestapro-718613-11032025",
+      "publishedAt": "2026-12-08",
+      "excerpt": "Unapproved New Drugs/Misbranded Botox",
       "sourceType": "rss"
     },
     {
@@ -972,6 +1362,16 @@
       "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/bioresearch-monitoring-information-system-bmis",
       "publishedAt": "2026-12-08",
       "excerpt": "Bioresearch Monitoring Information System (BMIS) background page with download file.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Apitoria Pharma Private Limited Unit 1 - 618091 - 11/13/2025",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/apitoria-pharma-private-limited-unit-1-618091-11132025",
+      "publishedAt": "2026-12-08",
+      "excerpt": "CGMP/Active Pharmaceutical Ingredient (API)/Adulterated",
       "sourceType": "rss"
     },
     {
@@ -1378,16 +1778,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "Drugs@FDA Data Files",
-      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-      "publishedAt": "2026-12-07",
-      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "Drug Safety Communications",
       "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications",
       "publishedAt": "2026-12-07",
@@ -1545,8 +1935,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 国際活動",
-      "siteName": "International (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[基準]治療抵抗性高血圧症に対する治療薬の開発にあたっての留意事項（Early Consideration）（日本語・英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0003.html",
@@ -1585,8 +1975,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]専門委員名簿を更新しました",
       "url": "https://www.pmda.go.jp/about-pmda/outline/0016.html",
@@ -1595,8 +1985,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]医療機器WEB申請プラットフォーム（DWAP）の復旧対応状況について（2026年12月4日）",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0105.html",
@@ -1815,8 +2205,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-withdrawn-applications",
-      "siteName": "Withdrawn applications",
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Viokat, diazoxide choline, Status: Application withdrawn",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/viokat",
@@ -2025,8 +2415,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[調達]一般競争入札公告（生産性の向上（業務効率化・合理化）を推進するチームマネジメントに関するワークショップ型研修）",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1714.html",
@@ -2035,8 +2425,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（医薬品等の安全性情報の収集業務（技術系））の募集について",
       "url": "https://www.pmda.go.jp/recruit/0881.html",
@@ -2102,16 +2492,6 @@
       "url": "https://www.ema.europa.eu/en/events/sixth-veterinary-big-data-stakeholder-forum",
       "publishedAt": "2026-12-03",
       "excerpt": "Sixth Veterinary Big Data Stakeholder Forum, European Medicines Agency, Amsterdam, the Netherlands, from 10 November 2026, 13:00 (CET) to 10 November 2026, 17:30 (CET)",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Reviews of Pediatric Studies Conducted under BPCA and Pediatric Assessments Conducted Under PREA from 2012 – Present",
-      "url": "http://www.fda.gov/drugs/development-resources/reviews-pediatric-studies-conducted-under-bpca-and-pediatric-assessments-conducted-under-prea-2012",
-      "publishedAt": "2026-12-03",
-      "excerpt": "The following are the medical, statistical, and clinical pharmacology reviews of pediatric studies conducted in response to a Written Request issued under the BPCA and pediatric assessments conducted under PREA.",
       "sourceType": "rss"
     },
     {
@@ -2475,16 +2855,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[医薬]「「「医薬品におけるニトロソアミン類の混入リスクに関する自主点検について」に関する質疑応答集（Q&amp;A）について」の一部改正について」等の事務連絡（2件）を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/0371.html",
-      "publishedAt": "2026-12-02",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -2665,8 +3035,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-public-consultations",
-      "siteName": "Public consultations",
+      "siteId": "ema-scientific-guidelines",
+      "siteName": "Scientific guidelines (human and veterinary)",
       "region": "EU",
       "title": "Draft guideline on considerations for a human radiolabelled mass balance study of a medicinal product",
       "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-considerations-human-radiolabelled-mass-balance-study-medicinal-product_en.pdf",
@@ -2755,8 +3125,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 国際活動",
-      "siteName": "International (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関する改正案の報告について（2026年12月）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
@@ -2765,8 +3135,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 国際活動",
-      "siteName": "International (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
@@ -2775,8 +3145,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 国際活動",
-      "siteName": "International (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
@@ -3705,8 +4075,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[調達]契約締結状況について",
       "url": "https://www.pmda.go.jp/procurements/contract-info/0002.html",
@@ -3715,8 +4085,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[調達]令和8年度（2028年度） PMDA-ATC Seminar2027に係る海外参加者招へい事業の委託",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1712.html",
@@ -3725,8 +4095,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[調達]一般競争入札公告（共用LAN システム SKYSEA クライアントライセンス保守調達）",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1713.html",
@@ -4695,8 +5065,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（規格基準作成業務に係る補助業務等（技術系））の募集について",
       "url": "https://www.pmda.go.jp/recruit/0785.html",
@@ -5205,8 +5575,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]令和8事業年度第2回審査・安全業務委員会　開催案内を掲載しました",
       "url": "https://www.pmda.go.jp/about-pmda/advisory-council-information/review-and-safety/0071.html",
@@ -6495,8 +6865,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（医薬翻訳事務）の募集について（採用時期を更新しました）",
       "url": "https://www.pmda.go.jp/recruit/0429.html",
@@ -6622,16 +6992,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/template-form/pre-submission-interactions-form-maa_en.docx",
       "publishedAt": "2026-11-20",
       "excerpt": "Pre-submission interactions form for marketing authorisation application",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "PSUSA/00010649/202602",
-      "url": "https://www.ema.europa.eu/en/medicines/psusa/psusa-00010649-202602",
-      "publishedAt": "2026-11-20",
-      "excerpt": "PSUSA/00010649/202602",
       "sourceType": "rss"
     },
     {
@@ -7185,8 +7545,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 国際活動",
-      "siteName": "International (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[基準]小児用医薬品開発に関する治験相談についてのQ&A（英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0006.html",
@@ -7952,16 +8312,6 @@
       "url": "http://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program",
       "publishedAt": "2026-11-19",
       "excerpt": "To allow for earlier approval of drugs that treat serious conditions and fill an unmet medical need based on a surrogate endpoint",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[全製品]IRB登録情報を更新しました",
-      "url": "https://www.pmda.go.jp/review-services/trials/0008.html",
-      "publishedAt": "2026-11-18",
-      "excerpt": "",
       "sourceType": "rss"
     },
     {
@@ -9225,8 +9575,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 国際活動",
-      "siteName": "International (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[RS][イベント]第13回PMDAレギュラトリーサイエンス研究会の開催について更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/symposia/0035.html",
@@ -9865,8 +10215,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-public-consultations",
-      "siteName": "Public consultations",
+      "siteId": "ema-scientific-guidelines",
+      "siteName": "Scientific guidelines (human and veterinary)",
       "region": "EU",
       "title": "VICH GL49: Studies to evaluate the metabolism and residue kinetics of veterinary drugs in food producing animals: validation of analytical methods used in residue depletion studies - Revision 2",
       "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/vich-gl49-studies-evaluate-metabolism-residue-kinetics-veterinary-drugs-food-producing-animals-validation-analytical-methods-used-residue-depletion-studies-revision-2_en.pdf",
@@ -10625,8 +10975,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-public-consultations",
-      "siteName": "Public consultations",
+      "siteId": "ema-scientific-guidelines",
+      "siteName": "Scientific guidelines (human and veterinary)",
       "region": "EU",
       "title": "Draft guideline on veterinary good pharmacovigilance practices (VGVP) - List of medically important (MI) VeDDRA terms",
       "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-veterinary-good-pharmacovigilance-practices-vgvp-list-medically-important-mi-veddra-terms_en.pdf",
@@ -13392,16 +13742,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/report/highlight-report-combination-products-operational-group-combo-medical-device-md-stream_en.pdf",
       "publishedAt": "2026-11-06",
       "excerpt": "Highlight report - Combination Products Operational Group (COMBO) - Medical Devices stream - October 2026",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "GDUFA Type II API DMF Payment Receipts Report",
-      "url": "http://www.fda.gov/industry/fda-user-fee-programs/gdufa-type-ii-api-dmf-payment-receipts-report",
-      "publishedAt": "2026-11-06",
-      "excerpt": "GDUFA Type II API DMF Payment Receipts Report",
       "sourceType": "rss"
     },
     {
@@ -25075,16 +25415,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "CDER Quantitative Medicine Center of Excellence (QM CoE)",
-      "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-quantitative-medicine-center-excellence-qm-coe",
-      "publishedAt": "2026-10-05",
-      "excerpt": "The Center for Drug Evaluation and Research Quantitative Medicine Center of Excellence is established to facilitate and coordinate the continuous evolution and consistent application of quantitative medicine for drug development and regulatory decision-making across CDER.",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -26212,16 +26542,6 @@
       "url": "http://www.fda.gov/about-fda/fda-commissioner/tailstorm-health-inc-chandler-az-483-issued-08282026",
       "publishedAt": "2026-09-29",
       "excerpt": "Task Description Request\tPlease post to the OII FOIA Electronic Reading Room Record Date\t8/28/2026 Short Title (70 char)\tTailstorm Health Inc. Chandler, AZ. 483 issued 08/28/2026 FEI Number\t3015929581 Firm Name\tTailstorm Health Inc Record Type\t483 State\tAZ Establishment Type\tOutsourcing Facility",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Study Data Standards Resources",
-      "url": "http://www.fda.gov/industry/fda-data-standards-advisory-board/study-data-standards-resources",
-      "publishedAt": "2026-09-29",
-      "excerpt": "Study Data Standards Resources",
       "sourceType": "rss"
     },
     {
@@ -29885,16 +30205,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Compounding Quality Center of Excellence | Annual Conference",
-      "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
-      "publishedAt": "2026-09-10",
-      "excerpt": "Compounding Quality Center of Excellence Virtual Conference",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -29932,16 +30242,6 @@
       "url": "http://www.fda.gov/about-fda/fda-commissioner/apollo-care-llc-columbia-mo-483-issued-7282026",
       "publishedAt": "2026-09-10",
       "excerpt": "Task Description Request\tPlease post to the OII FOIA Electronic Reading Room Record Date\t7/28/2026 Short Title (70 char)\tApollo Care LLC. Columbia, MO. 483 issued 7/28/2026 FEI Number\t3013927023 Firm Name\tApollo Care LLC Record Type\t483 State\tMO Establishment Type\t503B Outsourcing Facility",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "2027 Compounding Quality Center of Excellence Annual Conference - 03/11/2027",
-      "url": "http://www.fda.gov/drugs/news-events-human-drugs/2027-compounding-quality-center-excellence-annual-conference-03112027",
-      "publishedAt": "2026-09-10",
-      "excerpt": "The 2027 Compounding Quality Center of Excellence Conference will bring together outsourcing facilities, pharmacy compounders, regulators, health care providers, suppliers and other industry stakeholders to advance quality across the compounding industry. The conference is co-sponsored by the FDA and the International Society for Pharmaceutical Eng",
       "sourceType": "rss"
     },
     {
@@ -30312,16 +30612,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/psusa/psusa-00003159-202512",
       "publishedAt": "2026-09-08",
       "excerpt": "PSUSA/00003159/202512",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-regulatory-and-procedural-guidelines",
-      "siteName": "Regulatory and procedural guidelines (human and veterinary)",
-      "region": "EU",
-      "title": "Member states contact points for translations review",
-      "url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/member-states-contact-points-translations-review_en.pdf",
-      "publishedAt": "2026-09-08",
-      "excerpt": "Member states contact points for translations review",
       "sourceType": "rss"
     },
     {
@@ -35835,16 +36125,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "FDA Drug Competition Action Plan",
-      "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan",
-      "publishedAt": "2026-08-17",
-      "excerpt": "FDA's Drug Competition Action Plan (DCAP) encourages robust and timely market competition for generic drugs and helps bring greater efficiency and transparency to the generic drug review process, without sacrificing the scientific rigor underlying our generic drug program.",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -40142,16 +40422,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ubeslo",
       "publishedAt": "2026-07-24",
       "excerpt": "Human medicines European public assessment report (EPAR): Ubeslo, obicetrapib, Status: Opinion",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-highlights-newsletter",
-      "siteName": "Human Medicines Highlights newsletter",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Evlarco, obicetrapib,ezetimibe, Status: Opinion",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evlarco",
-      "publishedAt": "2026-07-24",
-      "excerpt": "Human medicines European public assessment report (EPAR): Evlarco, obicetrapib,ezetimibe, Status: Opinion",
       "sourceType": "rss"
     },
     {
