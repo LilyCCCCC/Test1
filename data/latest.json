@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T10:53:16.586189+00:00",
-  "count": 5636,
+  "generatedAt": "2026-12-15T08:46:16.487275+00:00",
+  "count": 5656,
   "errors": [
     {
       "groupId": "ema",
@@ -11,27 +11,22 @@
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
       "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 国際活動",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ その他",
-      "error": "RSS fetch failed - keeping archived data"
     }
   ],
   "items": [
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[医薬]［MID-NET］MID-NETの利活用状況を更新しました",
+      "url": "https://www.pmda.go.jp/safety/mid-net/0010.html",
+      "publishedAt": "2026-12-15",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[調達]調達予定案件一覧",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/procurement-plan/0001.html",
@@ -40,8 +35,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（医薬品・医療機器の審査等に関する事務補助（事務系））の募集について",
       "url": "https://www.pmda.go.jp/recruit/0802.html",
@@ -63,10 +58,190 @@
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
+      "title": "Women's health",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/womens-health",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Women's health",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Website outages and upgrades",
+      "url": "https://www.ema.europa.eu/en/about-us/about-website/website-outages-upgrades",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Website outages and upgrades",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Union list of critical medicines",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/medicine-shortages-availability-issues/availability-medicines-during-crises/union-list-critical-medicines",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Union list of critical medicines",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-recalls",
+      "siteName": "Recalls",
+      "region": "US",
+      "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+      "publishedAt": "2026-12-14",
+      "excerpt": "December 8, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because the bars contain undeclared milk. People who have a milk allergy or severe sensitivity to milk run the risk of a serious or life-t",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Referral: Sodium oxybate-containing syrup and oral solution for alcohol dependence, sodium oxybate Article 31 referrals European Commission final decision, 17/09/2026, 25/11/2026, 14/12/2026",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/sodium-oxybate-containing-syrup-oral-solution-alcohol-dependence",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Referral: Sodium oxybate-containing syrup and oral solution for alcohol dependence, sodium oxybate Article 31 referrals European Commission final decision, 17/09/2026, 25/11/2026, 14/12/2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
       "title": "Referral: Ipidacrine-containing medicinal products, ipidacrine Article 31 referrals European Commission final decision, 17/09/2026, 20/11/2026, 14/12/2026",
       "url": "https://www.ema.europa.eu/en/medicines/human/referrals/ipidacrine-containing-medicinal-products",
       "publishedAt": "2026-12-14",
       "excerpt": "Referral: Ipidacrine-containing medicinal products, ipidacrine Article 31 referrals European Commission final decision, 17/09/2026, 20/11/2026, 14/12/2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Q&A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - March 2027, Online, Broadcast, from 2 March 2027, 09:30 (CET) to 2 March 2027, 10:30 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/qa-clinic-extended-eudravigilance-medicinal-product-dictionary-xevmpd-service-march-2027",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Q&A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - March 2027, Online, Broadcast, from 2 March 2027, 09:30 (CET) to 2 March 2027, 10:30 (CET)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Q&A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - February 2027, Online, Broadcast, from 2 February 2027, 09:30 (CET) to 2 February 2027, 10:30 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/qa-clinic-extended-eudravigilance-medicinal-product-dictionary-xevmpd-service-february-2027",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Q&A clinic on eXtended EudraVigilance Medicinal Product Dictionary (XEVMPD) service - February 2027, Online, Broadcast, from 2 February 2027, 09:30 (CET) to 2 February 2027, 10:30 (CET)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - March 2027, Online, Broadcast, from 4 March 2027, 09:30 (CET) to 4 March 2027, 10:30 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/pms-qa-clinic-product-user-interface-pui-application-programming-interface-api-march-2027",
+      "publishedAt": "2026-12-14",
+      "excerpt": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - March 2027, Online, Broadcast, from 4 March 2027, 09:30 (CET) to 4 March 2027, 10:30 (CET)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - March 2027, Online, Broadcast, from 23 March 2027, 09:30 (CET) to 23 March 2027, 10:30 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/pms-qa-clinic-product-user-interface-pui-application-programming-interface-api-march-2027-0",
+      "publishedAt": "2026-12-14",
+      "excerpt": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - March 2027, Online, Broadcast, from 23 March 2027, 09:30 (CET) to 23 March 2027, 10:30 (CET)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - February 2027, Online, Broadcast, from 4 February 2027, 09:30 (CET) to 4 February 2027, 10:30 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/pms-qa-clinic-product-user-interface-pui-application-programming-interface-api-february-2027-0",
+      "publishedAt": "2026-12-14",
+      "excerpt": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - February 2027, Online, Broadcast, from 4 February 2027, 09:30 (CET) to 4 February 2027, 10:30 (CET)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - February 2027, Online, Broadcast, from 18 February 2027, 09:30 (CET) to 18 February 2027, 10:30 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/pms-qa-clinic-product-user-interface-pui-application-programming-interface-api-february-2027",
+      "publishedAt": "2026-12-14",
+      "excerpt": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - February 2027, Online, Broadcast, from 18 February 2027, 09:30 (CET) to 18 February 2027, 10:30 (CET)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Opinion on medicine for use outside EU: Fexinidazole Winthrop, fexinidazole, Trypanosomiasis, African, 15/11/2018  Positive opinion",
+      "url": "https://www.ema.europa.eu/en/opinion-medicine-use-outside-EU/human/fexinidazole-winthrop",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Opinion on medicine for use outside EU: Fexinidazole Winthrop, fexinidazole, Trypanosomiasis, African, 15/11/2018  Positive opinion",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "New EU pharmaceutical legislation: Implementation areas and related guidance",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation/new-eu-pharmaceutical-legislation-implementation-areas-related-guidance",
+      "publishedAt": "2026-12-14",
+      "excerpt": "New EU pharmaceutical legislation: Implementation areas and related guidance",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Zolgensma, onasemnogene abeparvovec, Date of authorisation: 18/05/2020, Revision: 24, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Zolgensma, onasemnogene abeparvovec, Date of authorisation: 18/05/2020, Revision: 24, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Vueway, gadopiclenol, Date of authorisation: 07/12/2023, Revision: 5, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vueway",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Vueway, gadopiclenol, Date of authorisation: 07/12/2023, Revision: 5, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Vlustozik (previously Ibuprofen Gen.Orph), ibuprofen, Date of authorisation: 16/02/2024, Revision: 6, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vlustozik",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Vlustozik (previously Ibuprofen Gen.Orph), ibuprofen, Date of authorisation: 16/02/2024, Revision: 6, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Vimkunya, Chikungunya vaccine (recombinant, adsorbed), Date of authorisation: 28/02/2025, Revision: 1, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vimkunya",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Vimkunya, Chikungunya vaccine (recombinant, adsorbed), Date of authorisation: 28/02/2025, Revision: 1, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Vemlidy, tenofovir alafenamide, Date of authorisation: 09/01/2017, Revision: 18, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vemlidy",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Vemlidy, tenofovir alafenamide, Date of authorisation: 09/01/2017, Revision: 18, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -93,10 +268,70 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Sogroya, somapacitan, Date of authorisation: 31/03/2021, Revision: 7, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Sogroya, somapacitan, Date of authorisation: 31/03/2021, Revision: 7, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Skyrizi, risankizumab, Date of authorisation: 26/04/2019, Revision: 33, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/skyrizi",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Skyrizi, risankizumab, Date of authorisation: 26/04/2019, Revision: 33, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Scemblix, asciminib, Date of authorisation: 25/08/2022, Revision: 17, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scemblix",
       "publishedAt": "2026-12-14",
       "excerpt": "Human medicines European public assessment report (EPAR): Scemblix, asciminib, Date of authorisation: 25/08/2022, Revision: 17, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Retsevmo, selpercatinib, Date of authorisation: 11/02/2021, Revision: 22, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/retsevmo",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Retsevmo, selpercatinib, Date of authorisation: 11/02/2021, Revision: 22, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Repatha, evolocumab, Date of authorisation: 17/07/2015, Revision: 29, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Repatha, evolocumab, Date of authorisation: 17/07/2015, Revision: 29, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Ranivisio, ranibizumab, Date of authorisation: 25/08/2022, Revision: 9, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Ranivisio, ranibizumab, Date of authorisation: 25/08/2022, Revision: 9, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Nemluvio, nemolizumab, Date of authorisation: 12/02/2025, Revision: 8, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nemluvio",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Nemluvio, nemolizumab, Date of authorisation: 12/02/2025, Revision: 8, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -113,10 +348,70 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): M-M-RVaxPro, measles, mumps and rubella vaccine (live), Date of authorisation: 05/05/2006, Revision: 36, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/m-m-rvaxpro",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): M-M-RVaxPro, measles, mumps and rubella vaccine (live), Date of authorisation: 05/05/2006, Revision: 36, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Lyvdelzi (previously Seladelpar Gilead), seladelpar lysine dihydrate, Revision: 5, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyvdelzi",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Lyvdelzi (previously Seladelpar Gilead), seladelpar lysine dihydrate, Revision: 5, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Kefdensis, denosumab, Date of authorisation: 17/11/2025, Revision: 4, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kefdensis",
       "publishedAt": "2026-12-14",
       "excerpt": "Human medicines European public assessment report (EPAR): Kefdensis, denosumab, Date of authorisation: 17/11/2025, Revision: 4, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Frehemgo, denecimig, Date of authorisation: 12/11/2026, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Frehemgo, denecimig, Date of authorisation: 12/11/2026, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Epruvy (previously Ranibizumab Midas), ranibizumab, Date of authorisation: 19/09/2024, Revision: 6, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Epruvy (previously Ranibizumab Midas), ranibizumab, Date of authorisation: 19/09/2024, Revision: 6, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Elucirem, gadopiclenol, Date of authorisation: 07/12/2023, Revision: 5, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elucirem",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Elucirem, gadopiclenol, Date of authorisation: 07/12/2023, Revision: 5, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Ajovy, fremanezumab, Date of authorisation: 28/03/2019, Revision: 14, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ajovy",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Human medicines European public assessment report (EPAR): Ajovy, fremanezumab, Date of authorisation: 28/03/2019, Revision: 14, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -127,6 +422,76 @@
       "url": "https://www.pmda.go.jp/review-services/gmp-qms-gctp/gmp/0025.html",
       "publishedAt": "2026-12-14",
       "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Factsheet: EMA e-learning platform: Training resources for African regulators",
+      "url": "https://www.ema.europa.eu/system/files/documents/leaflet/2026-11_ema-euntc-ama-factsheet_corporate_website_en.pdf",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Factsheet: EMA e-learning platform: Training resources for African regulators",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Electronic product information (ePI) roadmap",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/epi_roadmap_publication_dec2026_hma_ema-en.pdf",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Electronic product information (ePI) roadmap",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-news-and-press-releases",
+      "siteName": "News and press releases",
+      "region": "EU",
+      "title": "Electronic product information (ePI) goes live: submissions start with vaccines",
+      "url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+      "publishedAt": "2026-12-14",
+      "excerpt": "EMA, the Heads of Medicines Agencies (HMA) and the European Commission (EC) jointly announce the opening of voluntary submissions of electronic product information (ePI) for…,         ePI will bring many public health benefits, including significantly shortening the time it takes to provide patients across the EU with updates to information about…,   Today’s launch comes ahead of the phased implementation of ePI provisions under the new EU pharmaceutical legislation, expected over the coming yea",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Electronic product information (ePI)",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/product-information-requirements/electronic-product-information-epi",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Electronic product information (ePI)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-medwatch",
+      "siteName": "MedWatch Safety Alerts",
+      "region": "US",
+      "title": "B. Braun Medical Inc. Issues Nationwide Recall of Certain B3 Low Volume Bloodlines Due to Potential Blood Leakage",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
+      "publishedAt": "2026-12-14",
+      "excerpt": "FOR IMMEDIATE RELEASE – December 14, 2026– Bethlehem, PA, B. Braun Medical Inc. is recalling 11 lots of B3 Low Volume Bloodlines, product codes B3-3632M3705 (Low Vol, No Chamber 2.6mm Pump Segment) and B3-4630M4705 (Low Vol, No Chamber 4.8mm Pump Segment), to the hospital/healthcare facility level",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Availability of medicines before and during crises",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/medicine-shortages-availability-issues/availability-medicines-during-crises",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Availability of medicines before and during crises",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Applications for new human medicines under evaluation: December 2026",
+      "url": "https://www.ema.europa.eu/system/files/documents/report/2026-12-inn-report-en.xlsx",
+      "publishedAt": "2026-12-14",
+      "excerpt": "Applications for new human medicines under evaluation: December 2026",
       "sourceType": "rss"
     },
     {
@@ -180,8 +545,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方]日局におけるPDG調和文書への対応状況（試験法等）を更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0021.html",
@@ -190,8 +555,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方]日局におけるPDG調和文書への対応状況（医薬品各条）を更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0020.html",
@@ -200,8 +565,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[基準]海外で臨床開発が先行した抗悪性腫瘍剤にかかる日本人患者の忍容性評価の考え方について（Early Consideration）（日本語・英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0003.html",
@@ -230,8 +595,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[PMDA]報告受付サイトの停止について[391KB]（2026年12月11日）",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0108.pdf",
@@ -526,7 +891,7 @@
       "title": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026",
       "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
       "publishedAt": "2026-12-11",
-      "excerpt": "Ten new medicines recommended for approvalEMA’s human medicines committee (CHMP) recommended 10 medicines for approval at its December 2026 meeting.Ambelvist (gadoquatrane)…,       CHMP statistics  Key figures from the December 2026 CHMP meeting are represented in the graphic below.        © European Medicines Agency ,                                                                                                                                                     CHMP statistics:…,       Positi",
+      "excerpt": "Ten new medicines recommended for approvalEMA’s human medicines committee (CHMP) recommended 10 medicines for approval at its December 2026 meeting.Ambelvist (gadoquatrane)…,       CHMP statistics  Key figures from the December 2026 CHMP meeting are represented in the graphic below.        © European Medicines Agency,                                                                                                                                                     CHMP statistics:…,       Positiv",
       "sourceType": "rss"
     },
     {
@@ -1273,16 +1638,6 @@
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
-      "title": "Availability of medicines before and during crises",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/medicine-shortages-availability-issues/availability-medicines-during-crises",
-      "publishedAt": "2026-12-10",
-      "excerpt": "Availability of medicines before and during crises",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
       "title": "Annex to 14-17 September 2026 CHMP minutes",
       "url": "https://www.ema.europa.eu/system/files/documents/minutes/chmp-annex-minutes-iris-procedures-14-17-september-2026-en.xlsx",
       "publishedAt": "2026-12-10",
@@ -1290,8 +1645,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[調達]QuickSolution文書ファイル検索システム継続利用及び運用保守業務等一式",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1715.html",
@@ -1337,16 +1692,6 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
       "publishedAt": "2026-12-09",
       "excerpt": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a productio",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "Women's health",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/womens-health",
-      "publishedAt": "2026-12-09",
-      "excerpt": "Women's health",
       "sourceType": "rss"
     },
     {
@@ -1730,8 +2075,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[調達]人事情報管理システム「カオナビ」運用支援業務",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1716.html",
@@ -1760,8 +2105,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[PMDA]医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年12月8日）",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0107.pdf",
@@ -2970,8 +3315,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[PMDA]専門委員名簿を更新しました",
       "url": "https://www.pmda.go.jp/about-pmda/outline/0016.html",
@@ -2980,8 +3325,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[PMDA]医療機器WEB申請プラットフォーム（DWAP）の復旧対応状況について（2026年12月4日）",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0105.html",
@@ -3107,16 +3452,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/report/report-hma-ema-ai-data-forum-2026-en.pdf",
       "publishedAt": "2026-12-04",
       "excerpt": "Report - HMA / EMA multistakeholder AI and Data forum: Build trustworthy AI on strong data foundations",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "Referral: Sodium oxybate-containing syrup and oral solution for alcohol dependence, sodium oxybate Article 31 referrals European Commission final decision, 17/09/2026, 25/11/2026, 04/12/2026",
-      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/sodium-oxybate-containing-syrup-oral-solution-alcohol-dependence",
-      "publishedAt": "2026-12-04",
-      "excerpt": "Referral: Sodium oxybate-containing syrup and oral solution for alcohol dependence, sodium oxybate Article 31 referrals European Commission final decision, 17/09/2026, 25/11/2026, 04/12/2026",
       "sourceType": "rss"
     },
     {
@@ -3390,8 +3725,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[調達]一般競争入札公告（生産性の向上（業務効率化・合理化）を推進するチームマネジメントに関するワークショップ型研修）",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1714.html",
@@ -3400,8 +3735,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（医薬品等の安全性情報の収集業務（技術系））の募集について",
       "url": "https://www.pmda.go.jp/recruit/0881.html",
@@ -3527,16 +3862,6 @@
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-11182026",
       "publishedAt": "2026-12-03",
       "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated/Misbranded",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "New EU pharmaceutical legislation: Implementation areas and related guidance",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation/new-eu-pharmaceutical-legislation-implementation-areas-related-guidance",
-      "publishedAt": "2026-12-03",
-      "excerpt": "New EU pharmaceutical legislation: Implementation areas and related guidance",
       "sourceType": "rss"
     },
     {
@@ -4060,8 +4385,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関する改正案の報告について（2026年12月）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
@@ -4070,8 +4395,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
@@ -4080,8 +4405,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
@@ -4600,16 +4925,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "Website outages and upgrades",
-      "url": "https://www.ema.europa.eu/en/about-us/about-website/website-outages-upgrades",
-      "publishedAt": "2026-11-30",
-      "excerpt": "Website outages and upgrades",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
@@ -5000,8 +5315,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[調達]契約締結状況について",
       "url": "https://www.pmda.go.jp/procurements/contract-info/0002.html",
@@ -5010,8 +5325,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[調達]令和8年度（2028年度） PMDA-ATC Seminar2027に係る海外参加者招へい事業の委託",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1712.html",
@@ -5020,8 +5335,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[調達]一般競争入札公告（共用LAN システム SKYSEA クライアントライセンス保守調達）",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1713.html",
@@ -5980,8 +6295,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（規格基準作成業務に係る補助業務等（技術系））の募集について",
       "url": "https://www.pmda.go.jp/recruit/0785.html",
@@ -6490,8 +6805,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ その他",
+      "siteName": "Others (JP)",
       "region": "JP",
       "title": "[PMDA]令和8事業年度第2回審査・安全業務委員会　開催案内を掲載しました",
       "url": "https://www.pmda.go.jp/about-pmda/advisory-council-information/review-and-safety/0071.html",
@@ -8410,8 +8725,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[基準]小児用医薬品開発に関する治験相談についてのQ&A（英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0006.html",
@@ -10413,16 +10728,6 @@
       "siteId": "PMDA：トップ 安全対策",
       "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[医薬]［MID-NET］MID-NETの利活用状況を更新しました",
-      "url": "https://www.pmda.go.jp/safety/mid-net/0010.html",
-      "publishedAt": "2026-11-16",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
       "title": "[医薬]患者副作用報告（2026年4月1日から2026年7月31日受付分）を追加しました",
       "url": "https://www.pmda.go.jp/safety/reports/patients/0005.html",
       "publishedAt": "2026-11-16",
@@ -10440,8 +10745,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[RS][イベント]第13回PMDAレギュラトリーサイエンス研究会の開催について更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/symposia/0035.html",
@@ -15270,16 +15575,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "Union list of critical medicines",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/medicine-shortages-availability-issues/availability-medicines-during-crises/union-list-critical-medicines",
-      "publishedAt": "2026-11-04",
-      "excerpt": "Union list of critical medicines",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
@@ -15765,16 +16060,6 @@
       "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Vlustozik (previously Ibuprofen Gen.Orph), ibuprofen, Date of authorisation: 16/02/2024, Revision: 5, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vlustozik-previously-ibuprofen-genorph",
-      "publishedAt": "2026-11-03",
-      "excerpt": "Human medicines European public assessment report (EPAR): Vlustozik (previously Ibuprofen Gen.Orph), ibuprofen, Date of authorisation: 16/02/2024, Revision: 5, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Vlustozik (previously Ibuprofen Gen.Orph), ibuprofen, Date of authorisation: 16/02/2024, Revision: 5, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vlustozik",
       "publishedAt": "2026-11-03",
       "excerpt": "Human medicines European public assessment report (EPAR): Vlustozik (previously Ibuprofen Gen.Orph), ibuprofen, Date of authorisation: 16/02/2024, Revision: 5, Status: Authorised",
       "sourceType": "rss"
@@ -17187,16 +17472,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tafamidis-accord",
       "publishedAt": "2026-10-29",
       "excerpt": "Human medicines European public assessment report (EPAR): Tafamidis Accord, tafamidis, Date of authorisation: 18/09/2026, Revision: 1, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Sogroya, somapacitan, Date of authorisation: 31/03/2021, Revision: 6, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya",
-      "publishedAt": "2026-10-29",
-      "excerpt": "Human medicines European public assessment report (EPAR): Sogroya, somapacitan, Date of authorisation: 31/03/2021, Revision: 6, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -23333,16 +23608,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Nemluvio, nemolizumab, Date of authorisation: 12/02/2025, Revision: 7, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nemluvio",
-      "publishedAt": "2026-10-14",
-      "excerpt": "Human medicines European public assessment report (EPAR): Nemluvio, nemolizumab, Date of authorisation: 12/02/2025, Revision: 7, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Iasibon, ibandronic acid, Date of authorisation: 21/01/2011, Revision: 14, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/iasibon",
       "publishedAt": "2026-10-14",
@@ -26763,16 +27028,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Epruvy (previously Ranibizumab Midas), ranibizumab, Date of authorisation: 19/09/2024, Revision: 5, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy",
-      "publishedAt": "2026-10-01",
-      "excerpt": "Human medicines European public assessment report (EPAR): Epruvy (previously Ranibizumab Midas), ranibizumab, Date of authorisation: 19/09/2024, Revision: 5, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Degevma, denosumab, Date of authorisation: 17/11/2025, Revision: 2, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/degevma",
       "publishedAt": "2026-10-01",
@@ -29370,16 +29625,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-human-medicines-highlights-newsletter",
-      "siteName": "Human Medicines Highlights newsletter",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Frehemgo, denecimig, Status: Opinion",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo",
-      "publishedAt": "2026-09-18",
-      "excerpt": "Human medicines European public assessment report (EPAR): Frehemgo, denecimig, Status: Opinion",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
@@ -29977,16 +30222,6 @@
       "url": "http://www.fda.gov/drugs/drug-alerts-and-statements/fda-clarifies-policies-compounders-national-glp-1-supply-begins-stabilize",
       "publishedAt": "2026-09-16",
       "excerpt": "The U.S. Food and Drug Administration has determined the shortage of tirzepatide injection, a glucagon-like peptide 1 (GLP-1) medication, has been resolved. Tirzepatide injection has been in shortage since 2022 due to increased demand.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "Electronic product information (ePI)",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/product-information-requirements/electronic-product-information-epi",
-      "publishedAt": "2026-09-16",
-      "excerpt": "Electronic product information (ePI)",
       "sourceType": "rss"
     },
     {
@@ -31753,16 +31988,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Repatha, evolocumab, Date of authorisation: 17/07/2015, Revision: 28, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha",
-      "publishedAt": "2026-09-04",
-      "excerpt": "Human medicines European public assessment report (EPAR): Repatha, evolocumab, Date of authorisation: 17/07/2015, Revision: 28, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Qdenga, dengue tetravalent vaccine (live, attenuated), Date of authorisation: 05/12/2022, Revision: 9, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qdenga",
       "publishedAt": "2026-09-04",
@@ -33073,16 +33298,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Ranivisio, ranibizumab, Date of authorisation: 25/08/2022, Revision: 8, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio",
-      "publishedAt": "2026-08-31",
-      "excerpt": "Human medicines European public assessment report (EPAR): Ranivisio, ranibizumab, Date of authorisation: 25/08/2022, Revision: 8, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Enurev Breezhaler, glycopyrronium bromide, Date of authorisation: 28/09/2012, Revision: 12, Status: Withdrawn",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enurev-breezhaler",
       "publishedAt": "2026-08-31",
@@ -33957,16 +34172,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tezspire",
       "publishedAt": "2026-08-26",
       "excerpt": "Human medicines European public assessment report (EPAR): Tezspire, tezepelumab, Date of authorisation: 19/09/2022, Revision: 15, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Skyrizi, risankizumab, Date of authorisation: 26/04/2019, Revision: 32, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/skyrizi",
-      "publishedAt": "2026-08-26",
-      "excerpt": "Human medicines European public assessment report (EPAR): Skyrizi, risankizumab, Date of authorisation: 26/04/2019, Revision: 32, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -35427,16 +35632,6 @@
       "url": "http://www.fda.gov/drugs/generic-drugs/industry-resources",
       "publishedAt": "2026-08-21",
       "excerpt": "Information to assist the drug manufacturing industry in the development of generic drugs and the completion of abbreviated new drug applications (ANDAs)",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Zolgensma, onasemnogene abeparvovec, Date of authorisation: 18/05/2020, Revision: 23, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma",
-      "publishedAt": "2026-08-21",
-      "excerpt": "Human medicines European public assessment report (EPAR): Zolgensma, onasemnogene abeparvovec, Date of authorisation: 18/05/2020, Revision: 23, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -47707,16 +47902,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux",
       "publishedAt": "2026-07-03",
       "excerpt": "Human medicines European public assessment report (EPAR): Rexatilux, ranibizumab, Date of authorisation: 19/06/2026, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Retsevmo, selpercatinib, Date of authorisation: 11/02/2021, Revision: 21, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/retsevmo",
-      "publishedAt": "2026-07-03",
-      "excerpt": "Human medicines European public assessment report (EPAR): Retsevmo, selpercatinib, Date of authorisation: 11/02/2021, Revision: 21, Status: Authorised",
       "sourceType": "rss"
     },
     {
