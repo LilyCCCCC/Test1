@@ -1,72 +1,7 @@
 {
-  "generatedAt": "2026-12-16T16:06:54.398545+00:00",
-  "count": 5734,
+  "generatedAt": "2026-12-16T23:07:45.919775+00:00",
+  "count": 5744,
   "errors": [
-    {
-      "groupId": "fda",
-      "siteId": "fda-whats-new-drugs",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-press-releases",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-qa-with-fda",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-recalls",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-consumer-health-information-updates",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-criminal-investigations-press-releases",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-outbreaks",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-food-allergies",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-food-safety-recalls",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-health-fraud",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-medwatch",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-ora-foia-electronic-reading-room",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-tainted-products-dietary-supplements",
-      "error": "RSS fetch failed - keeping archived data"
-    },
     {
       "groupId": "ema",
       "siteId": "ema-eurd-list",
@@ -150,6 +85,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Verified Clinical Benefit | Cancer Accelerated Approvals",
+      "url": "http://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
+      "publishedAt": "2026-12-16",
+      "excerpt": "This listing includes accelerated approvals (AAs) for malignant hematology and oncology indications with postmarketing trials that have verified clinical benefit and for which traditional approval has been subsequently granted for the specific indication.",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -157,6 +102,16 @@
       "url": "https://www.ema.europa.eu/en/questions-answers-biosimilar-medicinal-products",
       "publishedAt": "2026-12-16",
       "excerpt": "Questions and answers on biosimilar medicinal products",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Peripheral and Central Nervous System Drugs Advisory Committee Roster",
+      "url": "http://www.fda.gov/advisory-committees/peripheral-and-central-nervous-system-drugs-advisory-committee/peripheral-and-central-nervous-system-drugs-advisory-committee-roster",
+      "publishedAt": "2026-12-16",
+      "excerpt": "This page contains the Peripheral and Central Nervous System Drugs Advisory Committee Roster, which lists the current members and the current number of vacancies for the committee",
       "sourceType": "rss"
     },
     {
@@ -207,6 +162,16 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-21-2485",
       "publishedAt": "2026-12-16",
       "excerpt": "Orphan designation: Humanised IgG1 monoclonal antibody against TfR1 conjugated to double stranded siRNA oligonucleotide against DMPK via a non-cleavable linker Treatment of myotonic disorders, 20/08/2021 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Novel Drug Approvals for 2026",
+      "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "publishedAt": "2026-12-16",
+      "excerpt": "FDA Novel Drug Therapy Approvals for 2026",
       "sourceType": "rss"
     },
     {
@@ -290,6 +255,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "List of Off-Patent, Off-Exclusivity Drugs without an Approved Generic",
+      "url": "http://www.fda.gov/drugs/abbreviated-new-drug-application-anda/list-patent-exclusivity-drugs-without-approved-generic",
+      "publishedAt": "2026-12-16",
+      "excerpt": "FDA maintains a list of approved new drug application (NDA) drug products that are no longer protected by patents or exclusivities, and for which the FDA has not approved an ANDA referencing that NDA drug product.",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -297,6 +272,16 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/shortages/lenzetto",
       "publishedAt": "2026-12-16",
       "excerpt": "Lenzetto",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Zavesca, miglustat, Date of authorisation: 20/11/2002, Date of refusal: 16/06/2009, Revision: 37, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zavesca",
+      "publishedAt": "2026-12-16",
+      "excerpt": "Human medicines European public assessment report (EPAR): Zavesca, miglustat, Date of authorisation: 20/11/2002, Date of refusal: 16/06/2009, Revision: 37, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -317,6 +302,16 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbonzy",
       "publishedAt": "2026-12-16",
       "excerpt": "Human medicines European public assessment report (EPAR): Xbonzy, denosumab, Date of authorisation: 17/11/2025, Revision: 4, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Veanibek (previously Miglustat Gen.Orph), miglustat, Date of authorisation: 09/11/2017, Revision: 14, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veanibek",
+      "publishedAt": "2026-12-16",
+      "excerpt": "Human medicines European public assessment report (EPAR): Veanibek (previously Miglustat Gen.Orph), miglustat, Date of authorisation: 09/11/2017, Revision: 14, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -347,6 +342,26 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/supemtek",
       "publishedAt": "2026-12-16",
       "excerpt": "Human medicines European public assessment report (EPAR): Supemtek, trivalent influenza vaccine (recombinant, prepared in cell culture), Date of authorisation: 30/03/2026, Revision: 1, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): RoActemra, tocilizumab, Date of authorisation: 16/01/2009, Revision: 51, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/roactemra",
+      "publishedAt": "2026-12-16",
+      "excerpt": "Human medicines European public assessment report (EPAR): RoActemra, tocilizumab, Date of authorisation: 16/01/2009, Revision: 51, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Mounjaro, tirzepatide, Date of authorisation: 15/09/2022, Revision: 23, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro",
+      "publishedAt": "2026-12-16",
+      "excerpt": "Human medicines European public assessment report (EPAR): Mounjaro, tirzepatide, Date of authorisation: 15/09/2022, Revision: 23, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -413,6 +428,16 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Cerezyme, imiglucerase, Date of authorisation: 17/11/1997, Revision: 35, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerezyme",
+      "publishedAt": "2026-12-16",
+      "excerpt": "Human medicines European public assessment report (EPAR): Cerezyme, imiglucerase, Date of authorisation: 17/11/1997, Revision: 35, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Arixtra, fondaparinux sodium, Date of authorisation: 20/03/2002, Revision: 41, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arixtra",
       "publishedAt": "2026-12-16",
@@ -440,6 +465,36 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Generic Drug Facilities, Sites and Organization Lists",
+      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+      "publishedAt": "2026-12-16",
+      "excerpt": "Generic Drug Facilities, Sites and Organization Lists",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement - 02/08/2027",
+      "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
+      "publishedAt": "2026-12-16",
+      "excerpt": "This is the February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement and meeting materials main page.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA Rare Disease Day 2027 - 03/05/2027",
+      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-rare-disease-day-2027-03052027",
+      "publishedAt": "2026-12-16",
+      "excerpt": "The FDA will host Rare Disease Day (RDD), a hybrid public meeting, on Friday, March 5, 2027 in global observance of Rare Disease Week. The theme is: “Your stories. Our stories. An Event for Patients.”",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -447,6 +502,26 @@
       "url": "https://www.ema.europa.eu/system/files/documents/other/a02_mb-decision-non-application-rules-engagement-ta-2a-2b-2d-en.pdf",
       "publishedAt": "2026-12-16",
       "excerpt": "EMA decision on the non-application of Commission Decision C(2013) 9049 on policies for the engagement and use of temporary agents and of Commission Decision C(2025) 4716",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "publishedAt": "2026-12-16",
+      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Competitive Generic Therapy Approvals",
+      "url": "http://www.fda.gov/drugs/generic-drugs/competitive-generic-therapy-approvals",
+      "publishedAt": "2026-12-16",
+      "excerpt": "Explore the FDA’s Competitive Generic Therapy Approvals page, offering insights into the program designed to encourage generic drug competition. Access information about approved CGT products and find resources, including a downloadable CGT approvals spreadsheet.",
       "sourceType": "rss"
     },
     {
@@ -480,6 +555,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Biosimilar Product Information",
+      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+      "publishedAt": "2026-12-16",
+      "excerpt": "This page includes a chart of the approved biosimilar and interchangeable products. The approval of biosimilar products can improve access to care for patients by increasing the number of medication options and potentially lower costs.",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -487,6 +572,16 @@
       "url": "https://www.ema.europa.eu/en/events/act-eu-workshop-ai-clinical-trials",
       "publishedAt": "2026-12-16",
       "excerpt": "ACT EU workshop on AI in clinical trials, Online, European Medicines Agency, Amsterdam, the Netherlands, Broadcast, from 22 April 2027, 13:00 (CEST) to 23 April 2027, 16:00 (CEST)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "2027 Meeting Materials, Peripheral and Central Nervous System Drugs Advisory Committee",
+      "url": "http://www.fda.gov/advisory-committees/peripheral-and-central-nervous-system-drugs-advisory-committee/2027-meeting-materials-peripheral-and-central-nervous-system-drugs-advisory-committee",
+      "publishedAt": "2026-12-16",
+      "excerpt": "This is the main page for the 2027 Meeting Materials, Peripheral and Central Nervous System Drugs Advisory Committee.",
       "sourceType": "rss"
     },
     {
@@ -667,6 +762,16 @@
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ol-pharma-tech-llc-738306-12092026",
       "publishedAt": "2026-12-15",
       "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "News & Events for Human Drugs",
+      "url": "http://www.fda.gov/drugs/news-events-human-drugs",
+      "publishedAt": "2026-12-15",
+      "excerpt": "News & Events for Human Drugs",
       "sourceType": "rss"
     },
     {
@@ -1050,6 +1155,36 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Generic Drugs Program Fiscal Year 2026 Activities Report",
+      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drugs-program-fiscal-year-2026-activities-report",
+      "publishedAt": "2026-12-15",
+      "excerpt": "As outlined in the GDUFA III Commitment Letter, these performance metrics must be reported each fiscal year.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Generic Drug User Fee Amendments",
+      "url": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments",
+      "publishedAt": "2026-12-15",
+      "excerpt": "This page features news and information for industry and stakeholders about GDUFA, its fee structure, payment methods, and related information.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "GDUFA III Reauthorization",
+      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/gdufa-iii-reauthorization",
+      "publishedAt": "2026-12-15",
+      "excerpt": "Generic drug user fees make it possible for FDA and industry to continue to ensure that the American public has access to safe, effective and high-quality generic drugs. The implementation of the Generic Drug User Fee Amendments (GDUFA) encompasses a wide range of activities that fall within the sco",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -1200,16 +1335,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Drugs@FDA Data Files",
-      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-      "publishedAt": "2026-12-15",
-      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -1280,6 +1405,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-food-safety-recalls",
+      "siteName": "Food Safety Recalls",
+      "region": "US",
+      "title": "Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "publishedAt": "2026-12-15",
+      "excerpt": "Amy’s Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy’s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk.  People who have a sensitivity or allergy to dairy may be at risk of a serious adverse reaction if they consu",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
@@ -1337,16 +1472,6 @@
       "url": "https://www.ema.europa.eu/en/about-us/about-website/website-outages-upgrades",
       "publishedAt": "2026-12-14",
       "excerpt": "Website outages and upgrades",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Verified Clinical Benefit | Cancer Accelerated Approvals",
-      "url": "http://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals",
-      "publishedAt": "2026-12-14",
-      "excerpt": "This listing includes accelerated approvals (AAs) for malignant hematology and oncology indications with postmarketing trials that have verified clinical benefit and for which traditional approval has been subsequently granted for the specific indication.",
       "sourceType": "rss"
     },
     {
@@ -1710,16 +1835,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Generic Drug Facilities, Sites and Organization Lists",
-      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-      "publishedAt": "2026-12-14",
-      "excerpt": "Generic Drug Facilities, Sites and Organization Lists",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "PMDA：トップ 承認審査",
       "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
@@ -1727,6 +1842,16 @@
       "url": "https://www.pmda.go.jp/review-services/gmp-qms-gctp/gmp/0025.html",
       "publishedAt": "2026-12-14",
       "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-food-safety-recalls",
+      "siteName": "Food Safety Recalls",
+      "region": "US",
+      "title": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "publishedAt": "2026-12-14",
+      "excerpt": "THOMASVILLE, GA., December 14, 2026 – Flowers Foods, Inc. (NYSE: FLO) is recalling multiple products produced at Lepage Bakeries – Cedar St. in Lewiston, Maine, due to the potential presence of aluminum fragments.",
       "sourceType": "rss"
     },
     {
@@ -2163,16 +2288,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "Novel Drug Approvals for 2026",
-      "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-      "publishedAt": "2026-12-11",
-      "excerpt": "FDA Novel Drug Therapy Approvals for 2026",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "Notable Approvals | Drugs",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/notable-approvals-drugs",
       "publishedAt": "2026-12-11",
@@ -2427,16 +2542,6 @@
       "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-veterinary-medicinal-products-controlling-varroa-destructor-parasitosis-bees-revision-2_en.pdf",
       "publishedAt": "2026-12-11",
       "excerpt": "Guideline on veterinary medicinal products controlling Varroa destructor parasitosis in bees - Revision 2",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Generic Drug User Fee Amendments",
-      "url": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments",
-      "publishedAt": "2026-12-11",
-      "excerpt": "This page features news and information for industry and stakeholders about GDUFA, its fee structure, payment methods, and related information.",
       "sourceType": "rss"
     },
     {
@@ -2983,20 +3088,20 @@
       "siteId": "fda-food-safety-recalls",
       "siteName": "Food Safety Recalls",
       "region": "US",
-      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
+      "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
       "publishedAt": "2026-12-09",
-      "excerpt": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic pa",
+      "excerpt": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
       "sourceType": "rss"
     },
     {
       "siteId": "fda-food-safety-recalls",
       "siteName": "Food Safety Recalls",
       "region": "US",
-      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY”",
+      "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
       "publishedAt": "2026-12-09",
-      "excerpt": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a productio",
+      "excerpt": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
       "sourceType": "rss"
     },
     {
@@ -4023,16 +4128,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "Biosimilar Product Information",
-      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
-      "publishedAt": "2026-12-08",
-      "excerpt": "This page includes a chart of the approved biosimilar and interchangeable products. The approval of biosimilar products can improve access to care for patients by increasing the number of medication options and potentially lower costs.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "Bioresearch Monitoring Information System (BMIS)",
       "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/bioresearch-monitoring-information-system-bmis",
       "publishedAt": "2026-12-08",
@@ -4167,16 +4262,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/other/union-product-database-upd-questions-answers-network-use_en.pdf",
       "publishedAt": "2026-12-07",
       "excerpt": "Union Product Database (UPD) - Questions & answers: Network use",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-food-safety-recalls",
-      "siteName": "Food Safety Recalls",
-      "region": "US",
-      "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-      "publishedAt": "2026-12-07",
-      "excerpt": "Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they cons",
       "sourceType": "rss"
     },
     {
@@ -4650,6 +4735,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-food-safety-recalls",
+      "siteName": "Food Safety Recalls",
+      "region": "US",
+      "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+      "publishedAt": "2026-12-04",
+      "excerpt": "Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they cons",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -4953,7 +5048,7 @@
       "siteId": "fda-food-safety-recalls",
       "siteName": "Food Safety Recalls",
       "region": "US",
-      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN  AUGASON FARMS VEGETABLE MEDLEY",
+      "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
       "publishedAt": "2026-12-04",
       "excerpt": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
@@ -5987,16 +6082,6 @@
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/conopco-inc-dba-unilever-738945-11242026",
       "publishedAt": "2026-12-01",
       "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated/OTC",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Competitive Generic Therapy Approvals",
-      "url": "http://www.fda.gov/drugs/generic-drugs/competitive-generic-therapy-approvals",
-      "publishedAt": "2026-12-01",
-      "excerpt": "Explore the FDA’s Competitive Generic Therapy Approvals page, offering insights into the program designed to encourage generic drug competition. Access information about approved CGT products and find resources, including a downloadable CGT approvals spreadsheet.",
       "sourceType": "rss"
     },
     {
@@ -10693,7 +10778,7 @@
       "siteId": "fda-food-safety-recalls",
       "siteName": "Food Safety Recalls",
       "region": "US",
-      "title": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK",
+      "title": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "publishedAt": "2026-11-18",
       "excerpt": "Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
@@ -12080,8 +12165,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-food-safety-recalls",
-      "siteName": "Food Safety Recalls",
+      "siteId": "fda-food-allergies",
+      "siteName": "Food Allergies",
       "region": "US",
       "title": "Naia, Inc. Recalls Chocolate Banana Bar Sorbetto Because of Undeclared Milk, Eggs, and Nuts",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
@@ -17213,16 +17298,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Veanibek (previously Miglustat Gen.Orph), miglustat, Date of authorisation: 09/11/2017, Revision: 13, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veanibek",
-      "publishedAt": "2026-11-03",
-      "excerpt": "Human medicines European public assessment report (EPAR): Veanibek (previously Miglustat Gen.Orph), miglustat, Date of authorisation: 09/11/2017, Revision: 13, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Sycrest, asenapine, Date of authorisation: 01/09/2010, Revision: 23, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sycrest",
       "publishedAt": "2026-11-03",
@@ -21147,16 +21222,6 @@
       "url": "http://www.fda.gov/about-fda/frueh-verpackungstechnik-ag",
       "publishedAt": "2026-10-23",
       "excerpt": "FRUEH VERPACKUNGSTECHNIK AG, Switzerland, 3/24/23, 3010363503",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "FDA Rare Disease Day 2027 - 03/05/2027",
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-rare-disease-day-2027-03052027",
-      "publishedAt": "2026-10-23",
-      "excerpt": "The FDA will host Rare Disease Day (RDD), a hybrid public meeting, on Friday, March 5, 2027 in global observance of Rare Disease Week. The theme is: “Your stories. Our stories. An Event for Patients.”",
       "sourceType": "rss"
     },
     {
@@ -26077,16 +26142,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mvasi",
       "publishedAt": "2026-10-08",
       "excerpt": "Human medicines European public assessment report (EPAR): Mvasi, bevacizumab, Date of authorisation: 15/01/2018, Revision: 19, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Mounjaro, tirzepatide, Date of authorisation: 15/09/2022, Revision: 22, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro",
-      "publishedAt": "2026-10-08",
-      "excerpt": "Human medicines European public assessment report (EPAR): Mounjaro, tirzepatide, Date of authorisation: 15/09/2022, Revision: 22, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -31887,6 +31942,16 @@
       "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-investigation-interactions-gastrointestinal-tract_en.pdf",
       "publishedAt": "2026-09-11",
       "excerpt": "Draft guideline on the investigation of interactions in the gastrointestinal tract",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-food-allergies",
+      "siteName": "Food Allergies",
+      "region": "US",
+      "title": "Delicious Food Distribution Inc. Issues Alert on Undeclared Sulfites in “Ayyub Natural Organic Apricots with Pits”",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "publishedAt": "2026-09-11",
+      "excerpt": "Delicious Food Distribution Inc., 660 Atkins Avenue Brooklyn, NY 11208, is recalling Ayyub Natural Apricot with pits in 1lb (454g) plastic bags because they contain undeclared sulfites.  Consumers who have severe sensitivity to sulfites run the risk of serious or life-threatening allergic reactions",
       "sourceType": "rss"
     },
     {
@@ -38397,16 +38462,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/voxzogo",
       "publishedAt": "2026-08-13",
       "excerpt": "Human medicines European public assessment report (EPAR): Voxzogo, vosoritide, Date of authorisation: 26/08/2021, Revision: 9, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): RoActemra, tocilizumab, Date of authorisation: 16/01/2009, Revision: 50, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/roactemra",
-      "publishedAt": "2026-08-13",
-      "excerpt": "Human medicines European public assessment report (EPAR): RoActemra, tocilizumab, Date of authorisation: 16/01/2009, Revision: 50, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -47143,16 +47198,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Zavesca, miglustat, Date of authorisation: 20/11/2002, Date of refusal: 16/06/2009, Revision: 36, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zavesca",
-      "publishedAt": "2026-07-09",
-      "excerpt": "Human medicines European public assessment report (EPAR): Zavesca, miglustat, Date of authorisation: 20/11/2002, Date of refusal: 16/06/2009, Revision: 36, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Mircera, methoxy polyethylene glycol-epoetin beta, Date of authorisation: 20/07/2007, Revision: 32, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mircera",
       "publishedAt": "2026-07-09",
@@ -50247,16 +50292,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/other/topamax-medicine-shortage-communication-en.pdf",
       "publishedAt": "2026-06-29",
       "excerpt": "Medicine shortage communication (MSC): Topamax, Topimax, Epitomax, Topamac supply shortage",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "List of Off-Patent, Off-Exclusivity Drugs without an Approved Generic",
-      "url": "http://www.fda.gov/drugs/abbreviated-new-drug-application-anda/list-patent-exclusivity-drugs-without-approved-generic",
-      "publishedAt": "2026-06-29",
-      "excerpt": "The FDA maintains a list of approved new drug application (NDA) drug products that are no longer protected by patents or exclusivities, and for which the FDA has not approved an ANDA referencing that NDA drug product.",
       "sourceType": "rss"
     },
     {
