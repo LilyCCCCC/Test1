@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:51:07.918742+00:00",
-  "count": 5810,
+  "generatedAt": "2026-12-18T06:47:37.469235+00:00",
+  "count": 5831,
   "errors": [
     {
       "groupId": "ema",
@@ -10,11 +10,6 @@
     {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 安全対策",
       "error": "RSS fetch failed - keeping archived data"
     },
     {
@@ -40,6 +35,56 @@
       "region": "JP",
       "title": "[採用]事務補助員（医薬翻訳事務）の募集について（採用時期を更新しました）",
       "url": "https://www.pmda.go.jp/recruit/0429.html",
+      "publishedAt": "2026-12-18",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]年末年始の申請電子データシステム（ゲートウェイシステム）の停止のお知らせ",
+      "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0030.html",
+      "publishedAt": "2026-12-18",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]医薬品の最適使用推進ガイドラインを掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0028.html",
+      "publishedAt": "2026-12-18",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[医薬]「副作用が疑われる症例報告に関する情報」に2026年8月分の情報を追加しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html",
+      "publishedAt": "2026-12-18",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[RS][イベント]「欧州薬局方と日本薬局方の医薬品各条のプロスペクティブ調和に関する共同ワークショップ」の開催について",
+      "url": "https://www.pmda.go.jp/rs-std-jp/symposia/0036.html",
+      "publishedAt": "2026-12-18",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "reviews",
+      "siteName": "Reviews (EN)",
+      "region": "JP",
+      "title": "English Translation of Review Report: Symplicity Spyral Renal Denervation System, Embosphere (Partial Change Approval) and Paradise System",
+      "url": "https://www.pmda.go.jp/english/review-services/reviews/approved-information/devices/0003.html",
       "publishedAt": "2026-12-18",
       "excerpt": "",
       "sourceType": "rss"
@@ -5408,16 +5453,6 @@
       "siteId": "PMDA：トップ 承認審査",
       "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[医薬]医薬品の最適使用推進ガイドラインを掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0028.html",
-      "publishedAt": "2026-12-04",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
       "title": "[医薬]「申請電子データ提出に関する技術情報」を更新しました",
       "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0028.html",
       "publishedAt": "2026-12-04",
@@ -5425,8 +5460,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
       "region": "JP",
       "title": "[健康]生物由来製品等の一覧を更新しました",
       "url": "https://www.pmda.go.jp/relief-services/infections/0032.html",
@@ -6988,16 +7023,6 @@
       "siteId": "PMDA：トップ 承認審査",
       "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[医薬]申請電子データシステム機能追加／改修の概要を更新しました",
-      "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0030.html",
-      "publishedAt": "2026-11-30",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
       "title": "[医薬][医療][再生]人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました",
       "url": "https://www.pmda.go.jp/review-services/trials/0016.html",
       "publishedAt": "2026-11-30",
@@ -7005,8 +7030,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
       "region": "JP",
       "title": "[健康]副作用救済給付の決定に関する情報（2026年度9月分）を掲載しました",
       "url": "https://www.pmda.go.jp/relief-services/adr-sufferers/0043.html",
@@ -8830,16 +8855,6 @@
       "region": "JP",
       "title": "[審査][安全][イベント]2026年度 医療機器規制と審査の最適化のための協働計画における承認審査等に関する講習会のご案内",
       "url": "https://www.pmda.go.jp/review-services/symposia/0213.html",
-      "publishedAt": "2026-11-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[医薬]「副作用が疑われる症例報告に関する情報」に2026年7月分の情報を追加しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html",
       "publishedAt": "2026-11-24",
       "excerpt": "",
       "sourceType": "rss"
@@ -32842,16 +32857,6 @@
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/epidural-kit-correction-medical-action-industries-issues-correction-epidural-kits-containing-spectra",
       "publishedAt": "2026-09-10",
       "excerpt": "Medical Action Industries is correcting epidural kits containing recalled Huons Co. sodium chloride ampules.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "reviews",
-      "siteName": "Reviews (EN)",
-      "region": "JP",
-      "title": "English Translation of Review Report: remedē System",
-      "url": "https://www.pmda.go.jp/english/review-services/reviews/approved-information/devices/0003.html",
-      "publishedAt": "2026-09-10",
-      "excerpt": "",
       "sourceType": "rss"
     },
     {
@@ -57205,6 +57210,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Recognizing and Reporting Potentially False or Misleading Prescription Drug Promotion with Dr. Catherine Gray",
+      "url": "http://www.fda.gov/node/424136",
+      "publishedAt": "2024-12-04",
+      "excerpt": "Q&A with FDA: Recognizing and Reporting Potentially False or Misleading Prescription Drug Promotion with Dr. Catherine Gray",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ICH Public | News",
       "siteName": "ICH Public | News",
       "region": "EN",
@@ -57285,6 +57300,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Understanding Drug Recalls with Dr. Ileana Elder",
+      "url": "http://www.fda.gov/node/423796",
+      "publishedAt": "2024-10-29",
+      "excerpt": "In this episode of the Q&A with FDA podcast, learn about Understanding Drug Recalls with Dr. Ileana Elder in the Office of Compliance.",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ICH Public | News",
       "siteName": "ICH Public | News",
       "region": "EN",
@@ -57315,6 +57340,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Utilizing Generic Drug Awareness to Improve Patient Outcomes with Dr. Sarah Ibrahim",
+      "url": "http://www.fda.gov/node/423478",
+      "publishedAt": "2024-09-27",
+      "excerpt": "In this episode of the Q&A with FDA podcast, learn about Utilizing Generic Drug Awareness to Improve Patient Outcomes with Dr. Sarah Ibrahim from FDA’s Office of Generic Drugs.",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "ICH Public | News",
       "siteName": "ICH Public | News",
       "region": "EN",
@@ -57330,6 +57365,16 @@
       "region": "US",
       "title": "Real-World Data and Evidence Generation with Dr. Hilary Marston",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/real-world-data-and-evidence-generation-dr-hilary-marston",
+      "publishedAt": "2024-08-23",
+      "excerpt": "In this episode of the Q&A with FDA podcast, learn about real world evidence, real world data, and how FDA continues to advance clinical trials and promote reliable evidence to support the safety and effectiveness of drug products with Dr. Hilary Marston, FDA’s Chief Medical Officer.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Real-World Data and Evidence Generation with Dr. Hilary Marston",
+      "url": "http://www.fda.gov/node/423076",
       "publishedAt": "2024-08-23",
       "excerpt": "In this episode of the Q&A with FDA podcast, learn about real world evidence, real world data, and how FDA continues to advance clinical trials and promote reliable evidence to support the safety and effectiveness of drug products with Dr. Hilary Marston, FDA’s Chief Medical Officer.",
       "sourceType": "rss"
@@ -57418,8 +57463,28 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "The Role of Artificial Intelligence in Clinical Trial Design and Research with Dr. ElZarrad",
+      "url": "http://www.fda.gov/node/421970",
+      "publishedAt": "2024-05-30",
+      "excerpt": "Listen to a soundcast of the May 8, 2024, Q&A with FDA: The Role of Artificial Intelligence in Clinical Trial Design and Research with Dr. ElZarrad.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "Switching Between Biosimilars and Their Reference Counterparts with Dr. Sarah Yim",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/switching-between-biosimilars-and-their-reference-counterparts-dr-sarah-yim",
+      "publishedAt": "2024-05-03",
+      "excerpt": "Listen to our latest podcast series, Q&A with FDA, on Switching Between Biosimilars and Their Reference Counterparts, featuring Dr. Sarah Yim.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Switching Between Biosimilars and Their Reference Counterparts with Dr. Sarah Yim",
+      "url": "http://www.fda.gov/node/421731",
       "publishedAt": "2024-05-03",
       "excerpt": "Listen to our latest podcast series, Q&A with FDA, on Switching Between Biosimilars and Their Reference Counterparts, featuring Dr. Sarah Yim.",
       "sourceType": "rss"
@@ -57438,8 +57503,28 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "The Current Status of Oral Phenylephrine as a Nasal Decongestant with Dr. Theresa Michele and Dr. Ilisa Bernstein",
+      "url": "http://www.fda.gov/node/421151",
+      "publishedAt": "2024-03-18",
+      "excerpt": "The Current Status of Oral Phenylephrine as a Nasal Decongestant with Dr. Theresa Michele and Dr. Ilisa Bernstein",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "Medication Health Fraud and Avoiding Medication Scams with Cynthia Ng",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/medication-health-fraud-and-avoiding-medication-scams-cynthia-ng",
+      "publishedAt": "2024-03-01",
+      "excerpt": "Listen to our latest podcast series, Q&A with FDA, on Medication Health Fraud and Avoiding Medication Scams with Cynthia Ng.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Medication Health Fraud and Avoiding Medication Scams with Cynthia Ng",
+      "url": "http://www.fda.gov/node/420978",
       "publishedAt": "2024-03-01",
       "excerpt": "Listen to our latest podcast series, Q&A with FDA, on Medication Health Fraud and Avoiding Medication Scams with Cynthia Ng.",
       "sourceType": "rss"
@@ -57458,6 +57543,16 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "FDA’s Regulation of Dietary Supplements with Dr. Cara Welch",
+      "url": "http://www.fda.gov/node/420176",
+      "publishedAt": "2023-12-13",
+      "excerpt": "Listen to our latest podcast series, Q&A with FDA - FDA’s Regulation of Dietary Supplements featuring Dr. Cara Welch.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "A Step Forward in the Treatment of Opioid and Alcohol Dependence with Dr. Iilun Murphy and Dr. Marta Sokolowska",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/step-forward-treatment-opioid-and-alcohol-dependence-dr-iilun-murphy-and-dr-marta-sokolowska",
       "publishedAt": "2023-11-03",
@@ -57468,8 +57563,28 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "A Step Forward in the Treatment of Opioid and Alcohol Dependence with Dr. Iilun Murphy and Dr. Marta Sokolowska",
+      "url": "http://www.fda.gov/node/419783",
+      "publishedAt": "2023-11-03",
+      "excerpt": "Listen to our latest podcast series, Q&A with FDA, on A Step Forward in the Treatment of Opioid and Alcohol Dependence featuring Dr. Iilun Murphy and Dr. Marta Sokolowska.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "Navigating the World of Online Pharmacies with CDR Lysette Deshields",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/navigating-world-online-pharmacies-cdr-lysette-deshields",
+      "publishedAt": "2023-09-28",
+      "excerpt": "Navigating the World of Online Pharmacies with CDR Lysette Deshields",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Navigating the World of Online Pharmacies with CDR Lysette Deshields",
+      "url": "http://www.fda.gov/node/419393",
       "publishedAt": "2023-09-28",
       "excerpt": "Navigating the World of Online Pharmacies with CDR Lysette Deshields",
       "sourceType": "rss"
@@ -57508,8 +57623,28 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "CURE ID, A Tool for Clinicians to Report New Uses of Existing Drugs with Heather Stone and Dr. Marco Schito",
+      "url": "http://www.fda.gov/node/418652",
+      "publishedAt": "2023-07-24",
+      "excerpt": "Listen to our latest podcast series, Q&A with FDA",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "FDA takes steps to decrease barriers for overdose reversal agents with Dr. Marta Sokolowska",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/fda-takes-steps-decrease-barriers-overdose-reversal-agents-dr-marta-sokolowska",
+      "publishedAt": "2023-07-10",
+      "excerpt": "FDA takes steps to decrease barriers for overdose reversal agents with Dr. Marta Sokolowska",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "FDA takes steps to decrease barriers for overdose reversal agents with Dr. Marta Sokolowska",
+      "url": "http://www.fda.gov/node/418484",
       "publishedAt": "2023-07-10",
       "excerpt": "FDA takes steps to decrease barriers for overdose reversal agents with Dr. Marta Sokolowska",
       "sourceType": "rss"
@@ -57528,8 +57663,28 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "Drug Shortages with CDR Emily Thakur",
+      "url": "http://www.fda.gov/node/417805",
+      "publishedAt": "2023-05-22",
+      "excerpt": "In this podcast series, we answer some of the most frequently asked questions we’ve received from the public.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "Generics-at-a-Glance with Dr. Sarah Ibrahim",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/generics-glance-dr-sarah-ibrahim",
+      "publishedAt": "2023-05-05",
+      "excerpt": "Generics-at-a-Glance with Dr. Sarah Ibrahim",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Generics-at-a-Glance with Dr. Sarah Ibrahim",
+      "url": "http://www.fda.gov/node/417611",
       "publishedAt": "2023-05-05",
       "excerpt": "Generics-at-a-Glance with Dr. Sarah Ibrahim",
       "sourceType": "rss"
@@ -57608,8 +57763,28 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "Expanded Access with Dr. Jacqueline Corrigan-Curay",
+      "url": "http://www.fda.gov/node/416984",
+      "publishedAt": "2023-03-13",
+      "excerpt": "Expanded Access with Dr. Jacqueline Corrigan-Curay",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "MedWatch, Your Report Can Make a Difference",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/medwatch-your-report-can-make-difference",
+      "publishedAt": "2023-02-06",
+      "excerpt": "MedWatch, Your Report Can Make a Difference",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "MedWatch, Your Report Can Make a Difference",
+      "url": "http://www.fda.gov/node/416660",
       "publishedAt": "2023-02-06",
       "excerpt": "MedWatch, Your Report Can Make a Difference",
       "sourceType": "rss"
@@ -57638,6 +57813,16 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "FDA’s Overdose Prevention Framework with Dr. Marta Sokolowska",
+      "url": "http://www.fda.gov/node/415594",
+      "publishedAt": "2022-10-25",
+      "excerpt": "FDA’s Overdose Prevention Framework with Dr. Marta Sokolowska",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "Clinical Trial Basics",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/clinical-trial-basics",
       "publishedAt": "2022-09-29",
@@ -57648,8 +57833,28 @@
       "siteId": "fda-qa-with-fda",
       "siteName": "Q&A with FDA",
       "region": "US",
+      "title": "Clinical Trial Basics",
+      "url": "http://www.fda.gov/node/415347",
+      "publishedAt": "2022-09-29",
+      "excerpt": "Shedding some light on clinical trials with Dr. Bob Temple",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
       "title": "Conversation on Paxlovid",
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/conversation-paxlovid",
+      "publishedAt": "2022-07-20",
+      "excerpt": "In today’s episode, we’ll be discussing Paxlovid, which is now widely available in community pharmacies.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-qa-with-fda",
+      "siteName": "Q&A with FDA",
+      "region": "US",
+      "title": "Conversation on Paxlovid",
+      "url": "http://www.fda.gov/node/414537",
       "publishedAt": "2022-07-20",
       "excerpt": "In today’s episode, we’ll be discussing Paxlovid, which is now widely available in community pharmacies.",
       "sourceType": "rss"
