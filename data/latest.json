@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T06:47:37.469235+00:00",
-  "count": 5831,
+  "generatedAt": "2026-12-18T14:03:33.469867+00:00",
+  "count": 5876,
   "errors": [
     {
       "groupId": "ema",
@@ -10,11 +10,6 @@
     {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
       "error": "RSS fetch failed - keeping archived data"
     },
     {
@@ -29,6 +24,16 @@
     }
   ],
   "items": [
+    {
+      "siteId": "tfda-news-and-press-releases",
+      "siteName": "新聞",
+      "region": "TW",
+      "title": "食藥署說明緊急事後避孕藥試辦計畫",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634828&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-18",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
     {
       "siteId": "PMDAの新着情報",
       "siteName": "What's New (JP)",
@@ -63,6 +68,16 @@
       "siteId": "PMDA：トップ 安全対策",
       "siteName": "Safety Measures (JP)",
       "region": "JP",
+      "title": "[医薬]クラスI回収 該当回収品目　照射濃厚血小板-LRBS「日赤」",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/recall-info/0002.html",
+      "publishedAt": "2026-12-18",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
       "title": "[医薬]「副作用が疑われる症例報告に関する情報」に2026年8月分の情報を追加しました",
       "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html",
       "publishedAt": "2026-12-18",
@@ -70,13 +85,543 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[RS][イベント]「欧州薬局方と日本薬局方の医薬品各条のプロスペクティブ調和に関する共同ワークショップ」の開催について",
       "url": "https://www.pmda.go.jp/rs-std-jp/symposia/0036.html",
       "publishedAt": "2026-12-18",
       "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Website outages and upgrades",
+      "url": "https://www.ema.europa.eu/en/about-us/about-website/website-outages-upgrades",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Website outages and upgrades",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Veterinary antibiotics: Dosage review and adjustment (ADRA) project",
+      "url": "https://www.ema.europa.eu/en/veterinary-regulatory-overview/antimicrobial-resistance-veterinary-medicine/veterinary-antibiotics-dosage-review-adjustment-adra-project",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Veterinary antibiotics: Dosage review and adjustment (ADRA) project",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Questions and answers on Implementing Regulation (EU) 2025/1466: Amendment of Regulation (EU) No 520/2012 and Conclusion of the Signal Detection in EudraVigilance Pilot by marketing authorisation holders",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/questions-answers-termination-mah-ev-pilot_watermark_en.pdf",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Questions and answers on Implementing Regulation (EU) 2025/1466: Amendment of Regulation (EU) No 520/2012 and Conclusion of the Signal Detection in EudraVigilance Pilot by marketing authorisation holders",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "PSUSA/00002424/202603",
+      "url": "https://www.ema.europa.eu/en/medicines/psusa/psusa-00002424-202603",
+      "publishedAt": "2026-12-18",
+      "excerpt": "PSUSA/00002424/202603",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: vilobelimab Treatment of anti-neutrophil cytoplasmic autoantibodies (ANCA) associated vasculitis, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3333",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: vilobelimab Treatment of anti-neutrophil cytoplasmic autoantibodies (ANCA) associated vasculitis, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: tovecimig Treatment of biliary tract cancer, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3334",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: tovecimig Treatment of biliary tract cancer, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: sirolimus Treatment of Marfan syndrome, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3316",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: sirolimus Treatment of Marfan syndrome, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Orphan designation: rilvegostomig Treatment of biliary tract cancer, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3317",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: rilvegostomig Treatment of biliary tract cancer, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: recombinant IgG degrading enzyme of Streptococcus pyogenes (imlifidase) Prevention of graft rejection following solid organ transplantation, 12/01/2017 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-16-1826",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: recombinant IgG degrading enzyme of Streptococcus pyogenes (imlifidase) Prevention of graft rejection following solid organ transplantation, 12/01/2017 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Orphan designation: paridiprubart Treatment of acute respiratory distress syndrome (ARDS), 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3320",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: paridiprubart Treatment of acute respiratory distress syndrome (ARDS), 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: olverembatinib Treatment of acute lymphoblastic leukaemia, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3321",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: olverembatinib Treatment of acute lymphoblastic leukaemia, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: nicotinamide mononucleotide Treatment of sickle cell disease, 20/06/2023 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-23-2786",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: nicotinamide mononucleotide Treatment of sickle cell disease, 20/06/2023 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: methylcobalamin Treatment of amyotrophic lateral sclerosis, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3315",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: methylcobalamin Treatment of amyotrophic lateral sclerosis, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: lonapegsomatropin Treatment of Turner syndrome, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3328",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: lonapegsomatropin Treatment of Turner syndrome, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: lead (212Pb) bamzireotide navoxetan Treatment of gastro-entero-pancreatic neuroendocrine tumours, 28/07/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3265",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: lead (212Pb) bamzireotide navoxetan Treatment of gastro-entero-pancreatic neuroendocrine tumours, 28/07/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Orphan designation: laromestrocel Treatment of functional single ventricle congenital heart disease, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3318",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: laromestrocel Treatment of functional single ventricle congenital heart disease, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: human IgG1 monoclonal antibody against ephrin-B2 Treatment of systemic sclerosis, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3337",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: human IgG1 monoclonal antibody against ephrin-B2 Treatment of systemic sclerosis, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: helper-dependent adenoviral vector containing CRISPR/SaCas9 against exon 80 of COL7A1 gene Treatment of epidermolysis bullosa, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3326",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: helper-dependent adenoviral vector containing CRISPR/SaCas9 against exon 80 of COL7A1 gene Treatment of epidermolysis bullosa, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Orphan designation: edeltresgene autogeleucel Treatment of pancreatic cancer, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3323",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: edeltresgene autogeleucel Treatment of pancreatic cancer, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: doruxapapogene ralaplasmid Treatment of recurrent respiratory papillomatosis, 22/05/2023 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-23-2785",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: doruxapapogene ralaplasmid Treatment of recurrent respiratory papillomatosis, 22/05/2023 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Orphan designation: dipalmitoyl hydroxyproline Treatment of peeling skin syndrome, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3322",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: dipalmitoyl hydroxyproline Treatment of peeling skin syndrome, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: cyclic pyranopterin monophosphate (fosdenopterin) Treatment of molybdenum-cofactor deficiency type A, 20/09/2010 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-10-777",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: cyclic pyranopterin monophosphate (fosdenopterin) Treatment of molybdenum-cofactor deficiency type A, 20/09/2010 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: botaretigene sparoparvovec Treatment of inherited retinal dystrophies due to defects in the RPGR gene, 23/07/2025 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-16-1715",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: botaretigene sparoparvovec Treatment of inherited retinal dystrophies due to defects in the RPGR gene, 23/07/2025 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: balipodect Treatment of fragile X syndrome, 14/04/2019 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-19-2154",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: balipodect Treatment of fragile X syndrome, 14/04/2019 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: arcotatug tavatecan Treatment of gastric cancer, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3331",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: arcotatug tavatecan Treatment of gastric cancer, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Orphan designation: apitegromab treatment of facioscapulohumeral muscular dystrophy, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3319",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: apitegromab treatment of facioscapulohumeral muscular dystrophy, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Orphan designation: anethole trithione Treatment of acute radiation syndrome, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3332",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: anethole trithione Treatment of acute radiation syndrome, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: adenovirus associated viral vector serotype 8 containing the human AIPL1 gene Treatment of Leber's congenital amaurosis, 12/12/2017 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-17-1950",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: adenovirus associated viral vector serotype 8 containing the human AIPL1 gene Treatment of Leber's congenital amaurosis, 12/12/2017 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: adeno-associated virus serotype 2/6 encoding human alpha-galactosidase A cDNA Treatment of Fabry disease, 09/01/2020 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-19-2241",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: adeno-associated virus serotype 2/6 encoding human alpha-galactosidase A cDNA Treatment of Fabry disease, 09/01/2020 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: acetylleucine Treatment of multiple system atrophy, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3329",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: acetylleucine Treatment of multiple system atrophy, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: [4'-(Methylamido)-2,2':6',2''-terpyridine-kappa3N,N',N''][2,2'-bipyridine-kappa2N,N'][6-benzoyl-2-(3-(methylsulfanyl)propyl)-5-phenyl-1,7-dihydro-4H-pyrrolo[2,3-d]pyrimidin-4-one-kappaS]ruthenium(II) bis(hexafluoridophosphate) Treatment of uveal melanoma, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3325",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: [4'-(Methylamido)-2,2':6',2''-terpyridine-kappa3N,N',N''][2,2'-bipyridine-kappa2N,N'][6-benzoyl-2-(3-(methylsulfanyl)propyl)-5-phenyl-1,7-dihydro-4H-pyrrolo[2,3-d]pyrimidin-4-one-kappaS]ruthenium(II) bis(hexafluoridophosphate) Treatment of uveal melanoma, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: W253R/R275S tissue plasminogen activator Treatment of non-traumatic spontaneous intracerebral haemorrhage, 18/07/2022 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-22-2666",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: W253R/R275S tissue plasminogen activator Treatment of non-traumatic spontaneous intracerebral haemorrhage, 18/07/2022 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: Lonafarnib Treatment of Hutchinson-Gilford progeria, 14/12/2018 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-18-2118",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: Lonafarnib Treatment of Hutchinson-Gilford progeria, 14/12/2018 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: Activin receptor type-2B, modified extracellular domain fused to a human IgG4 Fc Treatment of pulmonary arterial hypertension, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3335",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: Activin receptor type-2B, modified extracellular domain fused to a human IgG4 Fc Treatment of pulmonary arterial hypertension, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Orphan designation: 3-Amino-N-{[5-[4-[bis[(2S,3R,4R,5R)-2,3,4,5,6-pentahydroxyhexyl]amino]piperidine-1-carbonyl]-1,3-diethyl-benzimidazol-1-ium-2-yl]methyl}-5H-pyrrolo[2,3-b]pyrazine-2-carboxamide chloride hydrochloride Treatment of cystic fibrosis, 13/11/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3324",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: 3-Amino-N-{[5-[4-[bis[(2S,3R,4R,5R)-2,3,4,5,6-pentahydroxyhexyl]amino]piperidine-1-carbonyl]-1,3-diethyl-benzimidazol-1-ium-2-yl]methyl}-5H-pyrrolo[2,3-b]pyrazine-2-carboxamide chloride hydrochloride Treatment of cystic fibrosis, 13/11/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: 2-{1-[3-(5-Fluoro-2-methoxypyridin-3-yl)phenyl]-1H-imidazo[4,5-b]pyridin-5-yl}propan-2-ol Treatment of CHD2-related neurodevelopmental disorder, 08/12/2026 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3330",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: 2-{1-[3-(5-Fluoro-2-methoxypyridin-3-yl)phenyl]-1H-imidazo[4,5-b]pyridin-5-yl}propan-2-ol Treatment of CHD2-related neurodevelopmental disorder, 08/12/2026 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: 2-Chloro-N6-(3-iodobenzyl)adenosine-5'-N-methyluronamide (namodenoson) Treatment of hepatocellular carcinoma, 09/10/2015 Positive",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-15-1565",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Orphan designation: 2-Chloro-N6-(3-iodobenzyl)adenosine-5'-N-methyluronamide (namodenoson) Treatment of hepatocellular carcinoma, 09/10/2015 Positive",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Meeting of the Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) - December 2026, Online, European Medicines Agency, Amsterdam, the Netherlands, from 18 December 2026, 14:00 (CET) to 18 December 2026, 16:00 (CET)",
+      "url": "https://www.ema.europa.eu/en/events/meeting-executive-steering-group-shortages-safety-medicinal-products-mssg-december-2026",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Meeting of the Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) - December 2026, Online, European Medicines Agency, Amsterdam, the Netherlands, from 18 December 2026, 14:00 (CET) to 18 December 2026, 16:00 (CET)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "List of candidate substances for Dosage Review and Adjustment of established Antibiotics (ADRA) project",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/adra-priority-list-report_en.pdf",
+      "publishedAt": "2026-12-18",
+      "excerpt": "List of candidate substances for Dosage Review and Adjustment of established Antibiotics (ADRA) project",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Tukysa, tucatinib, Date of authorisation: 11/02/2021, Revision: 12, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tukysa",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Tukysa, tucatinib, Date of authorisation: 11/02/2021, Revision: 12, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Sunlenca, lenacapavir, Date of authorisation: 17/08/2022, Revision: 10, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Sunlenca, lenacapavir, Date of authorisation: 17/08/2022, Revision: 10, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Stelara, ustekinumab, Date of authorisation: 16/01/2009, Revision: 55, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Stelara, ustekinumab, Date of authorisation: 16/01/2009, Revision: 55, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Spikevax (previously COVID-19 Vaccine Moderna), COVID-19 mRNA vaccine, Date of authorisation: 06/01/2021, Revision: 65, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/spikevax",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Spikevax (previously COVID-19 Vaccine Moderna), COVID-19 mRNA vaccine, Date of authorisation: 06/01/2021, Revision: 65, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Nepexto, etanercept, Date of authorisation: 20/05/2020, Revision: 17, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nepexto",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Nepexto, etanercept, Date of authorisation: 20/05/2020, Revision: 17, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Leqvio, inclisiran, Date of authorisation: 09/12/2020, Revision: 14, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Leqvio, inclisiran, Date of authorisation: 09/12/2020, Revision: 14, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Leflunomide medac, leflunomide, Date of authorisation: 27/07/2010, Revision: 28, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-medac",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Leflunomide medac, leflunomide, Date of authorisation: 27/07/2010, Revision: 28, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Kyinsu, insulin icodec,semaglutide, Date of authorisation: 24/11/2025, Revision: 2, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Kyinsu, insulin icodec,semaglutide, Date of authorisation: 24/11/2025, Revision: 2, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Kevzara, sarilumab, Date of authorisation: 23/06/2017, Revision: 17, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kevzara",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Kevzara, sarilumab, Date of authorisation: 23/06/2017, Revision: 17, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Izamby, denosumab, Date of authorisation: 26/06/2025, Revision: 4, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/izamby",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Izamby, denosumab, Date of authorisation: 26/06/2025, Revision: 4, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Hukyndra, adalimumab, Date of authorisation: 15/11/2021, Revision: 12, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hukyndra",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Hukyndra, adalimumab, Date of authorisation: 15/11/2021, Revision: 12, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): EndolucinBeta, lutetium (177Lu) chloride, Date of authorisation: 06/07/2016, Revision: 12, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/endolucinbeta",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): EndolucinBeta, lutetium (177Lu) chloride, Date of authorisation: 06/07/2016, Revision: 12, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Comirnaty, COVID-19 mRNA vaccine, Date of authorisation: 21/12/2020, Revision: 64, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/comirnaty",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Comirnaty, COVID-19 mRNA vaccine, Date of authorisation: 21/12/2020, Revision: 64, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Bexsero, meningococcal group B Vaccine (rDNA, component, adsorbed), Date of authorisation: 13/01/2013, Revision: 38, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bexsero",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Human medicines European public assessment report (EPAR): Bexsero, meningococcal group B Vaccine (rDNA, component, adsorbed), Date of authorisation: 13/01/2013, Revision: 38, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -87,6 +632,66 @@
       "url": "https://www.pmda.go.jp/english/review-services/reviews/approved-information/devices/0003.html",
       "publishedAt": "2026-12-18",
       "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000232766",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000232766",
+      "publishedAt": "2026-12-18",
+      "excerpt": "EMA/PE/0000232766",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-news-and-press-releases",
+      "siteName": "News and press releases",
+      "region": "EU",
+      "title": "EMA business hours over holiday period",
+      "url": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
+      "publishedAt": "2026-12-18",
+      "excerpt": "EMA's office is closed from 18:00 on Monday 21 December 2026 to 08:30 on Monday 4 January 2027.Outside of working hours and on public holidays, it is possible to call our…",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Dosage Review and Adjustment of Established Veterinary Antibiotics  (ADRA) project: Harmonised pharmacokinetics data template",
+      "url": "https://www.ema.europa.eu/system/files/documents/template-form/harmonised-pk-data-template_en.xlsx",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Dosage Review and Adjustment of Established Veterinary Antibiotics  (ADRA) project: Harmonised pharmacokinetics data template",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Dosage Review and Adjustment of Established Veterinary Antibiotics  (ADRA) project: CVMP List of questions to be addressed by the marketing authorisation holders",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/cvmp-data-call-oral-amoxicillin-doxycycline-oxytetracycline-respiratory-indications_mah_en.pdf",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Dosage Review and Adjustment of Established Veterinary Antibiotics  (ADRA) project: CVMP List of questions to be addressed by the marketing authorisation holders",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Dosage Review and Adjustment of Established Veterinary Antibiotics  (ADRA) project: CVMP List of questions to be addressed by stakeholders",
+      "url": "https://www.ema.europa.eu/system/files/documents/other/cvmp-data-call-oral-amoxicillin-doxycycline-oxytetracycline-respiratory-indications-_stakeholders_en.pdf",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Dosage Review and Adjustment of Established Veterinary Antibiotics  (ADRA) project: CVMP List of questions to be addressed by stakeholders",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Agenda - Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) 18 December 2026",
+      "url": "https://www.ema.europa.eu/system/files/documents/agenda/agenda_executive-steering-group-shortages-safety-medicinal-products-mssg_18-december-en.pdf",
+      "publishedAt": "2026-12-18",
+      "excerpt": "Agenda - Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) 18 December 2026",
       "sourceType": "rss"
     },
     {
@@ -127,16 +732,6 @@
       "url": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
       "publishedAt": "2026-12-17",
       "excerpt": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "Website outages and upgrades",
-      "url": "https://www.ema.europa.eu/en/about-us/about-website/website-outages-upgrades",
-      "publishedAt": "2026-12-17",
-      "excerpt": "Website outages and upgrades",
       "sourceType": "rss"
     },
     {
@@ -183,10 +778,10 @@
       "siteId": "ema-orphan-designations",
       "siteName": "Orphan designations",
       "region": "EU",
-      "title": "Orphan designation: nanoliposomal irinotecan Treatment of pancreatic cancer, 09/12/2011 Withdrawn",
+      "title": "Orphan designation: nanoliposomal irinotecan Treatment of pancreatic cancer, 09/12/2011 Expired",
       "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-11-933",
       "publishedAt": "2026-12-17",
-      "excerpt": "Orphan designation: nanoliposomal irinotecan Treatment of pancreatic cancer, 09/12/2011 Withdrawn",
+      "excerpt": "Orphan designation: nanoliposomal irinotecan Treatment of pancreatic cancer, 09/12/2011 Expired",
       "sourceType": "rss"
     },
     {
@@ -960,8 +1555,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[その他]研究支援委員会の委員名簿を更新しました。",
       "url": "https://www.pmda.go.jp/rs-std-jp/research/0008.html",
@@ -1827,26 +2422,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nubeqa",
       "publishedAt": "2026-12-15",
       "excerpt": "Human medicines European public assessment report (EPAR): Nubeqa, darolutamide, Date of authorisation: 27/03/2020, Revision: 13, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Nepexto, etanercept, Date of authorisation: 20/05/2020, Revision: 16, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nepexto",
-      "publishedAt": "2026-12-15",
-      "excerpt": "Human medicines European public assessment report (EPAR): Nepexto, etanercept, Date of authorisation: 20/05/2020, Revision: 16, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Kyinsu, insulin icodec,semaglutide, Date of authorisation: 24/11/2025, Revision: 2, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu",
-      "publishedAt": "2026-12-15",
-      "excerpt": "Human medicines European public assessment report (EPAR): Kyinsu, insulin icodec,semaglutide, Date of authorisation: 24/11/2025, Revision: 2, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -2870,8 +3445,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方]日局におけるPDG調和文書への対応状況（試験法等）を更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0021.html",
@@ -2880,8 +3455,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方]日局におけるPDG調和文書への対応状況（医薬品各条）を更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0020.html",
@@ -2890,8 +3465,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[基準]海外で臨床開発が先行した抗悪性腫瘍剤にかかる日本人患者の忍容性評価の考え方について（Early Consideration）（日本語・英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0003.html",
@@ -3516,16 +4091,6 @@
       "title": "Approach to Tolerability Assessment in Japanese Patients for Anti-cancer Agents for Which Clinical Development Is Preceding Outside Japan (Early Consideration) posted.",
       "url": "https://www.pmda.go.jp/english/review-services/regulatory-info/0005.html",
       "publishedAt": "2026-12-11",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[医薬]クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他1件",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/recall-info/0002.html",
-      "publishedAt": "2026-12-10",
       "excerpt": "",
       "sourceType": "rss"
     },
@@ -5703,16 +6268,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Sunlenca, lenacapavir, Date of authorisation: 17/08/2022, Revision: 9, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca",
-      "publishedAt": "2026-12-04",
-      "excerpt": "Human medicines European public assessment report (EPAR): Sunlenca, lenacapavir, Date of authorisation: 17/08/2022, Revision: 9, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Ranluspec, ranibizumab, Date of authorisation: 10/02/2026, Revision: 3, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec",
       "publishedAt": "2026-12-04",
@@ -6520,8 +7075,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関する改正案の報告について（2026年12月）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
@@ -6530,8 +7085,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
@@ -6540,8 +7095,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
@@ -7147,16 +7702,6 @@
       "url": "https://www.ema.europa.eu/en/events/meeting-executive-steering-group-shortages-safety-medicinal-products-mssg-november-2026",
       "publishedAt": "2026-11-30",
       "excerpt": "Meeting of the Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) - November 2026, Online, European Medicines Agency, Amsterdam, the Netherlands, from 30 November 2026, 10:00 (CET) to 30 November 2026, 12:00 (CET)",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
-      "title": "Meeting of the Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) - December 2026, Online, European Medicines Agency, Amsterdam, the Netherlands, from 18 December 2026, 14:00 (CET) to 18 December 2026, 16:00 (CET)",
-      "url": "https://www.ema.europa.eu/en/events/meeting-executive-steering-group-shortages-safety-medicinal-products-mssg-december-2026",
-      "publishedAt": "2026-11-30",
-      "excerpt": "Meeting of the Executive Steering Group on Shortages and Safety of Medicinal Products (MSSG) - December 2026, Online, European Medicines Agency, Amsterdam, the Netherlands, from 18 December 2026, 14:00 (CET) to 18 December 2026, 16:00 (CET)",
       "sourceType": "rss"
     },
     {
@@ -8313,16 +8858,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Leflunomide medac, leflunomide, Date of authorisation: 27/07/2010, Revision: 27, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leflunomide-medac",
-      "publishedAt": "2026-11-26",
-      "excerpt": "Human medicines European public assessment report (EPAR): Leflunomide medac, leflunomide, Date of authorisation: 27/07/2010, Revision: 27, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Kerendia, finerenone, Date of authorisation: 16/02/2022, Revision: 6, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
       "publishedAt": "2026-11-26",
@@ -8607,16 +9142,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dyrupeg",
       "publishedAt": "2026-11-25",
       "excerpt": "Human medicines European public assessment report (EPAR): Dyrupeg, pegfilgrastim, Date of authorisation: 28/03/2025, Revision: 5, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Comirnaty, COVID-19 mRNA vaccine, Date of authorisation: 21/12/2020, Revision: 64, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/comirnaty",
-      "publishedAt": "2026-11-25",
-      "excerpt": "Human medicines European public assessment report (EPAR): Comirnaty, COVID-19 mRNA vaccine, Date of authorisation: 21/12/2020, Revision: 64, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -14863,16 +15388,6 @@
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
-      "title": "EMA/PE/0000232766",
-      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000232766",
-      "publishedAt": "2026-11-12",
-      "excerpt": "EMA/PE/0000232766",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
       "title": "EMA annual call with General Practitioner Organisations' representatives, Online, European Medicines Agency, Amsterdam, the Netherlands, from 20 November 2026, 13:00 (CET) to 20 November 2026, 15:00 (CET)",
       "url": "https://www.ema.europa.eu/en/events/ema-annual-call-general-practitioner-organisations-representatives",
       "publishedAt": "2026-11-12",
@@ -18953,16 +19468,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Spikevax (previously COVID-19 Vaccine Moderna), COVID-19 mRNA vaccine, Date of authorisation: 06/01/2021, Revision: 65, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/spikevax",
-      "publishedAt": "2026-10-30",
-      "excerpt": "Human medicines European public assessment report (EPAR): Spikevax (previously COVID-19 Vaccine Moderna), COVID-19 mRNA vaccine, Date of authorisation: 06/01/2021, Revision: 65, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Oslif Breezhaler, indacaterol, Date of authorisation: 29/11/2009, Revision: 20, Status: Withdrawn",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oslif-breezhaler",
       "publishedAt": "2026-10-30",
@@ -21877,16 +22382,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prolia",
       "publishedAt": "2026-10-23",
       "excerpt": "Human medicines European public assessment report (EPAR): Prolia, denosumab, Date of authorisation: 26/05/2010, Revision: 36, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Leqvio, inclisiran, Date of authorisation: 09/12/2020, Revision: 13, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio",
-      "publishedAt": "2026-10-23",
-      "excerpt": "Human medicines European public assessment report (EPAR): Leqvio, inclisiran, Date of authorisation: 09/12/2020, Revision: 13, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -24907,16 +25402,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yuviwel",
       "publishedAt": "2026-10-16",
       "excerpt": "Human medicines European public assessment report (EPAR): Yuviwel, Navepegritide, Status: Opinion",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Stelara, ustekinumab, Date of authorisation: 16/01/2009, Revision: 54, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara",
-      "publishedAt": "2026-10-16",
-      "excerpt": "Human medicines European public assessment report (EPAR): Stelara, ustekinumab, Date of authorisation: 16/01/2009, Revision: 54, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -33360,16 +33845,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Bexsero, meningococcal group B Vaccine (rDNA, component, adsorbed), Date of authorisation: 13/01/2013, Revision: 37, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bexsero",
-      "publishedAt": "2026-09-08",
-      "excerpt": "Human medicines European public assessment report (EPAR): Bexsero, meningococcal group B Vaccine (rDNA, component, adsorbed), Date of authorisation: 13/01/2013, Revision: 37, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
@@ -36533,16 +37008,6 @@
       "siteId": "ema-orphan-designations",
       "siteName": "Orphan designations",
       "region": "EU",
-      "title": "Orphan designation: lead (212Pb) bamzireotide navoxetan Treatment of gastro-entero-pancreatic neuroendocrine tumours, 28/07/2026 Positive",
-      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3265",
-      "publishedAt": "2026-08-24",
-      "excerpt": "Orphan designation: lead (212Pb) bamzireotide navoxetan Treatment of gastro-entero-pancreatic neuroendocrine tumours, 28/07/2026 Positive",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-orphan-designations",
-      "siteName": "Orphan designations",
-      "region": "EU",
       "title": "Orphan designation: humanised IgG4 monoclonal antibody against activated protein C Treatment of factor VII deficiency, 22/06/2026 Positive",
       "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-26-3247",
       "publishedAt": "2026-08-24",
@@ -36757,16 +37222,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rotarix",
       "publishedAt": "2026-08-24",
       "excerpt": "Human medicines European public assessment report (EPAR): Rotarix, rotavirus vaccine, live, Date of authorisation: 21/02/2006, Revision: 48, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Izamby, denosumab, Date of authorisation: 26/06/2025, Revision: 3, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/izamby",
-      "publishedAt": "2026-08-24",
-      "excerpt": "Human medicines European public assessment report (EPAR): Izamby, denosumab, Date of authorisation: 26/06/2025, Revision: 3, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -44637,16 +45092,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inaqovi",
       "publishedAt": "2026-07-17",
       "excerpt": "Human medicines European public assessment report (EPAR): Inaqovi, cedazuridine,decitabine, Date of authorisation: 15/09/2023, Revision: 4, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Hukyndra, adalimumab, Date of authorisation: 15/11/2021, Revision: 12, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hukyndra",
-      "publishedAt": "2026-07-17",
-      "excerpt": "Human medicines European public assessment report (EPAR): Hukyndra, adalimumab, Date of authorisation: 15/11/2021, Revision: 12, Status: Authorised",
       "sourceType": "rss"
     },
     {
