@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T09:14:49.345682+00:00",
-  "count": 5937,
+  "generatedAt": "2026-12-21T19:13:47.554850+00:00",
+  "count": 5956,
   "errors": [
     {
       "groupId": "ema",
@@ -10,16 +10,6 @@
     {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 安全対策",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 国際活動",
       "error": "RSS fetch failed - keeping archived data"
     }
   ],
@@ -82,6 +72,386 @@
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0110.html",
       "publishedAt": "2026-12-21",
       "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "What's New Related to Drugs",
+      "url": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Over-the-Counter (OTC) | Nonprescription Drugs",
+      "url": "http://www.fda.gov/drugs/how-drugs-are-developed-and-approved/over-counter-otc-nonprescription-drugs",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Over-the-counter (OTC) drugs are developed under the OTC Monograph Process or through the New Drug Application (NDA) Process.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-orphan-designations",
+      "siteName": "Orphan designations",
+      "region": "EU",
+      "title": "Orphan designation: Gallium (68Ga)-edotreotide Diagnosis of gastro-entero-pancreatic neuroendocrine tumours, 19/03/2015 Expired",
+      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-15-1450",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Orphan designation: Gallium (68Ga)-edotreotide Diagnosis of gastro-entero-pancreatic neuroendocrine tumours, 19/03/2015 Expired",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Novel Drug Approvals for 2026",
+      "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "publishedAt": "2026-12-21",
+      "excerpt": "FDA Novel Drug Therapy Approvals for 2026",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "Medicine shortages and availability issues",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/medicine-shortages-availability-issues",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Medicine shortages and availability issues",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Informative Bayesian Methods in Pediatric Clinical Trials",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/informative-bayesian-methods-pediatric-clinical-trials",
+      "publishedAt": "2026-12-21",
+      "excerpt": "This document provides the Agency's recommendations for using informative Bayesian statistical methods in pediatric drug development programs.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Xeljanz, tofacitinib, Date of authorisation: 22/03/2017, Revision: 39, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xeljanz",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Xeljanz, tofacitinib, Date of authorisation: 22/03/2017, Revision: 39, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Tepadina, thiotepa, Date of authorisation: 15/03/2010, Revision: 25, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepadina",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Tepadina, thiotepa, Date of authorisation: 15/03/2010, Revision: 25, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Stoboclo, denosumab, Date of authorisation: 14/02/2025, Revision: 5, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stoboclo",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Stoboclo, denosumab, Date of authorisation: 14/02/2025, Revision: 5, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): SomaKit TOC, edotreotide, Date of authorisation: 08/12/2016, Revision: 24, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): SomaKit TOC, edotreotide, Date of authorisation: 08/12/2016, Revision: 24, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Rezolsta, darunavir,cobicistat, Date of authorisation: 19/11/2014, Revision: 21, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezolsta",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Rezolsta, darunavir,cobicistat, Date of authorisation: 19/11/2014, Revision: 21, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Quviviq, daridorexant, Date of authorisation: 29/04/2022, Revision: 12, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/quviviq",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Quviviq, daridorexant, Date of authorisation: 29/04/2022, Revision: 12, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Fymskina, ustekinumab, Date of authorisation: 25/09/2024, Revision: 8, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fymskina",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Fymskina, ustekinumab, Date of authorisation: 25/09/2024, Revision: 8, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Cosentyx, secukinumab, Date of authorisation: 14/01/2015, Revision: 45, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Cosentyx, secukinumab, Date of authorisation: 14/01/2015, Revision: 45, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Bimervax, COVID-19 Vaccine (recombinant, adjuvanted), Date of authorisation: 30/03/2023, Revision: 17, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimervax",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Bimervax, COVID-19 Vaccine (recombinant, adjuvanted), Date of authorisation: 30/03/2023, Revision: 17, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
+      "siteName": "Human medicines: EPARs and summaries of opinion",
+      "region": "EU",
+      "title": "Human medicines European public assessment report (EPAR): Adzynma, rADAMTS13, Date of authorisation: 01/08/2024, Revision: 3, Status: Authorised",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adzynma",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Human medicines European public assessment report (EPAR): Adzynma, rADAMTS13, Date of authorisation: 01/08/2024, Revision: 3, Status: Authorised",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Generic Drug Facilities, Sites and Organization Lists",
+      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Generic Drug Facilities, Sites and Organization Lists",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Frequently Asked Questions | Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+      "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/frequently-asked-questions-advancing-consumer-choice-through-early-efficient-sponsor-support-access",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Frequently Asked Questions | ACCESS Pilot Meeting Program",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "First Generic Drug Approvals",
+      "url": "http://www.fda.gov/drugs/drug-and-biologic-approval-and-ind-activity-reports/first-generic-drug-approvals",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Each year, FDA’s Center for Drug Evaluation and Research (CDER) approves a wide range of new drug products. FDA provides the scientific and regulatory advice needed to bring safe, effective, high-quality generic alternatives to market, which in turn creates more affordable treatment options for pati",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA Seeks Public Input on Test Methods in Over-the-Counter Monographs",
+      "url": "http://www.fda.gov/drugs/drug-alerts-and-statements/fda-seeks-public-input-test-methods-over-counter-monographs",
+      "publishedAt": "2026-12-21",
+      "excerpt": "The U.S. Food and Drug Administration today announced through a Request for Information (RFI) that it is soliciting input on test methods in over-the-counter (OTC) monographs.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA Publishes Draft Guidance on Informative Bayesian Methods in Pediatric Clinical Trials",
+      "url": "http://www.fda.gov/drugs/drug-alerts-and-statements/fda-publishes-draft-guidance-informative-bayesian-methods-pediatric-clinical-trials",
+      "publishedAt": "2026-12-21",
+      "excerpt": "FDA Publishes the Draft Guidance Informative Bayesian Methods in Pediatric Clinical Trials",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Engaging with Stakeholders to Bring Nonprescription Drug Products to Market",
+      "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/engaging-stakeholders-bring-nonprescription-drug-products-market",
+      "publishedAt": "2026-12-21",
+      "excerpt": "FDA is committed to working with stakeholders and drug developers to identify and develop safe and effective nonprescription drug products, including through the drug application process. Learn more.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-news-and-press-releases",
+      "siteName": "News and press releases",
+      "region": "EU",
+      "title": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
+      "url": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+      "publishedAt": "2026-12-21",
+      "excerpt": "It has been another remarkable…,   This gives us a glimpse of the more agile regulatory system we are working to build: one that supports innovation and helps promising treatments reach patients sooner,…",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMEA-002643-PIP01-19-M01",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/emea-002643-pip01-19-m01",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMEA-002643-PIP01-19-M01",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000265055",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000265055",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMA/PE/0000265055",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000264931",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000264931",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMA/PE/0000264931",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000263718",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000263718",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMA/PE/0000263718",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000261338",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000261338",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMA/PE/0000261338",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000257399",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000257399",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMA/PE/0000257399",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000256917",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000256917",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMA/PE/0000256917",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000248792",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000248792",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMA/PE/0000248792",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "ema-whats-new",
+      "siteName": "What's new",
+      "region": "EU",
+      "title": "EMA/PE/0000247775",
+      "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000247775",
+      "publishedAt": "2026-12-21",
+      "excerpt": "EMA/PE/0000247775",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Drug Alerts and Statements",
+      "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements",
+      "publishedAt": "2026-12-21",
+      "excerpt": "See updates from CDER on fast-moving issues and learn about CDER's work to enhance public health",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Compounding Quality Center of Excellence | Instructor-Led Trainings",
+      "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-instructor-led-trainings",
+      "publishedAt": "2026-12-21",
+      "excerpt": "The Compounding Quality Center of Excellence’s free in-person training programs target outsourcing facility staff and offer continuing education credits. The training will open for state regulators and pharmacy compounders if space is available.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "CDER Individualized Therapies",
+      "url": "http://www.fda.gov/about-fda/accelerating-rare-disease-cures-arc-program/cder-individualized-therapies",
+      "publishedAt": "2026-12-21",
+      "excerpt": "This page provides definitions, links to relevant FDA guidances, and additional resources to assist sponsor-investigators and other stakeholders navigating the development of CDER individualized therapies.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+      "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/advancing-consumer-choice-through-early-efficient-sponsor-support-access-pilot-meeting-program",
+      "publishedAt": "2026-12-21",
+      "excerpt": "Advancing Consumer Choice through Early, Efficient Sponsor Support (ACCESS) Pilot Meeting Program",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Accelerating Rare disease Cures (ARC) Program",
+      "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/accelerating-rare-disease-cures-arc-program",
+      "publishedAt": "2026-12-21",
+      "excerpt": "CDER’s Accelerating Rare disease Cures (ARC) Program brings together CDER’s collective expertise and activities to provide strategic overview and coordination of CDER’s rare disease activities.",
       "sourceType": "rss"
     },
     {
@@ -155,23 +525,13 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[RS][イベント]「欧州薬局方と日本薬局方の医薬品各条のプロスペクティブ調和に関する共同ワークショップ」の開催について",
       "url": "https://www.pmda.go.jp/rs-std-jp/symposia/0036.html",
       "publishedAt": "2026-12-18",
       "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "What's New Related to Drugs",
-      "url": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-      "publishedAt": "2026-12-18",
-      "excerpt": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
       "sourceType": "rss"
     },
     {
@@ -838,16 +1198,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "Novel Drug Approvals for 2026",
-      "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-      "publishedAt": "2026-12-18",
-      "excerpt": "FDA Novel Drug Therapy Approvals for 2026",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "Nonprescription (Over-the-Counter) Drugs | Consumer Information",
       "url": "http://www.fda.gov/drugs/buying-using-medicine-safely/nonprescription-over-counter-drugs-consumer-information",
       "publishedAt": "2026-12-18",
@@ -1028,16 +1378,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Bimervax, COVID-19 Vaccine (recombinant, adjuvanted), Date of authorisation: 30/03/2023, Revision: 17, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimervax",
-      "publishedAt": "2026-12-18",
-      "excerpt": "Human medicines European public assessment report (EPAR): Bimervax, COVID-19 Vaccine (recombinant, adjuvanted), Date of authorisation: 30/03/2023, Revision: 17, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Bexsero, meningococcal group B Vaccine (rDNA, component, adsorbed), Date of authorisation: 13/01/2013, Revision: 38, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bexsero",
       "publishedAt": "2026-12-18",
@@ -1052,16 +1392,6 @@
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-system-correction-outset-medical-updates-use-instructions-tablo-console-and-tablocart",
       "publishedAt": "2026-12-18",
       "excerpt": "Outset Medical Tablo Console and TabloCart with Prefiltration Drawer power cord connections may overheat, posing fire, burn, and treatment interruption risks.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Generic Drug Facilities, Sites and Organization Lists",
-      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-      "publishedAt": "2026-12-18",
-      "excerpt": "Generic Drug Facilities, Sites and Organization Lists",
       "sourceType": "rss"
     },
     {
@@ -1165,16 +1495,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Drugs@FDA Data Files",
-      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-      "publishedAt": "2026-12-18",
-      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -1222,16 +1542,6 @@
       "url": "http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-dhts-drug-development",
       "publishedAt": "2026-12-18",
       "excerpt": "Digital Health Technologies (DHTs) for Drug Development",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Compounding Quality Center of Excellence | Instructor-Led Trainings",
-      "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-instructor-led-trainings",
-      "publishedAt": "2026-12-18",
-      "excerpt": "The Compounding Quality Center of Excellence’s free in-person training programs target outsourcing facility staff and offer continuing education credits. The training will open for state regulators and pharmacy compounders if space is available.",
       "sourceType": "rss"
     },
     {
@@ -2095,8 +2405,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[その他]研究支援委員会の委員名簿を更新しました。",
       "url": "https://www.pmda.go.jp/rs-std-jp/research/0008.html",
@@ -3975,8 +4285,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方]日局におけるPDG調和文書への対応状況（試験法等）を更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0021.html",
@@ -3985,8 +4295,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方]日局におけるPDG調和文書への対応状況（医薬品各条）を更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0020.html",
@@ -3995,8 +4305,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[基準]海外で臨床開発が先行した抗悪性腫瘍剤にかかる日本人患者の忍容性評価の考え方について（Early Consideration）（日本語・英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0003.html",
@@ -4872,16 +5182,6 @@
       "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/ethical-use-animals-medicine-testing",
       "publishedAt": "2026-12-10",
       "excerpt": "Ethical use of animals in medicine testing",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Drug Alerts and Statements",
-      "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements",
-      "publishedAt": "2026-12-10",
-      "excerpt": "See updates from CDER on fast-moving issues and learn about CDER's work to enhance public health",
       "sourceType": "rss"
     },
     {
@@ -6535,8 +6835,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
       "region": "JP",
       "title": "[健康]生物由来製品等の一覧を更新しました",
       "url": "https://www.pmda.go.jp/relief-services/infections/0032.html",
@@ -7098,16 +7398,6 @@
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
-      "title": "Medicine shortages and availability issues",
-      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/medicine-shortages-availability-issues",
-      "publishedAt": "2026-12-03",
-      "excerpt": "Medicine shortages and availability issues",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-whats-new",
-      "siteName": "What's new",
-      "region": "EU",
       "title": "List of clinical evaluation consultation procedure (CECP) opinions issued for medical devices awaiting finalisation of conformity assessment",
       "url": "https://www.ema.europa.eu/system/files/documents/other/list-cecp-opinions-issued-mds-awaiting-finalisation-conformity-assmt_en.pdf",
       "publishedAt": "2026-12-03",
@@ -7555,8 +7845,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関する改正案の報告について（2026年12月）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
@@ -7565,8 +7855,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
@@ -7575,8 +7865,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
@@ -10878,16 +11168,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "First Generic Drug Approvals",
-      "url": "http://www.fda.gov/drugs/drug-and-biologic-approval-and-ind-activity-reports/first-generic-drug-approvals",
-      "publishedAt": "2026-11-23",
-      "excerpt": "Each year, FDA’s Center for Drug Evaluation and Research (CDER) approves a wide range of new drug products. FDA provides the scientific and regulatory advice needed to bring safe, effective, high-quality generic alternatives to market, which in turn creates more affordable treatment options for pati",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "FDA approves giredestrant for adjuvant treatment of ER-positive, HER2-negative, Stage I, II, and III breast cancer at intermediate to high risk of recurrence",
       "url": "http://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-adjuvant-treatment-er-positive-her2-negative-stage-i-ii-and-iii-breast",
       "publishedAt": "2026-11-23",
@@ -11755,8 +12035,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[基準]小児用医薬品開発に関する治験相談についてのQ&A（英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0006.html",
@@ -12592,16 +12872,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/intuniv",
       "publishedAt": "2026-11-18",
       "excerpt": "Human medicines European public assessment report (EPAR): Intuniv, guanfacine, Date of authorisation: 17/09/2015, Revision: 16, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Fymskina, ustekinumab, Date of authorisation: 25/09/2024, Revision: 8, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fymskina",
-      "publishedAt": "2026-11-18",
-      "excerpt": "Human medicines European public assessment report (EPAR): Fymskina, ustekinumab, Date of authorisation: 25/09/2024, Revision: 8, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -13765,8 +14035,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[RS][イベント]第13回PMDAレギュラトリーサイエンス研究会の開催について更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/symposia/0035.html",
@@ -18385,16 +18655,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Cosentyx, secukinumab, Date of authorisation: 14/01/2015, Revision: 44, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx",
-      "publishedAt": "2026-11-05",
-      "excerpt": "Human medicines European public assessment report (EPAR): Cosentyx, secukinumab, Date of authorisation: 14/01/2015, Revision: 44, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-ora-foia-electronic-reading-room",
       "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
       "region": "US",
@@ -22165,16 +22425,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Engaging with Stakeholders to Bring Nonprescription Drug Products to Market",
-      "url": "http://www.fda.gov/drugs/over-counter-otc-nonprescription-drugs/engaging-stakeholders-bring-nonprescription-drug-products-market",
-      "publishedAt": "2026-10-26",
-      "excerpt": "FDA is committed to working with stakeholders and drug developers to identify and develop safe and effective nonprescription drug products, including through the drug application process. Learn more.",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-ora-foia-electronic-reading-room",
       "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
       "region": "US",
@@ -23608,16 +23858,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "Accelerating Rare disease Cures (ARC) Program",
-      "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/accelerating-rare-disease-cures-arc-program",
-      "publishedAt": "2026-10-22",
-      "excerpt": "CDER’s Accelerating Rare disease Cures (ARC) Program brings together CDER’s collective expertise and activities to provide strategic overview and coordination of CDER’s rare disease activities.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "About NAIN",
       "url": "http://www.fda.gov/industry/neuroscience-advancement-and-innovation-nexus-nain/about-nain",
       "publishedAt": "2026-10-22",
@@ -24232,16 +24472,6 @@
       "url": "http://www.fda.gov/about-fda/petnet-solutions-inc-1",
       "publishedAt": "2026-10-20",
       "excerpt": "PETNET Solutions Inc, Birmingham, AL, 3/19/26, 3008769593",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Over-the-Counter (OTC) | Nonprescription Drugs",
-      "url": "http://www.fda.gov/drugs/how-drugs-are-developed-and-approved/over-counter-otc-nonprescription-drugs",
-      "publishedAt": "2026-10-20",
-      "excerpt": "Over-the-counter (OTC) drugs are developed under the OTC Monograph Process or through the New Drug Application (NDA) Process.",
       "sourceType": "rss"
     },
     {
@@ -29475,16 +29705,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Adzynma, rADAMTS13, Date of authorisation: 01/08/2024, Revision: 2, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adzynma",
-      "publishedAt": "2026-10-02",
-      "excerpt": "Human medicines European public assessment report (EPAR): Adzynma, rADAMTS13, Date of authorisation: 01/08/2024, Revision: 2, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -33728,16 +33948,6 @@
       "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
       "siteName": "Human medicines: EPARs and summaries of opinion",
       "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Xeljanz, tofacitinib, Date of authorisation: 22/03/2017, Revision: 38, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xeljanz",
-      "publishedAt": "2026-09-10",
-      "excerpt": "Human medicines European public assessment report (EPAR): Xeljanz, tofacitinib, Date of authorisation: 22/03/2017, Revision: 38, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
       "title": "Human medicines European public assessment report (EPAR): Tagrisso, osimertinib, Date of authorisation: 01/02/2016, Revision: 25, Status: Authorised",
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tagrisso",
       "publishedAt": "2026-09-10",
@@ -34232,16 +34442,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sivextro",
       "publishedAt": "2026-09-08",
       "excerpt": "Human medicines European public assessment report (EPAR): Sivextro, tedizolid phosphate, Date of authorisation: 23/03/2015, Revision: 26, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): Rezolsta, darunavir,cobicistat, Date of authorisation: 19/11/2014, Revision: 20, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezolsta",
-      "publishedAt": "2026-09-08",
-      "excerpt": "Human medicines European public assessment report (EPAR): Rezolsta, darunavir,cobicistat, Date of authorisation: 19/11/2014, Revision: 20, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -36172,16 +36372,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/template-form/innovation-task-force-itf-briefing-meeting-request-form-en_2.docx",
       "publishedAt": "2026-08-28",
       "excerpt": "Innovation Task Force (ITF) briefing meeting request form",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-human-medicines-epars-and-summaries-of-opinion",
-      "siteName": "Human medicines: EPARs and summaries of opinion",
-      "region": "EU",
-      "title": "Human medicines European public assessment report (EPAR): SomaKit TOC, edotreotide, Date of authorisation: 08/12/2016, Revision: 24, Status: Authorised",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc",
-      "publishedAt": "2026-08-28",
-      "excerpt": "Human medicines European public assessment report (EPAR): SomaKit TOC, edotreotide, Date of authorisation: 08/12/2016, Revision: 24, Status: Authorised",
       "sourceType": "rss"
     },
     {
@@ -41802,16 +41992,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-21-2475",
       "publishedAt": "2026-08-04",
       "excerpt": "Orphan designation: Infigratinib Treatment of achondroplasia, 19/07/2021 Positive",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "ema-orphan-designations",
-      "siteName": "Orphan designations",
-      "region": "EU",
-      "title": "Orphan designation: Gallium (68Ga)-edotreotide Diagnosis of gastro-entero-pancreatic neuroendocrine tumours, 19/03/2015 Positive",
-      "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-15-1450",
-      "publishedAt": "2026-08-04",
-      "excerpt": "Orphan designation: Gallium (68Ga)-edotreotide Diagnosis of gastro-entero-pancreatic neuroendocrine tumours, 19/03/2015 Positive",
       "sourceType": "rss"
     },
     {
