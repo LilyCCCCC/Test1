@@ -1,80 +1,70 @@
 {
-  "generatedAt": "2026-12-22T09:11:08.521925+00:00",
-  "count": 5965,
+  "generatedAt": "2026-12-22T17:03:52.478237+00:00",
+  "count": 5973,
   "errors": [
-    {
-      "groupId": "fda",
-      "siteId": "fda-whats-new-drugs",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-press-releases",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-qa-with-fda",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-recalls",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-consumer-health-information-updates",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-criminal-investigations-press-releases",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-outbreaks",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-food-allergies",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-food-safety-recalls",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-health-fraud",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-medwatch",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-ora-foia-electronic-reading-room",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "fda",
-      "siteId": "fda-tainted-products-dietary-supplements",
-      "error": "RSS fetch failed - keeping archived data"
-    },
     {
       "groupId": "ema",
       "siteId": "ema-eurd-list",
       "error": "RSS fetch failed - keeping archived data"
     },
     {
+      "groupId": "tfda",
+      "siteId": "notice-from-tfda",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "tfda",
+      "siteId": "tfda-news-and-press-releases",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "tfda",
+      "siteId": "medicines-medical-devices-and-cosmetics",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "tfda",
+      "siteId": "controlled-drugs",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "tfda",
+      "siteId": "light-drugs",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "tfda",
+      "siteId": "fees-and-other-charges",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "tfda",
+      "siteId": "legislative-amendments-section",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "pmda",
+      "siteId": "PMDAの新着情報",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "pmda",
+      "siteId": "PMDA：トップ 安全対策",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "pmda",
+      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "pmda",
+      "siteId": "PMDA：トップ その他",
       "error": "RSS fetch failed - keeping archived data"
     }
   ],
@@ -167,6 +157,136 @@
       "url": "https://www.pmda.go.jp/review-services/symposia/0214.html",
       "publishedAt": "2026-12-22",
       "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Vietnamus.store - 741102 - 12/15/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vietnamusstore-741102-12152026",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Unapproved New Drug/Misbranded/False & Misleading Claims",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "USA Pain Relief Store / www.usapainreliefstore.com - 741632 - 12/11/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/usa-pain-relief-store-wwwusapainreliefstorecom-741632-12112026",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Tramotabs / www.tramotabs.com - 741633 - 12/11/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tramotabs-wwwtramotabscom-741633-12112026",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "S.S.S. Company - 738500 - International",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sss-company-738500-international",
+      "publishedAt": "2026-12-22",
+      "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Prescription Drug User Fee Amendments",
+      "url": "http://www.fda.gov/industry/fda-user-fee-programs/prescription-drug-user-fee-amendments",
+      "publishedAt": "2026-12-22",
+      "excerpt": "The Prescription Drug User Fee Act (PDUFA) was created by Congress in 1992 and authorizes FDA to collect fees from companies that produce certain human drug and biological products. Since the passage of PDUFA, user fees have played an important role in expediting the drug approval process.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Oncology (Cancer)/Hematologic Malignancies Approval Notifications",
+      "url": "http://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
+      "publishedAt": "2026-12-22",
+      "excerpt": "FDA does not issue approval announcements for every approval or drug label update that occurs in oncology and hematology. Please refer to Drugs@FDA for the latest approvals and prescribing information for specific products.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-ora-foia-electronic-reading-room",
+      "siteName": "Office of Regulatory Affairs (ORA) FOIA Electronic Reading Room",
+      "region": "US",
+      "title": "Molecular PharmaGroup LLC, New Providence, NJ, 483 issued 11/13/2026",
+      "url": "http://www.fda.gov/about-fda/fda-commissioner/molecular-pharmagroup-llc-new-providence-nj-483-issued-11132026",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Task Description Request\tPlease post to the OII FOIA Electronic Reading Room Record Date\t11/13/2026 Short Title (70 char)\tMolecular PharmaGroup LLC, New Providence, NJ, 483 issued 11/13/2026 FEI Number\t3014413265 Firm Name\tMolecular PharmaGroup LLC Record Type\t483 State\tNJ Establishment Type\tOutsour",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Generic Drug User Fee Amendments",
+      "url": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments",
+      "publishedAt": "2026-12-22",
+      "excerpt": "This page features news and information for industry and stakeholders about GDUFA, its fee structure, payment methods, and related information.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Generic Drug Facilities, Sites and Organization Lists",
+      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Generic Drug Facilities, Sites and Organization Lists",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma",
+      "url": "http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+      "publishedAt": "2026-12-22",
+      "excerpt": "On December 18, 2026, the Food and Drug Administration granted accelerated approval to anitocabtagene autoleucel (Zenddmya, Kite Pharma, Inc.).",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Dose4Cure / www.dose4cure.com - 741223 - 12/11/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dose4cure-wwwdose4curecom-741223-12112026",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Community Med Store / www.communitymedstore.com - 741182 - 12/11/2026",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/community-med-store-wwwcommunitymedstorecom-741182-12112026",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
       "sourceType": "rss"
     },
     {
@@ -300,8 +420,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-food-allergies",
-      "siteName": "Food Allergies",
+      "siteId": "fda-food-safety-recalls",
+      "siteName": "Food Safety Recalls",
       "region": "US",
       "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
@@ -417,16 +537,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adzynma",
       "publishedAt": "2026-12-21",
       "excerpt": "Human medicines European public assessment report (EPAR): Adzynma, rADAMTS13, Date of authorisation: 01/08/2024, Revision: 3, Status: Authorised",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Generic Drug Facilities, Sites and Organization Lists",
-      "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
-      "publishedAt": "2026-12-21",
-      "excerpt": "Generic Drug Facilities, Sites and Organization Lists",
       "sourceType": "rss"
     },
     {
@@ -617,16 +727,6 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000247775",
       "publishedAt": "2026-12-21",
       "excerpt": "EMA/PE/0000247775",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Drugs@FDA Data Files",
-      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-      "publishedAt": "2026-12-21",
-      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
       "sourceType": "rss"
     },
     {
@@ -3673,16 +3773,6 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
-      "title": "Generic Drug User Fee Amendments",
-      "url": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments",
-      "publishedAt": "2026-12-15",
-      "excerpt": "This page features news and information for industry and stakeholders about GDUFA, its fee structure, payment methods, and related information.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
       "title": "GDUFA III Reauthorization",
       "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/gdufa-iii-reauthorization",
       "publishedAt": "2026-12-15",
@@ -5237,16 +5327,6 @@
       "url": "http://www.fda.gov/industry/fda-user-fee-programs/over-counter-monograph-drug-user-fee-program-omufa",
       "publishedAt": "2026-12-10",
       "excerpt": "A user fee program for nonprescription (over-the-counter or OTC) monograph drugs would be a potential funding mechanism to supplement congressional non user-fee appropriations.",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Oncology (Cancer)/Hematologic Malignancies Approval Notifications",
-      "url": "http://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
-      "publishedAt": "2026-12-10",
-      "excerpt": "FDA does not issue approval announcements for every approval or drug label update that occurs in oncology and hematology. Please refer to Drugs@FDA for the latest approvals and prescribing information for specific products.",
       "sourceType": "rss"
     },
     {
@@ -19387,16 +19467,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/template-form/qrd-appendix-v-adverse-drug-reaction-reporting-details-en.docx",
       "publishedAt": "2026-11-03",
       "excerpt": "QRD Appendix V - Adverse-drug-reaction reporting details",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Prescription Drug User Fee Amendments",
-      "url": "http://www.fda.gov/industry/fda-user-fee-programs/prescription-drug-user-fee-amendments",
-      "publishedAt": "2026-11-03",
-      "excerpt": "The Prescription Drug User Fee Act (PDUFA) was created by Congress in 1992 and authorizes FDA to collect fees from companies that produce certain human drug and biological products. Since the passage of PDUFA, user fees have played an important role in expediting the drug approval process.",
       "sourceType": "rss"
     },
     {
