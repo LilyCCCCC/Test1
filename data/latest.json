@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T22:11:54.231509+00:00",
-  "count": 5978,
+  "generatedAt": "2026-12-23T02:38:09.027911+00:00",
+  "count": 5982,
   "errors": [
     {
       "groupId": "ema",
@@ -10,6 +10,11 @@
     {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "pmda",
+      "siteId": "PMDA：トップ 安全対策",
       "error": "RSS fetch failed - keeping archived data"
     },
     {
@@ -29,6 +34,76 @@
     }
   ],
   "items": [
+    {
+      "siteId": "notice-from-tfda",
+      "siteName": "公告",
+      "region": "TW",
+      "title": "修正「藥事法第一百零二條所稱無藥事人員執業之偏遠地區與非屬上述偏遠地區列表」附表二、附表十一，並自即日生效。",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31815&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "notice-from-tfda",
+      "siteName": "公告",
+      "region": "TW",
+      "title": "修正「罕見疾病特殊營養食品品目及適應症」，並自即日生效。",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31811&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "notice-from-tfda",
+      "siteName": "公告",
+      "region": "TW",
+      "title": "修正「全民健康保險西醫醫療資源不足地區改善方案巡迴地點列屬藥事法第一百零二條所稱無藥事人員執業之偏遠地區列表」附表六、附表七，並自即日生效。",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31816&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[国際]PMDA Updates（2026 No.4）を掲載しました",
+      "url": "https://www.pmda.go.jp/int-activities/outline/0007.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医療][体外]2月の簡易相談実施予定を掲載しました（医療機器等）",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0015.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[全製品]外国製造業者認定・登録番号を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/drug-reviews/foreign-mfr/0003.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "international-activities",
+      "siteName": "International Activities (EN)",
+      "region": "JP",
+      "title": "PMDA Updates (2026 No.4) posted",
+      "url": "https://www.pmda.go.jp/english/int-activities/outline/0006.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
     {
       "siteId": "notice-from-tfda",
       "siteName": "公告",
@@ -167,6 +242,16 @@
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sss-company-738500-international",
       "publishedAt": "2026-12-22",
       "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Registered Outsourcing Facilities",
+      "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified facility details.",
       "sourceType": "rss"
     },
     {
@@ -313,6 +398,16 @@
       "siteId": "fda-food-safety-recalls",
       "siteName": "Food Safety Recalls",
       "region": "US",
+      "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "publishedAt": "2026-12-22",
+      "excerpt": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this produ",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-food-safety-recalls",
+      "siteName": "Food Safety Recalls",
+      "region": "US",
       "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
       "publishedAt": "2026-12-22",
@@ -397,16 +492,6 @@
       "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/regulatory-steps-lifecycle-abbreviated-new-drug-application-anda",
       "publishedAt": "2026-12-21",
       "excerpt": "Regulatory Steps in the Lifecycle of an Abbreviated New Drug Application (ANDA)",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Registered Outsourcing Facilities",
-      "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-      "publishedAt": "2026-12-21",
-      "excerpt": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified facility details.",
       "sourceType": "rss"
     },
     {
@@ -6040,16 +6125,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[全製品]外国製造業者認定・登録番号を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/drug-reviews/foreign-mfr/0003.html",
-      "publishedAt": "2026-12-08",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "rs-standard-development-jp",
       "siteName": "RS / Standard Development / JP (EN)",
       "region": "JP",
@@ -7160,8 +7235,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Adverse Health Effects Relief (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[健康]生物由来製品等の一覧を更新しました",
       "url": "https://www.pmda.go.jp/relief-services/infections/0032.html",
@@ -9240,8 +9315,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-food-safety-recalls",
-      "siteName": "Food Safety Recalls",
+      "siteId": "fda-food-allergies",
+      "siteName": "Food Allergies",
       "region": "US",
       "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
@@ -10445,16 +10520,6 @@
       "region": "JP",
       "title": "[審査][安全][イベント]2026年度 医療機器規制と審査の最適化のための協働計画における承認審査等に関する講習会のご案内",
       "url": "https://www.pmda.go.jp/review-services/symposia/0213.html",
-      "publishedAt": "2026-11-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医療][体外]1月の簡易相談実施予定を掲載しました（医療機器等）",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0015.html",
       "publishedAt": "2026-11-24",
       "excerpt": "",
       "sourceType": "rss"
@@ -30490,16 +30555,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[国際]PMDA Updates（2026 No.3）を掲載しました",
-      "url": "https://www.pmda.go.jp/int-activities/outline/0007.html",
-      "publishedAt": "2026-09-30",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "PMDA：トップ 承認審査",
       "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
@@ -30537,16 +30592,6 @@
       "url": "http://www.fda.gov/about-fda/fda-commissioner/right-value-drug-stores-llc-irving-tx-483-issued-9082026",
       "publishedAt": "2026-09-30",
       "excerpt": "Task Description Request\tPlease post to the OII FOIA Electronic Reading Room Record Date\t9/08/2026 Short Title (70 char)\tRight Value Drug Stores LLC. Irving, TX. 483 issued 9/08/2026 FEI Number\t3010589333 Firm Name\tRight Value Drug Stores LLC Record Type\t483 State\tTX Establishment Type\t503B Outsourc",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "international-activities",
-      "siteName": "International Activities (EN)",
-      "region": "JP",
-      "title": "PMDA Updates (2026 No.3) posted",
-      "url": "https://www.pmda.go.jp/english/int-activities/outline/0006.html",
-      "publishedAt": "2026-09-30",
-      "excerpt": "",
       "sourceType": "rss"
     },
     {
