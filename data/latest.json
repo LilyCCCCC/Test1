@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T03:28:53.410173+00:00",
-  "count": 5991,
+  "generatedAt": "2026-12-24T11:43:25.125630+00:00",
+  "count": 5992,
   "errors": [
     {
       "groupId": "ema",
@@ -19,7 +19,7 @@
     },
     {
       "groupId": "pmda",
-      "siteId": "PMDA：トップ 国際活動",
+      "siteId": "PMDA：トップ その他",
       "error": "RSS fetch failed - keeping archived data"
     }
   ],
@@ -35,11 +35,21 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（医薬品の規格基準作成業務に係る補助業務等（国際業務担当））の募集について",
       "url": "https://www.pmda.go.jp/recruit/0839.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[審査][医薬]新医薬品の治験相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0007.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
@@ -50,6 +60,116 @@
       "region": "JP",
       "title": "[医薬]［MID-NET］利活用者向け基本情報（MID-NETデータ版）を更新しました",
       "url": "https://www.pmda.go.jp/safety/mid-net/0008.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]新医薬品の申請電子データの提出に係る相談の資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0040.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]後発医薬品の相談に関する実施要綱を改正しました。月初受付日（2028年1月まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0018.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]医薬品疫学調査相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0076.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]医薬品対面助言事後相談に後発医薬品の相談も対象になりました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0037.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]医薬品安全性相談（ICH S1B（R1）ガイドラインに係る相談）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0117.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]「バイオ後続品」のページを更新しました",
+      "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0034.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬][再生]医薬品/再生医療等製品添付文書改訂相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0079.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[再生]再生医療等製品の治験相談等に関する実施要綱を改正しました。月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0035.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[全製品]カルタヘナ法関連相談（対面助言）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/cartagena/0002.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[全製品]RS戦略相談（対面助言）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/strategies/0005.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "reviews",
+      "siteName": "Reviews (EN)",
+      "region": "JP",
+      "title": "Information on biosimilars is updated",
+      "url": "https://www.pmda.go.jp/english/review-services/reviews/0005.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
@@ -175,8 +295,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]年末年始におけるPMDAウェブサイトの安全性情報の閲覧制限について[233KB]（2026年12月23日）",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0110.pdf",
@@ -185,8 +305,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]年末年始におけるPMDAおくすりサーチの閲覧制限について[233KB]（2026年12月23日）",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0111.pdf",
@@ -265,8 +385,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[調達]プログラム医療機器に対するMicrosoft Copilotを用いた審査支援に関する調査等業務の調達",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1717.html",
@@ -605,8 +725,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]年末年始のお知らせ",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0109.html",
@@ -615,8 +735,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]年末年始における業務システムの停止について",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0110.html",
@@ -1125,8 +1245,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（医薬翻訳事務）の募集について（採用時期を更新しました）",
       "url": "https://www.pmda.go.jp/recruit/0429.html",
@@ -1165,8 +1285,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[RS][イベント]「欧州薬局方と日本薬局方の医薬品各条のプロスペクティブ調和に関する共同ワークショップ」の開催について",
       "url": "https://www.pmda.go.jp/rs-std-jp/symposia/0036.html",
@@ -2215,8 +2335,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[PMDA]副作用等報告の受付システム等の再開について[107KB]（2026年12月17日）",
       "url": "https://www.pmda.go.jp/about-pmda/news-release/0109.pdf",
@@ -2975,8 +3095,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[採用]事務補助員（医療機器審査業務に係る補助業務等）の募集について",
       "url": "https://www.pmda.go.jp/recruit/0553.html",
@@ -3025,8 +3145,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[その他]研究支援委員会の委員名簿を更新しました。",
       "url": "https://www.pmda.go.jp/rs-std-jp/research/0008.html",
@@ -4315,8 +4435,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ その他",
-      "siteName": "Others (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
       "title": "[調達]調達予定案件一覧",
       "url": "https://www.pmda.go.jp/procurements/public-bidding/procurement-plan/0001.html",
@@ -4875,8 +4995,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方]日局におけるPDG調和文書への対応状況（試験法等）を更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0021.html",
@@ -4885,8 +5005,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方]日局におけるPDG調和文書への対応状況（医薬品各条）を更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0020.html",
@@ -4895,8 +5015,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[基準]海外で臨床開発が先行した抗悪性腫瘍剤にかかる日本人患者の忍容性評価の考え方について（Early Consideration）（日本語・英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0003.html",
@@ -8375,8 +8495,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関する改正案の報告について（2026年12月）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
@@ -8385,8 +8505,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
@@ -8395,8 +8515,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[薬局方][パブコメ]日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
@@ -10665,16 +10785,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[全製品]RS戦略相談に係る相談手数料低額要件適用申請に関するFAQ（2026年（令和8年）11月24日版）を掲載しました。",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/strategies/0005.html",
-      "publishedAt": "2026-11-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "PMDA：トップ その他",
       "siteName": "Others (JP)",
       "region": "JP",
@@ -12525,8 +12635,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[基準]小児用医薬品開発に関する治験相談についてのQ&A（英訳版）を掲載しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0006.html",
@@ -14505,8 +14615,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ RS・基準作成・日本薬局方",
-      "siteName": "RS, Standards Creation, Japanese Pharmacy (JP)",
+      "siteId": "PMDA：トップ 国際活動",
+      "siteName": "International (JP)",
       "region": "JP",
       "title": "[RS][イベント]第13回PMDAレギュラトリーサイエンス研究会の開催について更新しました",
       "url": "https://www.pmda.go.jp/rs-std-jp/symposia/0035.html",
@@ -26965,16 +27075,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医薬]「バイオ後続品」のページを更新しました",
-      "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0034.html",
-      "publishedAt": "2026-10-14",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "ema-whats-new",
       "siteName": "What's new",
       "region": "EU",
@@ -27062,16 +27162,6 @@
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/infusion-set-recall-bd-and-carefusion-303-inc-remove-bd-alaris-pump-infusion-sets",
       "publishedAt": "2026-10-14",
       "excerpt": "BD Alaris Pump Infusion Sets are being removed and discontinued; Alaris Pump Module model 8100 has updated performance data",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "reviews",
-      "siteName": "Reviews (EN)",
-      "region": "JP",
-      "title": "Information on biosimilars is updated",
-      "url": "https://www.pmda.go.jp/english/review-services/reviews/0005.html",
-      "publishedAt": "2026-10-14",
-      "excerpt": "",
       "sourceType": "rss"
     },
     {
@@ -49245,16 +49335,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医薬]「後発医薬品の相談」のページを更新しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0018.html",
-      "publishedAt": "2026-07-09",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
@@ -54985,66 +55065,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医薬]新医薬品の治験相談に関する実施要綱を改正し、月初受付期間を前倒し、拡大しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0007.html",
-      "publishedAt": "2026-05-29",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医薬]医薬品疫学調査相談に関する実施要綱を改正し、月初受付期間を前倒し、拡大しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0076.html",
-      "publishedAt": "2026-05-29",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医薬]医薬品安全性相談（ICH S1B（R1）ガイドラインに係る相談）に関する実施要綱を改正し、月初受付期間を前倒し、拡大しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0117.html",
-      "publishedAt": "2026-05-29",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医薬][再生]医薬品/再生医療等製品添付文書改訂相談に関する実施要綱を改正し、月初受付期間を前倒し、拡大しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0079.html",
-      "publishedAt": "2026-05-29",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[再生]再生医療等製品の治験相談等に関する実施要綱を改正し、月初受付期間を前倒し、拡大しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0035.html",
-      "publishedAt": "2026-05-29",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[全製品]カルタヘナ法関連相談（対面助言）に関する実施要綱を改正し、月初受付期間を前倒し、拡大しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/cartagena/0002.html",
-      "publishedAt": "2026-05-29",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-tainted-products-dietary-supplements",
       "siteName": "Tainted Products That are Marketed as Dietary Supplements",
       "region": "US",
@@ -56371,16 +56391,6 @@
       "title": "医療機器リスク管理計画（RMP）に関する情報を更新しました",
       "url": "https://www.pmda.go.jp/safety/info-services/devices/0125.html",
       "publishedAt": "2026-04-28",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
-      "region": "JP",
-      "title": "[医薬]新医薬品の申請電子データの提出に係る相談の資料搬入日を掲載しました。",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0040.html",
-      "publishedAt": "2026-04-27",
       "excerpt": "",
       "sourceType": "rss"
     },
