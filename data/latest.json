@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:02:05.459723+00:00",
+  "generatedAt": "2026-12-26T19:30:27.804528+00:00",
   "count": 5998,
   "errors": [
     {
@@ -10,21 +10,6 @@
     {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 承認審査",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 安全対策",
-      "error": "RSS fetch failed - keeping archived data"
-    },
-    {
-      "groupId": "pmda",
-      "siteId": "PMDA：トップ 安全対策",
       "error": "RSS fetch failed - keeping archived data"
     },
     {
@@ -75,28 +60,28 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査][イベント]「2026年度マスターファイル講習会」の資料を掲載しました",
+      "title": "[医薬][医療][再生][イベント]「2026年度マスターファイル講習会」の資料を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/symposia/0208.html",
       "publishedAt": "2026-12-25",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]令和8年度 第1回医療機器の安全使用に関する調査結果を掲載しました",
+      "title": "[全製品]令和8年度 第1回医療機器の安全使用に関する調査結果を掲載しました",
       "url": "https://www.pmda.go.jp/safety/info-services/medical-safety-info/0004.html",
       "publishedAt": "2026-12-25",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
       "region": "JP",
       "title": "[健康]生物由来製品等の一覧を更新しました",
       "url": "https://www.pmda.go.jp/relief-services/infections/0032.html",
@@ -105,8 +90,8 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Adverse Health Effects Relief (JP)",
       "region": "JP",
       "title": "[健康]医薬品副作用被害救済制度 対象除外医薬品等一覧を更新しました",
       "url": "https://www.pmda.go.jp/relief-services/adr-sufferers/0022.html",
@@ -135,6 +120,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[部外][イベント]「令和8年度医薬部外品承認申請実務担当者説明会」開催のご案内のお知らせ",
+      "url": "https://www.pmda.go.jp/review-services/symposia/0174.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "PMDAの新着情報",
       "siteName": "What's New (JP)",
       "region": "JP",
@@ -145,131 +140,121 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]新医薬品の申請電子データの提出に係る相談の資料搬入日（2028年5月実施分まで）を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0040.html",
-      "publishedAt": "2026-12-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[審査]新医薬品の治験相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "title": "[審査][医薬]新医薬品の治験相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0007.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[審査]後発医薬品の相談に関する実施要綱を改正しました。月初受付日（2028年1月まで）を掲載しました",
+      "title": "[医薬]［MID-NET］利活用者向け基本情報（MID-NETデータ版）を更新しました",
+      "url": "https://www.pmda.go.jp/safety/mid-net/0008.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]新医薬品の申請電子データの提出に係る相談の資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0040.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]後発医薬品の相談に関する実施要綱を改正しました。月初受付日（2028年1月まで）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0018.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]医薬品疫学調査相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "title": "[医薬]医薬品疫学調査相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0076.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]医薬品対面助言事後相談に後発医薬品の相談も対象になりました",
+      "title": "[医薬]医薬品対面助言事後相談に後発医薬品の相談も対象になりました",
       "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0037.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]医薬品安全性相談（ICH S1B（R1）ガイドラインに係る相談）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "title": "[医薬]医薬品安全性相談（ICH S1B（R1）ガイドラインに係る相談）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0117.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]医薬品/再生医療等製品添付文書改訂相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0079.html",
-      "publishedAt": "2026-12-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[審査]再生医療等製品の治験相談等に関する実施要綱を改正しました。月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0035.html",
-      "publishedAt": "2026-12-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[審査]カルタヘナ法関連相談（対面助言）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/cartagena/0002.html",
-      "publishedAt": "2026-12-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[審査]「バイオ後続品」のページを更新しました",
+      "title": "[医薬]「バイオ後続品」のページを更新しました",
       "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0034.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査][イベント]「令和8年度医薬部外品承認申請実務担当者説明会」開催のご案内のお知らせ",
-      "url": "https://www.pmda.go.jp/review-services/symposia/0174.html",
+      "title": "[医薬][再生]医薬品/再生医療等製品添付文書改訂相談の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0079.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]RS戦略相談（対面助言）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "title": "[再生]再生医療等製品の治験相談等に関する実施要綱を改正しました。月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0035.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[全製品]カルタヘナ法関連相談（対面助言）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/cartagena/0002.html",
+      "publishedAt": "2026-12-24",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[全製品]RS戦略相談（対面助言）の月初受付日（2028年1月まで）・資料搬入日（2028年5月実施分まで）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/f2f-pre/strategies/0005.html",
-      "publishedAt": "2026-12-24",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[安全]［MID-NET］利活用者向け基本情報（MID-NETデータ版）を更新しました",
-      "url": "https://www.pmda.go.jp/safety/mid-net/0008.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
       "sourceType": "rss"
@@ -338,78 +323,78 @@
       "siteId": "PMDAの新着情報",
       "siteName": "What's New (JP)",
       "region": "JP",
-      "title": "[審査]新医薬品の承認品目一覧（2026年12月18日承認分まで）を掲載しました",
+      "title": "[国際]PMDA Updates（2026 No.4）を掲載しました",
+      "url": "https://www.pmda.go.jp/int-activities/outline/0007.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[医薬]新医薬品の承認品目一覧（2026年12月18日承認分まで）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0040.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[審査]外国製造業者認定・登録番号を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/drug-reviews/foreign-mfr/0003.html",
-      "publishedAt": "2026-12-23",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[審査]医薬品の適応判定を目的として承認されたコンパニオン診断薬等（2026年12月14日版）を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/cd/0001.html",
-      "publishedAt": "2026-12-23",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[審査]2月の簡易相談実施予定を掲載しました（医療機器等）",
-      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0015.html",
-      "publishedAt": "2026-12-23",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[安全]使用上の注意の改訂指示通知（医薬品）2026年12月23日付（厚生労働省より発出）を掲載しました",
+      "title": "[医薬]使用上の注意の改訂指示通知（医薬品）2026年12月23日付（厚生労働省より発出）を掲載しました",
       "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[安全]「再生医療等製品に関する評価中のリスク等の情報について」を掲載しました",
+      "title": "[医療][体外]2月の簡易相談実施予定を掲載しました（医療機器等）",
+      "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0015.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[再生]「再生医療等製品に関する評価中のリスク等の情報について」を掲載しました",
       "url": "https://www.pmda.go.jp/safety/info-services/ctp/0016.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[安全][イベント]MID-NET Update 2027の受付を開始しました",
-      "url": "https://www.pmda.go.jp/safety/symposia/0032.html",
+      "title": "[全製品]外国製造業者認定・登録番号を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/drug-reviews/foreign-mfr/0003.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[国際]PMDA Updates（2026 No.4）を掲載しました",
-      "url": "https://www.pmda.go.jp/int-activities/outline/0007.html",
+      "title": "[体外][医療]医薬品の適応判定を目的として承認されたコンパニオン診断薬等（2026年12月14日版）を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/cd/0001.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[イベント]MID-NET Update 2027の受付を開始しました",
+      "url": "https://www.pmda.go.jp/safety/symposia/0032.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
@@ -495,20 +480,10 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[調達]プログラム医療機器に対するMicrosoft Copilotを用いた審査支援に関する調査等業務の調達",
-      "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1717.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[審査]「治験エコシステムに関する情報発信協力機関の一覧」を更新しました",
+      "title": "「治験エコシステムに関する情報発信協力機関の一覧」を更新しました",
       "url": "https://www.pmda.go.jp/relief-services/0011.html",
       "publishedAt": "2026-12-22",
       "excerpt": "",
@@ -518,48 +493,8 @@
       "siteId": "PMDAの新着情報",
       "siteName": "What's New (JP)",
       "region": "JP",
-      "title": "[審査][イベント]「PMDA信頼性保証部説明会2027早春」を開催します",
-      "url": "https://www.pmda.go.jp/review-services/symposia/0214.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[安全]「製薬企業からの適正使用等に関するお知らせ」に「エドルミズ錠50mgの適正使用に関するお願い」を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[安全]「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年8月分の情報を追加しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/ctp/0006.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[安全]「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年8月分の情報を追加しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
-      "region": "JP",
-      "title": "[安全]「タブネオスカプセル10mgに係る製造販売承認の取消し等について」を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/mhlw-released/0001.html",
+      "title": "[調達]プログラム医療機器に対するMicrosoft Copilotを用いた審査支援に関する調査等業務の調達",
+      "url": "https://www.pmda.go.jp/procurements/public-bidding/general-competition/1717.html",
       "publishedAt": "2026-12-22",
       "excerpt": "",
       "sourceType": "rss"
@@ -578,8 +513,58 @@
       "siteId": "PMDA：トップ 安全対策",
       "siteName": "Safety Measures (JP)",
       "region": "JP",
+      "title": "[医薬]「製薬企業からの適正使用等に関するお知らせ」に「エドルミズ錠50mgの適正使用に関するお願い」を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[医薬]「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年8月分の情報を追加しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[医薬]「タブネオスカプセル10mgに係る製造販売承認の取消し等について」を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/mhlw-released/0001.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
       "title": "[医療]「不具合が疑われる症例報告に関する情報（医療機器）」に2026年8月分の情報を追加しました",
       "url": "https://www.pmda.go.jp/safety/info-services/devices/0090.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
+      "region": "JP",
+      "title": "[再生]「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年8月分の情報を追加しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/ctp/0006.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
+      "region": "JP",
+      "title": "[イベント]「PMDA信頼性保証部説明会2027早春」を開催します",
+      "url": "https://www.pmda.go.jp/review-services/symposia/0214.html",
       "publishedAt": "2026-12-22",
       "excerpt": "",
       "sourceType": "rss"
@@ -835,10 +820,10 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]2026年度 新再生医療等製品の承認品目一覧（2026年11月30日承認分まで）を掲載しました",
+      "title": "[再生]2026年度 新再生医療等製品の承認品目一覧（2026年11月30日承認分まで）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/ctp/0018.html",
       "publishedAt": "2026-12-21",
       "excerpt": "",
@@ -1365,20 +1350,20 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]年末年始の申請電子データシステム（ゲートウェイシステム）の停止のお知らせ",
+      "title": "[医薬]年末年始の申請電子データシステム（ゲートウェイシステム）の停止のお知らせ",
       "url": "https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0030.html",
       "publishedAt": "2026-12-18",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]医薬品の最適使用推進ガイドラインを掲載しました",
+      "title": "[医薬]医薬品の最適使用推進ガイドラインを掲載しました",
       "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0028.html",
       "publishedAt": "2026-12-18",
       "excerpt": "",
@@ -2425,20 +2410,20 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[審査]治験副作用等報告に関するQ&Aを掲載しました",
+      "title": "[医薬]治験副作用等報告に関するQ&Aを掲載しました",
       "url": "https://www.pmda.go.jp/review-services/trials/0007.html",
       "publishedAt": "2026-12-17",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[安全]自主点検通知（体外診断用医薬品）を掲載いたしました",
+      "title": "[体外]自主点検通知（体外診断用医薬品）を掲載いたしました",
       "url": "https://www.pmda.go.jp/safety/info-services/ivd/0008.html",
       "publishedAt": "2026-12-17",
       "excerpt": "",
@@ -3218,18 +3203,18 @@
       "siteId": "PMDAの新着情報",
       "siteName": "What's New (JP)",
       "region": "JP",
-      "title": "[安全]添付文書改訂相談に基づく添付文書改訂（医薬品）を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-based-on-the-consultation/0001.html",
+      "title": "[国際]ICH E2D（R1）「承認後の安全性情報： 個別症例安全性報告の取扱い及び報告のための定義と基準」が発出されました",
+      "url": "https://www.pmda.go.jp/int-activities/int-harmony/ich/0024.html",
       "publishedAt": "2026-12-16",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDAの新着情報",
-      "siteName": "What's New (JP)",
+      "siteId": "PMDA：トップ 安全対策",
+      "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[国際]ICH E2D（R1）「承認後の安全性情報： 個別症例安全性報告の取扱い及び報告のための定義と基準」が発出されました",
-      "url": "https://www.pmda.go.jp/int-activities/int-harmony/ich/0024.html",
+      "title": "[医薬]添付文書改訂相談に基づく添付文書改訂（医薬品）を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-based-on-the-consultation/0001.html",
       "publishedAt": "2026-12-16",
       "excerpt": "",
       "sourceType": "rss"
