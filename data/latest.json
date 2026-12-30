@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T02:00:06.145282+00:00",
-  "count": 6030,
+  "generatedAt": "2026-12-30T09:36:23.523087+00:00",
+  "count": 6048,
   "errors": [
     {
       "groupId": "ema",
@@ -10,6 +10,11 @@
     {
       "groupId": "pmda",
       "siteId": "services-for-healtheffects",
+      "error": "RSS fetch failed - keeping archived data"
+    },
+    {
+      "groupId": "pmda",
+      "siteId": "PMDA：トップ 安全対策",
       "error": "RSS fetch failed - keeping archived data"
     },
     {
@@ -45,6 +50,36 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "notice-from-tfda",
+      "siteName": "公告",
+      "region": "TW",
+      "title": "訂定「必要藥品申報及通報辦法」及「藥品供應不足專案核准製造輸入辦法」、廢止「必要藥品短缺通報登錄及專案核准製造輸入辦法」",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31823&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "notice-from-tfda",
+      "siteName": "公告",
+      "region": "TW",
+      "title": "公告116年度依「必要藥品申報及通報辦法」第二條規定應每季申報之必要藥品許可證清單，並自116年1月1日起生效。",
+      "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31824&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "publishedAt": "2026-12-30",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
+      "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+      "publishedAt": "2026-12-30",
+      "excerpt": "On July 23-24, 2026, the Committee will discuss bulk drug substances being considered for inclusion on the 503A Bulks List.",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "controlled-drugs",
       "siteName": "管制藥品類",
       "region": "TW",
@@ -52,6 +87,16 @@
       "url": "http://www.fda.gov.tw/TC/newsContent.aspx?cid=3&id=31822",
       "publishedAt": "2026-12-29",
       "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Registered Outsourcing Facilities",
+      "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+      "publishedAt": "2026-12-29",
+      "excerpt": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified facility details.",
       "sourceType": "rss"
     },
     {
@@ -128,10 +173,180 @@
       "siteId": "fda-whats-new-drugs",
       "siteName": "What's New: Drugs",
       "region": "US",
+      "title": "February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement - 02/08/2027",
+      "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
+      "publishedAt": "2026-12-29",
+      "excerpt": "This is the February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement and meeting materials main page.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA’s approval of Veklury (remdesivir) for the treatment of COVID-19—the science of safety and effectiveness",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fdas-approval-veklury-remdesivir-treatment-covid-19-science-safety-and-effectiveness",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA recognizes that patients affected by coronavirus 2019 (COVID-19) are in great need of medicines to treat this disease. To help meet this need, the agency is helping to speed the development of promising therapies through its Coronavirus Treatment Acceleration Program (CTAP).",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves weight management drug for patients aged 12 and older",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
+      "publishedAt": "2026-12-29",
+      "excerpt": "The U.S. Food and Drug Administration has approved Saxenda (liraglutide) for chronic weight management among patients aged 12 and older who are obese.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves weekly therapy for adult growth hormone deficiency",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA approved Sogroya (somapacitan) on August 28 for adults with growth hormone deficiency. Sogroya is the first human growth hormone (hGH) therapy that adult patients only take once a week; other FDA-approved hGH formulations for adults with growth hormone deficiency must be administered daily.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves treatment for weight management in patients with Bardet-Biedl Syndrome aged 6 or older",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-weight-management-patients-bardet-biedl-syndrome-aged-6-or-older",
+      "publishedAt": "2026-12-29",
+      "excerpt": "The U.S. Food and Drug Administration has approved a supplemental indication for Imcivree (setmelanotide) injection for chronic weight management in adult and pediatric patients 6 years of age and older with obesity due to Bardet-Biedl Syndrome (BBS). Imcivree is the first drug approved specifically",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves treatment for chronic weight management in pediatric patients aged 12 years and older",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-chronic-weight-management-pediatric-patients-aged-12-years-and-older",
+      "publishedAt": "2026-12-29",
+      "excerpt": "The U.S. Food and Drug Administration has approved a supplemental indication for Qsymia (phentermine and topiramate extended-release capsules) for chronic weight management in pediatric patients aged 12 years and older who are obese, defined as a body mass index (BMI) of 95th percentile or greater w",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves treatment for anemia in adults with rare inherited disorder",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-anemia-adults-rare-inherited-disorder",
+      "publishedAt": "2026-12-29",
+      "excerpt": "notable drug approvals",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves imaging drug to help identify lung lesions during surgery",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-imaging-drug-help-identify-lung-lesions-during-surgery",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA approves imaging drug to help identify lung lesions during surgery",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves first treatment for prurigo nodularis",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-prurigo-nodularis",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA has approved Dupixent (dupilumab) injection for the treatment of adults with prurigo nodularis (PN). This is the first FDA-approved treatment for PN.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves first treatment for disease that causes recurrent inflammation in sac surrounding heart",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-disease-causes-recurrent-inflammation-sac-surrounding-heart",
+      "publishedAt": "2026-12-29",
+      "excerpt": "Alert",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves first enzyme replacement therapy for rare alpha-mannosidosis",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-enzyme-replacement-therapy-rare-alpha-mannosidosis",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA has approved Airsupra (albuterol and budesonide) inhalation aerosol for the as-needed treatment or prevention of bronchoconstriction and to reduce the risk of asthma attacks in patients with asthma 18 years of age and older.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA approves drug to reduce triglycerides in adults with familial chylomicronemia syndrome",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves drug for treatment of seizures associated with rare disease in patients two years of age and older",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA has granted approval to Ztalmy (ganaxolone) for the treatment of seizures associated with cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder (CDD) in patients 2 years of age and older. This is the first treatment for seizures associated with CDD and the first treatment specifically for C",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves drug for adults with rare form of bone marrow disorder",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-adults-rare-form-bone-marrow-disorder",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA has granted accelerated approval for Vonjo (pacritinib) capsules to treat adults who have a rare form of a bone marrow disorder known as intermediate or high-risk primary or secondary myelofibrosis and who have platelet (blood clotting cells) levels below 50,000/µL.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves drug combination treatment for adults with asthma",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-combination-treatment-adults-asthma",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA approves drug combination treatment for adults with asthma",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA approves add-on therapy to lower cholesterol among certain high-risk adults",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-lower-cholesterol-among-certain-high-risk-adults",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA has approved Leqvio (inclisiran) injection as a treatment to be used along with diet and maximally tolerated statin therapy for adults with heterozygous familial hypercholesterolemia (HeFH) or clinical atherosclerotic cardiovascular disease (ASCVD)",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
       "title": "FDA Expands Approvals of Two Treatments Used Together for Adolescents with Late-Onset Pompe Disease",
       "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-expands-approvals-two-treatments-used-together-adolescents-late-onset-pompe-disease",
       "publishedAt": "2026-12-29",
       "excerpt": "The FDA has expanded the approvals of Pombiliti (cipaglucosidase alfa-atga) injection and Opfolda (miglustat) capsules, which are used in combination to treat late-onset Pompe disease in pediatric patients 12 years of age and older.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "FDA Approves Oral Form for the treatment of adults with amyotrophic lateral sclerosis (ALS)",
+      "url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-oral-form-treatment-adults-amyotrophic-lateral-sclerosis-als",
+      "publishedAt": "2026-12-29",
+      "excerpt": "FDA has approved Radicava ORS (edaravone) oral suspension for the treatment of adults with amyotrophic lateral sclerosis (ALS). Radicava ORS is an orally administered version of Radicava, which was originally approved in 2017 as an intravenous (IV) infusion to treat ALS, commonly referred to as Lou",
       "sourceType": "rss"
     },
     {
@@ -152,6 +367,16 @@
       "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
       "publishedAt": "2026-12-29",
       "excerpt": "Certain WATCHMAN FLX delivery sheaths may shed material fragments during use due to manufacturing issue.",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "fda-whats-new-drugs",
+      "siteName": "What's New: Drugs",
+      "region": "US",
+      "title": "Drugs@FDA Data Files",
+      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "publishedAt": "2026-12-29",
+      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
       "sourceType": "rss"
     },
     {
@@ -225,6 +450,16 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[安全]年末年始期間中の回収情報臨時ページを開設しました",
+      "url": "https://www.pmda.go.jp/safety/page002-15-000008.html",
+      "publishedAt": "2026-12-28",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "PMDA：トップ 承認審査",
       "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
@@ -240,16 +475,6 @@
       "region": "JP",
       "title": "[医薬][医療][再生]人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました",
       "url": "https://www.pmda.go.jp/review-services/trials/0016.html",
-      "publishedAt": "2026-12-28",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[全製品]年末年始期間中の回収情報臨時ページを開設しました",
-      "url": "https://www.pmda.go.jp/safety/page002-15-000008.html",
       "publishedAt": "2026-12-28",
       "excerpt": "",
       "sourceType": "rss"
@@ -425,16 +650,6 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Drugs@FDA Data Files",
-      "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
-      "publishedAt": "2026-12-28",
-      "excerpt": "Drugs@FDA Downloadable Data File in ZIP format, Data Definitions, and Entity Relationship Diagram (ERD)",
-      "sourceType": "rss"
-    },
-    {
       "siteId": "fda-consumer-health-information-updates",
       "siteName": "Consumer Health Information Updates",
       "region": "US",
@@ -545,21 +760,21 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 承認審査",
-      "siteName": "Review for (marketing) approval (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
-      "title": "[医薬][医療][再生][イベント]「2026年度マスターファイル講習会」の資料を掲載しました",
-      "url": "https://www.pmda.go.jp/review-services/symposia/0208.html",
+      "title": "[安全]令和8年度 第1回医療機器の安全使用に関する調査結果を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/medical-safety-info/0004.html",
       "publishedAt": "2026-12-25",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
+      "siteId": "PMDA：トップ 承認審査",
+      "siteName": "Review for (marketing) approval (JP)",
       "region": "JP",
-      "title": "[全製品]令和8年度 第1回医療機器の安全使用に関する調査結果を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/medical-safety-info/0004.html",
+      "title": "[医薬][医療][再生][イベント]「2026年度マスターファイル講習会」の資料を掲載しました",
+      "url": "https://www.pmda.go.jp/review-services/symposia/0208.html",
       "publishedAt": "2026-12-25",
       "excerpt": "",
       "sourceType": "rss"
@@ -635,10 +850,10 @@
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
-      "title": "[医薬]［MID-NET］利活用者向け基本情報（MID-NETデータ版）を更新しました",
+      "title": "[安全]［MID-NET］利活用者向け基本情報（MID-NETデータ版）を更新しました",
       "url": "https://www.pmda.go.jp/safety/mid-net/0008.html",
       "publishedAt": "2026-12-24",
       "excerpt": "",
@@ -808,18 +1023,38 @@
       "siteId": "PMDAの新着情報",
       "siteName": "What's New (JP)",
       "region": "JP",
-      "title": "[国際]PMDA Updates（2026 No.4）を掲載しました",
-      "url": "https://www.pmda.go.jp/int-activities/outline/0007.html",
+      "title": "[安全]使用上の注意の改訂指示通知（医薬品）2026年12月23日付（厚生労働省より発出）を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
     },
     {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
       "region": "JP",
-      "title": "[医薬]使用上の注意の改訂指示通知（医薬品）2026年12月23日付（厚生労働省より発出）を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html",
+      "title": "[安全]「再生医療等製品に関する評価中のリスク等の情報について」を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/ctp/0016.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[安全][イベント]MID-NET Update 2027の受付を開始しました",
+      "url": "https://www.pmda.go.jp/safety/symposia/0032.html",
+      "publishedAt": "2026-12-23",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[国際]PMDA Updates（2026 No.4）を掲載しました",
+      "url": "https://www.pmda.go.jp/int-activities/outline/0007.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
@@ -830,16 +1065,6 @@
       "region": "JP",
       "title": "[医療][体外]2月の簡易相談実施予定を掲載しました（医療機器等）",
       "url": "https://www.pmda.go.jp/review-services/f2f-pre/consultations/0015.html",
-      "publishedAt": "2026-12-23",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[再生]「再生医療等製品に関する評価中のリスク等の情報について」を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/ctp/0016.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
@@ -860,16 +1085,6 @@
       "region": "JP",
       "title": "[体外][医療]医薬品の適応判定を目的として承認されたコンパニオン診断薬等（2026年12月14日版）を掲載しました",
       "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/cd/0001.html",
-      "publishedAt": "2026-12-23",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[イベント]MID-NET Update 2027の受付を開始しました",
-      "url": "https://www.pmda.go.jp/safety/symposia/0032.html",
       "publishedAt": "2026-12-23",
       "excerpt": "",
       "sourceType": "rss"
@@ -985,6 +1200,46 @@
       "sourceType": "rss"
     },
     {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[安全]「製薬企業からの適正使用等に関するお知らせ」に「エドルミズ錠50mgの適正使用に関するお願い」を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[安全]「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年8月分の情報を追加しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/ctp/0006.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[安全]「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年8月分の情報を追加しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
+      "siteId": "PMDAの新着情報",
+      "siteName": "What's New (JP)",
+      "region": "JP",
+      "title": "[安全]「タブネオスカプセル10mgに係る製造販売承認の取消し等について」を掲載しました",
+      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/mhlw-released/0001.html",
+      "publishedAt": "2026-12-22",
+      "excerpt": "",
+      "sourceType": "rss"
+    },
+    {
       "siteId": "PMDA：トップ 安全対策",
       "siteName": "Safety Measures (JP)",
       "region": "JP",
@@ -998,48 +1253,8 @@
       "siteId": "PMDA：トップ 安全対策",
       "siteName": "Safety Measures (JP)",
       "region": "JP",
-      "title": "[医薬]「製薬企業からの適正使用等に関するお知らせ」に「エドルミズ錠50mgの適正使用に関するお願い」を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[医薬]「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年8月分の情報を追加しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[医薬]「タブネオスカプセル10mgに係る製造販売承認の取消し等について」を掲載しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/mhlw-released/0001.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
       "title": "[医療]「不具合が疑われる症例報告に関する情報（医療機器）」に2026年8月分の情報を追加しました",
       "url": "https://www.pmda.go.jp/safety/info-services/devices/0090.html",
-      "publishedAt": "2026-12-22",
-      "excerpt": "",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "PMDA：トップ 安全対策",
-      "siteName": "Safety Measures (JP)",
-      "region": "JP",
-      "title": "[再生]「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年8月分の情報を追加しました",
-      "url": "https://www.pmda.go.jp/safety/info-services/ctp/0006.html",
       "publishedAt": "2026-12-22",
       "excerpt": "",
       "sourceType": "rss"
@@ -1102,16 +1317,6 @@
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sss-company-738500-international",
       "publishedAt": "2026-12-22",
       "excerpt": "CGMP/Finished Pharmaceuticals/Adulterated",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "Registered Outsourcing Facilities",
-      "url": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-      "publishedAt": "2026-12-22",
-      "excerpt": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified facility details.",
       "sourceType": "rss"
     },
     {
@@ -4062,16 +4267,6 @@
       "url": "https://www.ema.europa.eu/system/files/documents/other/advice-manufacturers-guide-manufacturers-updated-en.pdf",
       "publishedAt": "2026-12-16",
       "excerpt": "Guide to manufacturers on the procedure for requesting advice from expert panels on clinical investigations and / or clinical development strategies for high-risk medical devices",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement - 02/08/2027",
-      "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
-      "publishedAt": "2026-12-16",
-      "excerpt": "This is the February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement and meeting materials main page.",
       "sourceType": "rss"
     },
     {
@@ -42232,16 +42427,6 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/medline-industries-lp-issues-nationwide-recall-hudson-rci-neonatalinfant-heated-wire-breathing",
       "publishedAt": "2026-08-06",
       "excerpt": "On July 13, 2026, Medline Industries, LP initiated a nationwide recall of Hudson RCI Neonatal/Infant Heated Wire Breathing Circuits. Medline received reports of sporadic failures involving the electrical connector of certain neonatal and infant heated wire breathing circuits. In affected circuits, t",
-      "sourceType": "rss"
-    },
-    {
-      "siteId": "fda-whats-new-drugs",
-      "siteName": "What's New: Drugs",
-      "region": "US",
-      "title": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
-      "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
-      "publishedAt": "2026-08-06",
-      "excerpt": "On July 23-24, 2026, the Committee will discuss bulk drug substances being considered for inclusion on the 503A Bulks List.",
       "sourceType": "rss"
     },
     {
